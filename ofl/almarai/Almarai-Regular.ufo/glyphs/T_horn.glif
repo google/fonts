@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="Thorn" format="1">
+ <advance width="654" />
+ <unicode hex="00de" />
+ <outline>
+  <contour>
+   <point x="180" y="185" type="line" smooth="no" name="13" />
+   <point x="404" y="185" type="line" smooth="yes" name="15" />
+   <point x="522" y="185" type="offcurve" name="14" />
+   <point x="604" y="270" type="offcurve" name="14" />
+   <point x="604" y="390" type="curve" smooth="yes" name="15" />
+   <point x="604" y="519" type="offcurve" name="14" />
+   <point x="521" y="598" type="offcurve" name="14" />
+   <point x="384" y="598" type="curve" smooth="yes" name="15" />
+   <point x="180" y="598" type="line" smooth="no" name="13" />
+   <point x="180" y="716" type="line" smooth="no" name="13" />
+   <point x="89" y="716" type="line" smooth="no" name="13" />
+   <point x="89" y="0" type="line" smooth="no" name="13" />
+   <point x="180" y="0" type="line" smooth="no" name="13" />
+  </contour>
+  <contour>
+   <point x="180" y="266" type="line" smooth="no" name="13" />
+   <point x="180" y="517" type="line" smooth="no" name="13" />
+   <point x="371" y="517" type="line" smooth="yes" name="15" />
+   <point x="456" y="517" type="offcurve" name="14" />
+   <point x="506" y="470" type="offcurve" name="14" />
+   <point x="506" y="391" type="curve" smooth="yes" name="15" />
+   <point x="506" y="313" type="offcurve" name="14" />
+   <point x="456" y="266" type="offcurve" name="14" />
+   <point x="371" y="266" type="curve" smooth="yes" name="15" />
+  </contour>
+ </outline>
+</glyph>

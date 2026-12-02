@@ -16,7 +16,7 @@ subsets: "latin"
 subsets: "latin-ext"
 subsets: "menu"
 source {
-  repository_url: "https://github.com/etunni/julee"
+  repository_url: "https://github.com/googlefonts/julee"
   commit: "9a2efe6783e9ea590cee62c8aec51670a3dec51d"
   files {
     source_file: "OFL.txt"

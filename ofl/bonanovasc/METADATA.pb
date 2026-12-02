@@ -39,7 +39,7 @@ subsets: "latin-ext"
 subsets: "menu"
 subsets: "vietnamese"
 source {
-  repository_url: "https://github.com/kosmynkab/Bona-Nova"
+  repository_url: "https://github.com/googlefonts/Bona-Nova"
   commit: "a5cbdfb8741af20ea5bfe252f0128beed6c8beed"
   files {
     source_file: "fonts/ttf/BonaNovaSC-Regular.ttf"

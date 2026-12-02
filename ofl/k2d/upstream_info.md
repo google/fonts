@@ -1,6 +1,30 @@
-# Investigation: K2D
+# K2D
 
-## Summary
+**Model**: Claude Opus 5.5
+**Date**: 2026-12-02
+
+**Repo**: https://github.com/googlefonts/K2D
+**Commit**: 5df785dc3b0d17e7b57eedb2f4139436dbeb6440
+**Upstream repo**: https://github.com/cadsondemak/K2D
+**Upstream commit**: 5df785dc3b0d17e7b57eedb2f4139436dbeb6440
+
+## Initial state
+
+The source block of METADATA.pb named the upstream repository, https://github.com/cadsondemak/K2D, at `5df785dc3b0d`.
+
+## Actions taken
+
+https://github.com/cadsondemak/K2D was forked into https://github.com/googlefonts/K2D, the googlefonts repository for this family. The fork holds `5df785dc3b0d` on its `master` branch. `repository_url` in METADATA.pb was changed to the fork; the commit and file mapping were left unchanged.
+
+## Final state
+
+The source is https://github.com/googlefonts/K2D at `5df785dc3b0d`, the same commit as before. The project is developed upstream at https://github.com/cadsondemak/K2D; that repository and commit are recorded here and in the commit message so that later upstream changes can be found and brought into the fork.
+
+## Previous investigation
+
+## Investigation: K2D
+
+### Summary
 
 | Field | Value |
 |-------|-------|
@@ -13,7 +37,7 @@
 | Status | complete |
 | Confidence | HIGH |
 
-## Source Data (METADATA.pb)
+### Source Data (METADATA.pb)
 
 ```
 source {
@@ -22,7 +46,7 @@ source {
 }
 ```
 
-## Investigation
+### Investigation
 
 The METADATA.pb for K2D has a source block with `repository_url` and `commit` but no `config_yaml` field. The upstream repository is `https://github.com/cadsondemak/K2D`, maintained by Cadson Demak.
 
@@ -42,6 +66,6 @@ This correctly references `source/K2D.glyphs` which is present at the referenced
 
 The copyright string in the font confirms the repository URL: "Copyright 2018 The K2D Project Authors (https://github.com/cadsondemak/K2D)".
 
-## Conclusion
+### Conclusion
 
 K2D is in a complete state. The METADATA.pb has `repository_url` and `commit` correctly set. A valid override `config.yaml` exists in google/fonts referencing `source/K2D.glyphs` which exists at the referenced commit. No `config_yaml` is needed in METADATA.pb. No action needed.

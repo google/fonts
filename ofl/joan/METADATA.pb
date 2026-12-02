@@ -16,7 +16,7 @@ subsets: "latin"
 subsets: "latin-ext"
 subsets: "menu"
 source {
-  repository_url: "https://github.com/PaoloBiagini/Joan"
+  repository_url: "https://github.com/googlefonts/Joan"
   commit: "981cb73299f7d9164eedcb647e57fb34c9dc1139"
   files {
     source_file: "OFL.txt"

@@ -16,7 +16,7 @@ subsets: "latin"
 subsets: "latin-ext"
 subsets: "menu"
 source {
-  repository_url: "https://github.com/balt-dev/bytesized-gf"
+  repository_url: "https://github.com/googlefonts/bytesized-gf"
   commit: "11abbf2db0602d93f35ec9d493a074e384f0cdb3"
   files {
     source_file: "OFL.txt"

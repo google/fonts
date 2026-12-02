@@ -27,7 +27,7 @@ axes {
   max_value: 700.0
 }
 source {
-  repository_url: "https://github.com/hafontia-zz/Fredoka-One"
+  repository_url: "https://github.com/googlefonts/Fredoka-One"
   commit: "35c584ff23450c9bcdf8819706e12fcdeefe1712"
   files {
     source_file: "OFL.txt"

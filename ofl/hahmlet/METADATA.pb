@@ -23,7 +23,7 @@ axes {
   max_value: 900.0
 }
 source {
-  repository_url: "https://github.com/hyper-type/hahmlet/"
+  repository_url: "https://github.com/googlefonts/hahmlet"
   commit: "106541144954a9b7037b8d3837097ba660312655"
   config_yaml: "sources/config.yaml"
   files {

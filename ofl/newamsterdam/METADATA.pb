@@ -16,7 +16,7 @@ subsets: "latin"
 subsets: "latin-ext"
 subsets: "menu"
 source {
-  repository_url: "https://github.com/vladimirnikolic1/NewAmsterdam"
+  repository_url: "https://github.com/googlefonts/NewAmsterdam"
   commit: "7a82ccc566f424481f09cb1ee0b1f43e42cf59fa"
   files {
     source_file: "OFL.txt"

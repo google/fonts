@@ -16,7 +16,7 @@ subsets: "latin"
 subsets: "latin-ext"
 subsets: "menu"
 source {
-  repository_url: "https://github.com/etunni/average"
+  repository_url: "https://github.com/googlefonts/average"
   commit: "6583341221fb0625ba1b9c3ee2a7490d57df951f"
   files {
     source_file: "OFL.txt"

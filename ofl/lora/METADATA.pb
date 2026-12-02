@@ -35,7 +35,7 @@ axes {
   max_value: 700.0
 }
 source {
-  repository_url: "https://github.com/cyrealtype/Lora-Cyrillic"
+  repository_url: "https://github.com/googlefonts/Lora-Cyrillic"
   commit: "403b1a66ca2e79f81d749c5299559e168591a4df"
   files {
     source_file: "OFL.txt"

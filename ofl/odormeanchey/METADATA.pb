@@ -16,7 +16,7 @@ subsets: "khmer"
 subsets: "latin"
 subsets: "menu"
 source {
-  repository_url: "https://github.com/danhhong/OdorMeanChey"
+  repository_url: "https://github.com/googlefonts/OdorMeanChey"
   commit: "aef50fea8910e7982fde427d114d8cfd6ccbbb9e"
   config_yaml: "Source/builder.yaml"
   files {

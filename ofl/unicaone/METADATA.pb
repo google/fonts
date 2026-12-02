@@ -17,7 +17,7 @@ subsets: "latin-ext"
 subsets: "menu"
 subsets: "vietnamese"
 source {
-  repository_url: "https://github.com/etunni/unica"
+  repository_url: "https://github.com/googlefonts/unica"
   commit: "e92da87539ff465aab50b7767512080bf71e39f1"
   files {
     source_file: "OFL.txt"

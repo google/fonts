@@ -31,7 +31,7 @@ axes {
   max_value: 800.0
 }
 source {
-  repository_url: "https://github.com/chankfonts/Teachers-fonts"
+  repository_url: "https://github.com/googlefonts/Teachers-fonts"
   commit: "71a4377cf26d6d016527557d2c8bd18894d0c7ad"
   files {
     source_file: "OFL.txt"

@@ -31,7 +31,7 @@ axes {
   max_value: 700.0
 }
 source {
-  repository_url: "https://github.com/Omnibus-Type/ArchivoNarrow"
+  repository_url: "https://github.com/googlefonts/ArchivoNarrow"
   commit: "9793ec77b6682a26bc7a6ed523ca65cc3cb90aec"
   files {
     source_file: "OFL.txt"

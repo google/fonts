@@ -1,8 +1,32 @@
-# Prata — Source Repository Investigation
+# Prata
+
+**Model**: Claude Opus 5.5
+**Date**: 2026-12-02
+
+**Repo**: https://github.com/googlefonts/Prata
+**Commit**: db5f3799a47eb51bbfe0cb572986d26b37f8ec9e
+**Upstream repo**: https://github.com/cyrealtype/Prata
+**Upstream commit**: db5f3799a47eb51bbfe0cb572986d26b37f8ec9e
+
+## Initial state
+
+The source block of METADATA.pb named the upstream repository, https://github.com/cyrealtype/Prata, at `db5f3799a47e`.
+
+## Actions taken
+
+https://github.com/cyrealtype/Prata was forked into https://github.com/googlefonts/Prata, the googlefonts repository for this family. The fork holds `db5f3799a47e` on its `master` branch. `repository_url` in METADATA.pb was changed to the fork; the commit and file mapping were left unchanged.
+
+## Final state
+
+The source is https://github.com/googlefonts/Prata at `db5f3799a47e`, the same commit as before. The project is developed upstream at https://github.com/cyrealtype/Prata; that repository and commit are recorded here and in the commit message so that later upstream changes can be found and brought into the fork.
+
+## Previous investigation
+
+## Prata — Source Repository Investigation
 
 **Model**: Claude Opus 4.6
 
-## Source Repository
+### Source Repository
 
 | Field | Value |
 |-------|-------|
@@ -13,15 +37,15 @@
 | Buildable | Yes |
 | Confidence | High (canonical designer repo) |
 
-## Notes
+### Notes
 
 Source repository for prata. Commit determined by date correlation with the last binary modification in google/fonts (2017-01-16).
 
-## Build Configuration (Override)
+### Build Configuration (Override)
 
 An override `config.yaml` has been created in the google/fonts family directory, referencing `Prata.glyphs (from upstream sources/config.yaml)` from `cyrealtype/Prata`. This is a best-effort starting point for reproducible builds — the shipped binary was likely built with different tool versions and may not match exactly.
 
-## Correction (2026-05-28) — override config source path
+### Correction (2026-05-28) — override config source path
 
 **Model**: Claude Opus 4.8
 

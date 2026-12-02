@@ -1,12 +1,36 @@
 # Big Shoulders Stencil Text
 
+**Model**: Claude Opus 5.5
+**Date**: 2026-12-02
+
+**Repo**: https://github.com/googlefonts/big_shoulders
+**Commit**: 41153e6fe01d218e933919a1d08c8e45065bc8fe
+**Upstream repo**: https://github.com/xotypeco/big_shoulders
+**Upstream commit**: 41153e6fe01d218e933919a1d08c8e45065bc8fe
+
+## Initial state
+
+The source block of METADATA.pb named the upstream repository, https://github.com/xotypeco/big_shoulders, at `41153e6fe01d`.
+
+## Actions taken
+
+https://github.com/xotypeco/big_shoulders was forked into https://github.com/googlefonts/big_shoulders, the googlefonts repository for this family. The fork holds `41153e6fe01d` on its `master` branch. `repository_url` in METADATA.pb was changed to the fork; the commit and file mapping were left unchanged.
+
+## Final state
+
+The source is https://github.com/googlefonts/big_shoulders at `41153e6fe01d`, the same commit as before. The project is developed upstream at https://github.com/xotypeco/big_shoulders; that repository and commit are recorded here and in the commit message so that later upstream changes can be found and brought into the fork.
+
+## Previous investigation
+
+## Big Shoulders Stencil Text
+
 **Status**: `complete`
 **Date**: 2026-02-26
 **Designer**: Patric King
 **License**: OFL
 **METADATA.pb**: `ofl/bigshouldersstenciltext/METADATA.pb`
 
-## Data
+### Data
 
 | Field | Value |
 |-------|-------|
@@ -15,12 +39,12 @@
 | Config YAML | Override config.yaml in google/fonts |
 | Source types | glyphs |
 
-## Methodology
+### Methodology
 
-### Repository URL
+#### Repository URL
 Documented in METADATA.pb `source.repository_url` and confirmed by the copyright string. All Big Shoulders variants share the same upstream repository.
 
-### Commit Hash
+#### Commit Hash
 **Binary-verified to be `2f924dd1205484c5e0054b1f3955f434224ba72e`**, not `41153e6fe01d218e933919a1d08c8e45065bc8fe` as previously recorded in the tracking data.
 
 Evidence for `2f924dd`:
@@ -33,7 +57,7 @@ The PR body mentioned `41153e6` because the PR was initially created referencing
 
 **Tracking data correction needed**: The tracking data and the pending branch `sources_info_2026-02-25` both incorrectly record `41153e6`. The correct commit is `2f924dd`.
 
-### Config YAML
+#### Config YAML
 An override `config.yaml` exists in the google/fonts family directory at `ofl/bigshouldersstenciltext/config.yaml`. It uses a recipe-based build that:
 1. Builds from `Big-Shoulders-Stencil/sources/BigShouldersStencil.glyphs`
 2. Subspaces to `opsz=10` (text optical size)
@@ -43,9 +67,9 @@ It also builds the SC variant (BigShouldersStencilTextSC) in the same config, us
 
 The METADATA.pb on main does NOT have a `commit` field. The commit was added on the `sources_info_2026-02-25` branch but with the incorrect value `41153e6`.
 
-## Evidence
+### Evidence
 
-### METADATA.pb source block (current main)
+#### METADATA.pb source block (current main)
 ```
 source {
   repository_url: "https://github.com/xotypeco/big_shoulders"
@@ -57,34 +81,34 @@ source {
 ```
 Note: No `commit` field on main branch.
 
-### google/fonts history
+#### google/fonts history
 - `659780b9a`: "Add config for parent bigshouldersstenciltext too" (override config.yaml added)
 - `4ea17f133` (2021-09-08): "Big Shoulders Stencil Text: Version 2.000 added (#3435)" -- squash merge references `2f924dd`
 - `5b89f827b`: "Big Shoulders Stencil Text: Version 1.000 added (#2743)" -- initial add from commit `3f1061046298`
 
-### PR #3435
+#### PR #3435
 - Title: "Big Shoulders Stencil Text: Version 2.000 added"
 - Author: vv-monsalve (Viviana Monsalve)
 - PR body references commit `41153e6` (initial PR creation)
 - Individual PR commits reference commit `2f924dd` (packager was re-run)
 
-### Binary verification
+#### Binary verification
 | Source | SHA256 |
 |--------|--------|
 | Upstream at `2f924dd` | `583e3423e62bb853b4970d7b10d44384d179d86e3e96a0bc54103cfbfb96a122` |
 | google/fonts current | `583e3423e62bb853b4970d7b10d44384d179d86e3e96a0bc54103cfbfb96a122` |
 | Upstream at `41153e6` | File path does not exist (`fonts/variable/text/` directory absent) |
 
-### Upstream repo cache
+#### Upstream repo cache
 - Cached at: `xotypeco/big_shoulders`
 - Commit `2f924dd1205484c5e0054b1f3955f434224ba72e` verified ("Merge pull request #40 from vv-monsalve/master", 2021-09-02)
 - `Big-Shoulders-Stencil/fonts/variable/text/BigShouldersStencilText[wght].ttf` exists at this commit
 
-## Confidence
+### Confidence
 
 **High**: Binary SHA256 verification conclusively proves `2f924dd` is the correct commit. Multiple sources (PR commits, squash merge message) corroborate this.
 
-## Notes
+### Notes
 - Part of the Big Shoulders superfamily (all in https://github.com/xotypeco/big_shoulders)
 - First added as v1.000 from commit `3f10610` (PR #2743), then updated to v2.000 from commit `2f924dd` (PR #3435)
 - The tracking data needs correction: should be `2f924dd`, not `41153e6`
@@ -93,7 +117,7 @@ Note: No `commit` field on main branch.
 - Date added to Google Fonts: 2020-10-13 (v1.000), updated 2021-09-08 (v2.000)
 
 
-## Correction (2026-05-28) — override config source path
+### Correction (2026-05-28) — override config source path
 
 **Model**: Claude Opus 4.8
 

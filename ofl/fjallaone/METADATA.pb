@@ -18,7 +18,7 @@ subsets: "latin-ext"
 subsets: "menu"
 subsets: "vietnamese"
 source {
-  repository_url: "https://github.com/SorkinType/FjallaOne"
+  repository_url: "https://github.com/googlefonts/FjallaOne"
   commit: "e5fcc44bb44b8a84debd0cc070bad1360cc91761"
   files {
     source_file: "OFL.txt"

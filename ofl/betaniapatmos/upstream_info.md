@@ -1,6 +1,30 @@
-# Betania Patmos - Investigation Report
+# Betania Patmos
 
-## Source Data (from tracking)
+**Model**: Claude Opus 5.5
+**Date**: 2026-12-02
+
+**Repo**: https://github.com/googlefonts/betania-patmos
+**Commit**: 08c83ac9540b0b2bf86ddf6b632651142f31a93c
+**Upstream repo**: https://github.com/huertatipografica/betania-patmos
+**Upstream commit**: 08c83ac9540b0b2bf86ddf6b632651142f31a93c
+
+## Initial state
+
+The source block of METADATA.pb named the upstream repository, https://github.com/huertatipografica/betania-patmos, at `08c83ac9540b`.
+
+## Actions taken
+
+https://github.com/huertatipografica/betania-patmos was forked into https://github.com/googlefonts/betania-patmos, the googlefonts repository for this family. The fork holds `08c83ac9540b` on its `main` branch. `repository_url` in METADATA.pb was changed to the fork; the commit, config and file mapping were left unchanged.
+
+## Final state
+
+The source is https://github.com/googlefonts/betania-patmos at `08c83ac9540b`, the same commit as before. The project is developed upstream at https://github.com/huertatipografica/betania-patmos; that repository and commit are recorded here and in the commit message so that later upstream changes can be found and brought into the fork.
+
+## Previous investigation
+
+## Betania Patmos - Investigation Report
+
+### Source Data (from tracking)
 
 | Field | Value |
 |-------|-------|
@@ -11,17 +35,17 @@
 | Status | complete |
 | Category | HANDWRITING |
 
-## How the Repository URL Was Found
+### How the Repository URL Was Found
 
 The repository URL `https://github.com/huertatipografica/betania-patmos` was present in the METADATA.pb file's source block from the initial onboarding. The URL is also referenced in the copyright string: "Copyright 2024 The Betania Patmos Project Authors (https://github.com/huertatipografica/betania-patmos)". The onboarding commit message explicitly confirms: "Taken from the upstream repo https://github.com/huertatipografica/betania-patmos at commit ...".
 
-## How the Commit Hash Was Determined
+### How the Commit Hash Was Determined
 
 The commit hash `08c83ac9540b0b2bf86ddf6b632651142f31a93c` was present in the METADATA.pb source block from the initial onboarding. The onboarding commit (`9adc7b48d`) by Emma Marichal (2026-01-15) explicitly states: "Taken from the upstream repo https://github.com/huertatipografica/betania-patmos at commit https://github.com/huertatipografica/betania-patmos/commit/08c83ac9540b0b2bf86ddf6b632651142f31a93c".
 
 Verification via GitHub API confirms the commit exists and is dated 2026-01-15T11:02:53Z, with message "Merge pull request #4 from emmamarichal/main - build fonts". This is a merge commit from Emma Marichal's PR that built the fonts, which was created on the same day the font was onboarded to Google Fonts. The timeline is consistent.
 
-## Config YAML Status
+### Config YAML Status
 
 - **Path**: `sources/config.yaml`
 - **Exists at recorded commit**: Yes, verified via GitHub API
@@ -30,7 +54,7 @@ Verification via GitHub API confirms the commit exists and is dated 2026-01-15T1
 - **No override config.yaml** exists in the google/fonts family directory
 - **Important**: The config.yaml only references one source file (`betania-patmos.glyphs`), yet the repo produces multiple font families (Betania Patmos, GDL, Guide Line, In, and InGDL). This single config likely generates all variants from the same Glyphs source.
 
-## Verification
+### Verification
 
 1. Commit hash `08c83ac9540b0b2bf86ddf6b632651142f31a93c` verified to exist via GitHub API
 2. Commit is dated 2026-01-15, same day as the google/fonts onboarding commit - timeline is consistent
@@ -39,16 +63,16 @@ Verification via GitHub API confirms the commit exists and is dated 2026-01-15T1
 5. Repository URL confirmed accessible
 6. The `branch: "main"` field is correct
 
-## Confidence Level
+### Confidence Level
 
 **High** - The repository URL and commit hash are well-documented with full provenance in the onboarding commit message. The commit was created by Emma Marichal on the same day she onboarded the font, indicating a clean workflow. All file paths are verified.
 
-## Open Questions
+### Open Questions
 
 1. The METADATA.pb source block is missing the `config_yaml` field. Should `config_yaml: "sources/config.yaml"` be added to the METADATA.pb, or should an override config be placed in the google/fonts family directory?
 2. There is a fifth variant "BetaniaPatmosInGDL" in the upstream repo's fonts/ttf directory that does not appear to have been onboarded to Google Fonts.
 
-## Recent upstream/main activity (post-investigation)
+### Recent upstream/main activity (post-investigation)
 
 The Betania Patmos family was onboarded to google/fonts in January 2026 as part of a 5-variant set (Patmos, In, GDL, In GDL, GuideLine) sharing the same upstream `huertatipografica/betania-patmos` at commit `08c83ac9540b0b2bf86ddf6b632651142f31a93c`.
 

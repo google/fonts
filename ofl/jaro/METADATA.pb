@@ -22,7 +22,7 @@ axes {
   max_value: 72.0
 }
 source {
-  repository_url: "https://github.com/agyeiarcher/Jaro"
+  repository_url: "https://github.com/googlefonts/Jaro"
   commit: "51096c4f8e9e0076709d509b905741470beb972d"
   files {
     source_file: "OFL.txt"

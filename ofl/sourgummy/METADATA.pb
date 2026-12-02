@@ -35,7 +35,7 @@ axes {
   max_value: 900.0
 }
 source {
-  repository_url: "https://github.com/eifetx/Sour-Gummy-Fonts"
+  repository_url: "https://github.com/googlefonts/Sour-Gummy-Fonts"
   commit: "36ed784f767ea3c7a56d8141ab187e49d3e9bb8d"
   files {
     source_file: "OFL.txt"

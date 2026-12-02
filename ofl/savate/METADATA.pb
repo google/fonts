@@ -30,7 +30,7 @@ axes {
   max_value: 900.0
 }
 source {
-  repository_url: "https://github.com/maxesnee/savate"
+  repository_url: "https://github.com/googlefonts/savate"
   config_yaml: "sources/config.yaml"
   commit: "ca21a81c2b28507638e9290e9d2c26ff863dd32d"
   files {

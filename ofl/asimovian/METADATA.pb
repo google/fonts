@@ -17,7 +17,7 @@ subsets: "latin-ext"
 subsets: "menu"
 subsets: "vietnamese"
 source {
-  repository_url: "https://github.com/carolinashort/asimovian"
+  repository_url: "https://github.com/googlefonts/asimovian"
   commit: "ae24db36d32c554da5a4a831663700c18d1360cf"
   config_yaml: "sources/config.yaml"
   files {

@@ -17,7 +17,7 @@ subsets: "latin"
 subsets: "latin-ext"
 subsets: "menu"
 source {
-  repository_url: "https://github.com/skugiz/liter"
+  repository_url: "https://github.com/googlefonts/liter"
   commit: "3808843f982fae783aedd11d2f6ed8956f37fa04"
   files {
     source_file: "OFL.txt"

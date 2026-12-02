@@ -45,7 +45,7 @@ subsets: "latin"
 subsets: "latin-ext"
 subsets: "menu"
 source {
-  repository_url: "https://github.com/balsamiq/balsamiqsans"
+  repository_url: "https://github.com/googlefonts/balsamiqsans"
   commit: "b1dca64c3ceeaa3c274f69fae5a6f508b9a4dcc4"
   archive_url: "https://github.com/balsamiq/balsamiqsans/releases/download/1.020/balsamiqsans-fonts.zip"
   files {

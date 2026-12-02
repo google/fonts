@@ -1,12 +1,36 @@
 # Andada Pro
 
+**Model**: Claude Opus 5.5
+**Date**: 2026-12-02
+
+**Repo**: https://github.com/googlefonts/Andada-Pro
+**Commit**: a0b87b947003dee6c615809d3eebc8c1334dc575
+**Upstream repo**: https://github.com/huertatipografica/Andada-Pro
+**Upstream commit**: a0b87b947003dee6c615809d3eebc8c1334dc575
+
+## Initial state
+
+The source block of METADATA.pb named the upstream repository, https://github.com/huertatipografica/Andada-Pro, at `a0b87b947003`.
+
+## Actions taken
+
+https://github.com/huertatipografica/Andada-Pro was forked into https://github.com/googlefonts/Andada-Pro, the googlefonts repository for this family. The fork holds `a0b87b947003` on its `master` branch. `repository_url` in METADATA.pb was changed to the fork; the commit, config and file mapping were left unchanged.
+
+## Final state
+
+The source is https://github.com/googlefonts/Andada-Pro at `a0b87b947003`, the same commit as before. The project is developed upstream at https://github.com/huertatipografica/Andada-Pro; that repository and commit are recorded here and in the commit message so that later upstream changes can be found and brought into the fork.
+
+## Previous investigation
+
+## Andada Pro
+
 **Date investigated**: 2026-03-03
 **Model**: Claude Opus 4.6
 **Status**: complete
 **Designer**: HT Fonts, Carolina Giovagnoli
 **METADATA.pb path**: `ofl/andadapro/METADATA.pb`
 
-## Source Data
+### Source Data
 | Field | Value |
 |-------|-------|
 | Repository URL | https://github.com/huertatipografica/Andada-Pro |
@@ -14,7 +38,7 @@
 | Config YAML | `sources/build.yaml` |
 | Branch | `master` |
 
-## How the Repository URL Was Found
+### How the Repository URL Was Found
 
 The repository URL `https://github.com/huertatipografica/Andada-Pro` was already present in the METADATA.pb source block. It is confirmed by:
 
@@ -22,7 +46,7 @@ The repository URL `https://github.com/huertatipografica/Andada-Pro` was already
 2. The cached clone at `huertatipografica/Andada-Pro` has its remote origin set to the same URL.
 3. The copyright string in METADATA.pb references `https://github.com/huertatipografica/Andada` (an older repo name), while the actual upstream repo is `Andada-Pro` -- a separate repository for the "Pro" variant.
 
-## How the Commit Hash Was Identified
+### How the Commit Hash Was Identified
 
 The commit hash `a0b87b947003dee6c615809d3eebc8c1334dc575` is confirmed through multiple lines of evidence:
 
@@ -36,11 +60,11 @@ The commit hash `a0b87b947003dee6c615809d3eebc8c1334dc575` is confirmed through 
 
 4. **Commit is HEAD of master**: This commit (`a0b87b9`) is the latest commit on the master branch at the time it was used. The HEAD is currently detached at this commit in the cached repo, and there are no subsequent commits on master (though there are later commits on the branch after this point, totaling 27+ additional commits since then for version 3.005 and beyond).
 
-### Prior onboarding (PR #3430)
+#### Prior onboarding (PR #3430)
 
 An earlier onboarding attempt in PR #3430 (merged 2021-05-21) used commit `129785ebf91d19507bb77f321d20c0c3114cbea5`. That version was later superseded by PR #3693 with the current commit, which updated the font binaries to reflect ligature fixes and other refinements made by Carolina Giovagnoli between May and August 2021.
 
-## How Config YAML Was Resolved
+### How Config YAML Was Resolved
 
 The `sources/build.yaml` file exists at the referenced commit. Its contents at commit `a0b87b9` are:
 
@@ -56,7 +80,7 @@ familyName: Andada Pro
 
 This is a valid gftools-builder configuration referencing two `.glyphs` source files (both present in the `sources/` directory at the same commit). No override config.yaml is needed in google/fonts since the upstream config is present and correct.
 
-## Conclusion
+### Conclusion
 
 The METADATA.pb source block for Andada Pro is **complete and verified**. All fields are correct:
 

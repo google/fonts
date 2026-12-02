@@ -19,7 +19,7 @@ subsets: "latin"
 subsets: "latin-ext"
 subsets: "menu"
 source {
-  repository_url: "https://github.com/NaN-xyz/Rubik-Filtered"
+  repository_url: "https://github.com/googlefonts/Rubik-Filtered"
   commit: "ce04d776b395e0f8dc68984778a1a467680f4c7e"
   config_yaml: "vinyl/sources/vinyl.yaml"
   files {

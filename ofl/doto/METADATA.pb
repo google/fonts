@@ -26,7 +26,7 @@ axes {
   max_value: 900.0
 }
 source {
-  repository_url: "https://github.com/oliverlalan/Doto"
+  repository_url: "https://github.com/googlefonts/Doto"
   commit: "1c587f2eed62cb257055540ac2a15f356070414f"
   files {
     source_file: "OFL.txt"

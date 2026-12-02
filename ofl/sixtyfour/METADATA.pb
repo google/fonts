@@ -28,7 +28,7 @@ axes {
   max_value: 100.0
 }
 source {
-  repository_url: "https://github.com/jenskutilek/homecomputer-fonts"
+  repository_url: "https://github.com/googlefonts/homecomputer-fonts"
   commit: "09b2f79d686453d3bc160d04a687488e66962c43"
   config_yaml: "Sixtyfour/sources/config.yaml"
   files {
@@ -43,7 +43,7 @@ source {
     source_file: "Sixtyfour/fonts/variable/Sixtyfour[BLED,SCAN].ttf"
     dest_file: "Sixtyfour[BLED,SCAN].ttf"
   }
-  branch: "master"
+  branch: "main"
 }
 minisite_url: "https://jenskutilek.github.io/homecomputer-fonts/documentation/demo-sixtyfour.html"
 stroke: "SANS_SERIF"

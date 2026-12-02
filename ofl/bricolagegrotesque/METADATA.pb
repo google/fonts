@@ -32,7 +32,7 @@ axes {
   max_value: 800.0
 }
 source {
-  repository_url: "https://github.com/ateliertriay/bricolage"
+  repository_url: "https://github.com/googlefonts/bricolage"
   commit: "84745e5b96261ae5f8c6c856e262fe78d1d6efdd"
   files {
     source_file: "OFL.txt"

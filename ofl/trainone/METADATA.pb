@@ -18,7 +18,7 @@ subsets: "latin"
 subsets: "latin-ext"
 subsets: "menu"
 source {
-  repository_url: "https://github.com/fontworks-fonts/Train"
+  repository_url: "https://github.com/googlefonts/Train"
   files {
     source_file: "fonts/ttf/TrainOne-Regular.ttf"
     dest_file: "TrainOne-Regular.ttf"

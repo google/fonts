@@ -18,7 +18,7 @@ subsets: "latin-ext"
 subsets: "menu"
 subsets: "vietnamese"
 source {
-  repository_url: "https://github.com/carolinashort/MyNerve"
+  repository_url: "https://github.com/googlefonts/MyNerve"
   commit: "4220ec76c588d97b43757c5332b0aa45ed9a52f3"
   files {
     source_file: "OFL.txt"

@@ -31,7 +31,7 @@ axes {
   max_value: 900.0
 }
 source {
-  repository_url: "https://github.com/Omnibus-Type/Grenze"
+  repository_url: "https://github.com/googlefonts/Grenze"
   commit: "e1be2f305f7b9490dcfd12e799e2dbc2c0cda6eb"
   files {
     source_file: "fonts/variable/Grenze[wght].ttf"

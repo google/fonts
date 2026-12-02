@@ -16,7 +16,7 @@ subsets: "latin"
 subsets: "latin-ext"
 subsets: "menu"
 source {
-  repository_url: "https://github.com/docrepair-fonts/lugrasimo-fonts"
+  repository_url: "https://github.com/googlefonts/lugrasimo-fonts"
   commit: "40395a6877a6bcdfe74deb2a7e355c0a4c7228e7"
   files {
     source_file: "OFL.txt"

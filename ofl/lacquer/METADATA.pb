@@ -15,6 +15,6 @@ fonts {
 subsets: "latin"
 subsets: "menu"
 source {
-  repository_url: "https://github.com/Lacquer-Font/Lacquer"
+  repository_url: "https://github.com/googlefonts/Lacquer"
   commit: "efffa0e54fbf2a6cd5e1b3909a9a8082cab61b5a"
 }

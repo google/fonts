@@ -24,6 +24,6 @@ fonts {
 subsets: "menu"
 subsets: "latin"
 source {
-  repository_url: "https://github.com/theleagueof/fanwood"
+  repository_url: "https://github.com/googlefonts/fanwood"
   commit: "cbaaed9704e7d37d3dcdbdf0b472e9efd0e39432"
 }

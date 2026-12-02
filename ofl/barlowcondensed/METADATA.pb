@@ -170,6 +170,6 @@ subsets: "latin-ext"
 subsets: "menu"
 subsets: "vietnamese"
 source {
-  repository_url: "https://github.com/jpt/barlow"
+  repository_url: "https://github.com/googlefonts/barlow"
   commit: "b4726ddf91525818e85e5fce111c285b9273d764"
 }

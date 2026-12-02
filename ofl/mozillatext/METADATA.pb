@@ -21,7 +21,7 @@ axes {
   max_value: 700.0
 }
 source {
-  repository_url: "https://github.com/mozilla/mozilla-text-type"
+  repository_url: "https://github.com/googlefonts/mozilla-text-type"
   commit: "5ff275ec4906665df3126ad88c70ffd19d770335"
   config_yaml: "sources/config.yaml"
   archive_url: "https://github.com/mozilla/mozilla-text-type/releases/download/v1.00/mozilla-text-type-v1.00.zip"

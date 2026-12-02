@@ -23,7 +23,7 @@ axes {
   max_value: 700.0
 }
 source {
-  repository_url: "https://github.com/Gue3bara/Lemonada"
+  repository_url: "https://github.com/googlefonts/Lemonada"
   commit: "21a53a1760f6f3c3e585bc50bc3463e97f1fa7e6"
   config_yaml: "sources/config.yaml"
 }

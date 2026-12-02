@@ -23,7 +23,7 @@ axes {
   max_value: 900.0
 }
 source {
-  repository_url: "https://github.com/Mestaratype/AlYamama"
+  repository_url: "https://github.com/googlefonts/AlYamama"
   commit: "aecc9e395072c0e1d4cdd9dc296c0da5744f3360"
   config_yaml: "sources/config.yaml"
   files {

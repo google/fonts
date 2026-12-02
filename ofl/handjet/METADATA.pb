@@ -42,7 +42,7 @@ registry_default_overrides {
   value: 2.0
 }
 source {
-  repository_url: "https://github.com/rosettatype/handjet"
+  repository_url: "https://github.com/googlefonts/handjet"
   commit: "3918b7798e06c81da6bc558e88dfddd5a6b49807"
   files {
     source_file: "OFL.txt"

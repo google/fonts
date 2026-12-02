@@ -35,7 +35,7 @@ axes {
   max_value: 700.0
 }
 source {
-  repository_url: "https://github.com/Instrument/instrument-sans"
+  repository_url: "https://github.com/googlefonts/instrument-sans"
   commit: "7fa22308a3d0c94ee2b3cd537a1196b65db34a3e"
   files {
     source_file: "OFL.txt"

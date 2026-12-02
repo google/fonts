@@ -19,7 +19,7 @@ subsets: "menu"
 subsets: "symbols"
 subsets: "vietnamese"
 source {
-  repository_url: "https://github.com/Afrotype/tac"
+  repository_url: "https://github.com/googlefonts/tac"
   commit: "85b9001fb4c9f6801808de5ee2f5e257ad062856"
   files {
     source_file: "OFL.txt"

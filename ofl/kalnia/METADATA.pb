@@ -27,7 +27,7 @@ axes {
   max_value: 700.0
 }
 source {
-  repository_url: "https://github.com/fridamedrano/Kalnia-Typeface"
+  repository_url: "https://github.com/googlefonts/Kalnia-Typeface"
   commit: "b58d2689de548478ed6cee6937c37eabc4140958"
   files {
     source_file: "OFL.txt"

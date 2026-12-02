@@ -1,6 +1,30 @@
-# Investigation Report: Fauna One
+# Fauna One
 
-## Family Overview
+**Model**: Claude Opus 5.5
+**Date**: 2026-12-02
+
+**Repo**: https://github.com/googlefonts/fauna-one
+**Commit**: ed89976413a322f9d84aae5d97c17cfe5cf0d95d
+**Upstream repo**: https://github.com/etunni/fauna-one
+**Upstream commit**: ed89976413a322f9d84aae5d97c17cfe5cf0d95d
+
+## Initial state
+
+The source block of METADATA.pb named the upstream repository, https://github.com/etunni/fauna-one, at `ed89976413a3`.
+
+## Actions taken
+
+https://github.com/etunni/fauna-one was forked into https://github.com/googlefonts/fauna-one, the googlefonts repository for this family. The fork holds `ed89976413a3` on its `master` branch. `repository_url` in METADATA.pb was changed to the fork; the commit and file mapping were left unchanged.
+
+## Final state
+
+The source is https://github.com/googlefonts/fauna-one at `ed89976413a3`, the same commit as before. The project is developed upstream at https://github.com/etunni/fauna-one; that repository and commit are recorded here and in the commit message so that later upstream changes can be found and brought into the fork.
+
+## Previous investigation
+
+## Investigation Report: Fauna One
+
+### Family Overview
 
 - **Family name**: Fauna One
 - **Designer**: Eduardo Tunni
@@ -9,13 +33,13 @@
 - **Date added to Google Fonts**: 2013-06-05
 - **Subsets**: latin, latin-ext, menu
 
-## Upstream Repository
+### Upstream Repository
 
 - **URL**: https://github.com/etunni/fauna-one
 - **Branch**: master
 - **Status**: Active, clean, up-to-date
 
-## Source Block in METADATA.pb
+### Source Block in METADATA.pb
 
 The METADATA.pb already contains a complete source block:
 
@@ -35,9 +59,9 @@ source {
 }
 ```
 
-## Commit Hash Verification
+### Commit Hash Verification
 
-### Referenced Commit
+#### Referenced Commit
 
 - **Hash**: `ed89976413a322f9d84aae5d97c17cfe5cf0d95d`
 - **Date**: 2023-01-26 10:41:50 -0300
@@ -45,30 +69,30 @@ source {
 - **Message**: "Merge pull request #1 from emmamarichal/master -- Fauna upgrade"
 - **Is HEAD**: Yes, this is the latest commit on the master branch
 
-### Timeline of Events
+#### Timeline of Events
 
 1. **2023-01-25/26**: Emma Marichal (emmamarichal) submitted upstream PR #1 "Fauna upgrade" to etunni/fauna-one, which added `.glyphs` sources, restructured the repo (removed old UFO sources, added compiled fonts to `fonts/` directory), added `requirements.txt`, and updated `OFL.txt`.
 2. **2023-01-26 13:41 UTC**: Eduardo Tunni merged upstream PR #1.
 3. **2023-01-26 13:59 UTC**: Emma Marichal created the gftools-packager commit (fb14d63) in google/fonts referencing commit `ed89976`.
 4. **2023-01-31 10:35 UTC**: Marc Foley (m4rc1e) merged google/fonts PR #5833.
 
-### Binary Verification
+#### Binary Verification
 
 The font binary `FaunaOne-Regular.ttf` in google/fonts matches the one in the upstream repo at the referenced commit:
 - **SHA256**: `3c636067331e86fbf349924f3c1964155b99072a390caaffe60ce6c0866363fe` (identical in both locations)
 
-### Assessment
+#### Assessment
 
 The commit hash is **correct**. The referenced commit `ed89976` is the tip of the master branch and represents the merge of Emma Marichal's upgrade PR. The timeline is consistent: the upstream PR was merged the same day as the gftools-packager commit was created, and the google/fonts PR was merged 5 days later. No additional upstream commits exist after this hash.
 
-## Build Configuration (config.yaml)
+### Build Configuration (config.yaml)
 
-### Upstream Repository
+#### Upstream Repository
 
 The upstream repo does **not** contain a `config.yaml` file. However, it does contain gftools-builder compatible sources:
 - `sources/FaunaOne.glyphs` (Glyphs format source file)
 
-### Override config.yaml in google/fonts
+#### Override config.yaml in google/fonts
 
 An override `config.yaml` exists at `ofl/faunaone/config.yaml` in google/fonts:
 
@@ -82,7 +106,7 @@ This was added via commit `18b0d776c` ("sources info for Fauna One: Version 2.00
 
 The `config_yaml` field is correctly **not set** in METADATA.pb, since google-fonts-sources auto-detects the local override.
 
-## History in google/fonts
+### History in google/fonts
 
 1. **2015-03-07**: Initial commit (90abd17) by Dave Crossland with `FaunaOne-Regular.ttf` (30,244 bytes)
 2. **2021-11-01**: Temporarily removed in a deploy commit (76adaf1) but subsequently restored
@@ -91,7 +115,7 @@ The `config_yaml` field is correctly **not set** in METADATA.pb, since google-fo
 5. **2024-04-03**: Simon Cozens merged upstream.yaml data into METADATA.pb (66f91f1), adding `files {}` entries and `branch` field
 6. **Later**: Override `config.yaml` added as part of batch generation (18b0d77)
 
-## Conclusion
+### Conclusion
 
 - **Status**: complete
 - **Confidence**: HIGH

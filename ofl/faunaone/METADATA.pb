@@ -16,7 +16,7 @@ subsets: "latin"
 subsets: "latin-ext"
 subsets: "menu"
 source {
-  repository_url: "https://github.com/etunni/fauna-one"
+  repository_url: "https://github.com/googlefonts/fauna-one"
   commit: "ed89976413a322f9d84aae5d97c17cfe5cf0d95d"
   files {
     source_file: "OFL.txt"

@@ -48,7 +48,7 @@ axes {
   max_value: 800.0
 }
 source {
-  repository_url: "https://github.com/arrowtype/shantell-sans"
+  repository_url: "https://github.com/googlefonts/shantell-sans"
   commit: "68f5eca1490a58973b2a814d3a7d0f61291fd0c9"
   files {
     source_file: "OFL.txt"

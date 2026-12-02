@@ -62,7 +62,7 @@ subsets: "latin-ext"
 subsets: "menu"
 subsets: "tifinagh"
 source {
-  repository_url: "https://github.com/silnrsi/font-akatab"
+  repository_url: "https://github.com/googlefonts/font-akatab"
   commit: "54e989b80bf4c99a2b16dc40710083b2b80ebaef"
   archive_url: "https://github.com/silnrsi/font-akatab/releases/download/v4.000/Akatab-4.000.zip"
   files {

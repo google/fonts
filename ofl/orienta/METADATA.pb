@@ -16,7 +16,7 @@ subsets: "latin"
 subsets: "latin-ext"
 subsets: "menu"
 source {
-  repository_url: "https://github.com/etunni/orienta"
+  repository_url: "https://github.com/googlefonts/orienta"
   commit: "18d3b4ce823c8a5b374023c559cf6d2b2bd505a2"
   files {
     source_file: "OFL.txt"

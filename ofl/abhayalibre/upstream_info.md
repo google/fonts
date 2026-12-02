@@ -1,12 +1,36 @@
 # Abhaya Libre
 
+**Model**: Claude Opus 5.5
+**Date**: 2026-12-02
+
+**Repo**: https://github.com/googlefonts/abhaya-libre-font
+**Commit**: ade314aa678ceb44f892ed58169c6b270c775d02
+**Upstream repo**: https://github.com/mooniak/abhaya-libre-font
+**Upstream commit**: ade314aa678ceb44f892ed58169c6b270c775d02
+
+## Initial state
+
+The source block of METADATA.pb named the upstream repository, https://github.com/mooniak/abhaya-libre-font, at `ade314aa678c`.
+
+## Actions taken
+
+https://github.com/mooniak/abhaya-libre-font was forked into https://github.com/googlefonts/abhaya-libre-font, the googlefonts repository for this family. The fork holds `ade314aa678c` on its `dev` branch. `repository_url` in METADATA.pb was changed to the fork; the commit and file mapping were left unchanged.
+
+## Final state
+
+The source is https://github.com/googlefonts/abhaya-libre-font at `ade314aa678c`, the same commit as before. The project is developed upstream at https://github.com/mooniak/abhaya-libre-font; that repository and commit are recorded here and in the commit message so that later upstream changes can be found and brought into the fork.
+
+## Previous investigation
+
+## Abhaya Libre
+
 **Date investigated**: 2026-03-03
 **Model**: Claude Opus 4.6
 **Status**: complete
 **Designer**: Mooniak
 **METADATA.pb path**: `ofl/abhayalibre/METADATA.pb`
 
-## Source Data
+### Source Data
 
 | Field | Value |
 |-------|-------|
@@ -15,11 +39,11 @@
 | Config YAML | `sources/config.yaml` (upstream) + local override `config.yaml` in google/fonts |
 | Branch | main |
 
-## How the Repository URL Was Found
+### How the Repository URL Was Found
 
 The repository URL `https://github.com/mooniak/abhaya-libre-font` was first added to METADATA.pb in commit `aec1b9f3e` (2023-12-20, "Add upstream repository URL"). The URL is consistent with the font's copyright notice, which lists "Mooniak (hello@mooniak.com)" as one of the copyright holders. The repo exists, is publicly accessible, and contains the source files for this font family.
 
-## How the Commit Hash Was Identified
+### How the Commit Hash Was Identified
 
 The commit hash has gone through three iterations in METADATA.pb:
 
@@ -33,7 +57,7 @@ The commit hash has gone through three iterations in METADATA.pb:
 
 **Important note**: The fonts currently in google/fonts are static TTFs from 2017 (v1.050). The upstream repo has undergone significant development since then (v2-dev branch merged in 2024, plus contributions from Yanone in 2025). The current upstream sources would produce different fonts than what is in google/fonts.
 
-## How Config YAML Was Resolved
+### How Config YAML Was Resolved
 
 **Upstream config** at commit `f53da707`: `sources/config.yaml` exists and references:
 ```yaml
@@ -61,7 +85,7 @@ This override builds **static** fonts, matching what's in google/fonts. However,
 
 The METADATA.pb currently sets `config_yaml: "sources/config.yaml"` pointing to the upstream config. Since a local override also exists, this creates potential confusion. Per project policy, when an override `config.yaml` exists in google/fonts, the `config_yaml` field can be omitted from METADATA.pb.
 
-## Conclusion
+### Conclusion
 
 The source block is technically complete but has internal inconsistencies:
 
@@ -75,14 +99,14 @@ The source block is technically complete but has internal inconsistencies:
 - Fix the local override config to reference `sources/glyphs/Abhaya-Masters.glyphs` (which exists at `ade314aa`) -- this path is actually correct for the onboarding-era commit
 - These changes would make the data internally consistent: the commit hash matches the era when fonts were built, and the local override config references a source path that exists at that commit
 
-## fontc_crater Build Fix (2026-05-21)
+### fontc_crater Build Fix (2026-05-21)
 
 **Model**: Claude Opus 4.7
 
-### Initial state
+#### Initial state
 METADATA.pb recorded `commit: f53da70786fe1dba6193bdbd45a2c4159e511079` (2024-05-31) and `config_yaml: "sources/config.yaml"`. The override `config.yaml` referenced `sources/glyphs/Abhaya-Masters.glyphs`, a path that does not exist at `f53da70`. fontc_crater failed with `missing source 'sources/glyphs/Abhaya-Masters.glyphs'`.
 
-### Investigation
+#### Investigation
 The "Recommended corrections" identified above were verified against the upstream repo:
 - Commit `ade314aa678ceb44f892ed58169c6b270c775d02` (2017-02-16, "Adding description for Google Fonts") exists and is the onboarding-era commit, one day before the fonts were added to google/fonts via PR #665 (2017-02-17, v1.050).
 - `sources/glyphs/Abhaya-Masters.glyphs` exists at `ade314aa` (it was renamed away only later, in `71089b83`, 2017-10-22).
@@ -90,11 +114,11 @@ The "Recommended corrections" identified above were verified against the upstrea
 
 The alternative of keeping `f53da70` would make fontc_crater pass but build the 2024 variable-era sources, which do not correspond to the shipped 2017 static v1.050 binaries.
 
-### Actions taken
+#### Actions taken
 Per the recommended corrections and the project policy of referencing the exact onboarding commit:
 - `source.commit` was changed from `f53da70` to `ade314aa678ceb44f892ed58169c6b270c775d02`.
 - The `config_yaml: "sources/config.yaml"` field was removed from METADATA.pb (no such file exists at the onboarding commit; the local override is auto-detected).
 - The override `config.yaml` retains `sources/glyphs/Abhaya-Masters.glyphs`, which exists at `ade314aa`.
 
-### Final state
+#### Final state
 METADATA.pb references the onboarding-era commit `ade314aa`, at which the override config's `sources/glyphs/Abhaya-Masters.glyphs` source exists. The metadata is now internally consistent and the fontc_crater build can locate the source.

@@ -53,7 +53,7 @@ subsets: "latin-ext"
 subsets: "menu"
 subsets: "sinhala"
 source {
-  repository_url: "https://github.com/mooniak/abhaya-libre-font"
+  repository_url: "https://github.com/googlefonts/abhaya-libre-font"
   commit: "ade314aa678ceb44f892ed58169c6b270c775d02"
 }
 primary_script: "Sinh"

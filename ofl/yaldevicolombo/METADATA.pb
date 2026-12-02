@@ -58,7 +58,7 @@ fonts {
   copyright: "Copyright (c) 2015-2016 Mooniak (hello@mooniak.com) Copyright (c) 2015 Sol Matas (sol@sonnenshine.com.ar) "
 }
 source {
-  repository_url: "https://github.com/mooniak/yaldevi-font"
+  repository_url: "https://github.com/googlefonts/yaldevi-font"
   commit: "bd4f7c3222d4508c61bdcdc33467f5a865470370"
   files {
     source_file: "fonts/YaldeviColombo/ttf/YaldeviColombo-Bold.ttf"

@@ -17,7 +17,7 @@ subsets: "latin-ext"
 subsets: "menu"
 subsets: "vietnamese"
 source {
-  repository_url: "https://github.com/batsimadz/Sankofa-Display"
+  repository_url: "https://github.com/googlefonts/Sankofa-Display"
   commit: "078848b9058a9e51b36ac4602c7c7424d34bef21"
   files {
     source_file: "OFL.txt"

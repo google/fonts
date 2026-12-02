@@ -16,7 +16,7 @@ subsets: "latin"
 subsets: "latin-ext"
 subsets: "menu"
 source {
-  repository_url: "https://github.com/kevinnseptian/SEKUYA"
+  repository_url: "https://github.com/googlefonts/SEKUYA"
   commit: "74983eccdc3ee4233b3729132398e78eac409d04"
   config_yaml: "sources/config.yaml"
   files {

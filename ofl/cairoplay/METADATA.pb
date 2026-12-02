@@ -28,7 +28,7 @@ axes {
   max_value: 1000.0
 }
 source {
-  repository_url: "https://github.com/Gue3bara/Cairo"
+  repository_url: "https://github.com/googlefonts/Cairo"
   commit: "73d16933c6a0f341c27a69e401da83dcb0d53114"
   config_yaml: "sources/cairoplay.yaml"
   files {

@@ -1,6 +1,30 @@
-# Investigation: Cairo Play
+# Cairo Play
 
-## Summary
+**Model**: Claude Opus 5.5
+**Date**: 2026-12-02
+
+**Repo**: https://github.com/googlefonts/Cairo
+**Commit**: 73d16933c6a0f341c27a69e401da83dcb0d53114
+**Upstream repo**: https://github.com/Gue3bara/Cairo
+**Upstream commit**: 73d16933c6a0f341c27a69e401da83dcb0d53114
+
+## Initial state
+
+The source block of METADATA.pb named the upstream repository, https://github.com/Gue3bara/Cairo, at `73d16933c6a0`.
+
+## Actions taken
+
+https://github.com/Gue3bara/Cairo was forked into https://github.com/googlefonts/Cairo, the googlefonts repository for this family. The fork holds `73d16933c6a0` on its `master` branch. `repository_url` in METADATA.pb was changed to the fork; the commit, config and file mapping were left unchanged.
+
+## Final state
+
+The source is https://github.com/googlefonts/Cairo at `73d16933c6a0`, the same commit as before. The project is developed upstream at https://github.com/Gue3bara/Cairo; that repository and commit are recorded here and in the commit message so that later upstream changes can be found and brought into the fork.
+
+## Previous investigation
+
+## Investigation: Cairo Play
+
+### Summary
 
 | Field | Value |
 |-------|-------|
@@ -13,7 +37,7 @@
 | Status | complete |
 | Confidence | HIGH |
 
-## Source Data (METADATA.pb)
+### Source Data (METADATA.pb)
 
 ```
 source {
@@ -32,7 +56,7 @@ source {
 }
 ```
 
-## Investigation
+### Investigation
 
 Cairo Play is a variable font (wght 200-1000, slnt -11 to +11) by Mohamed Gaber and Accademia di Belle Arti di Urbino. It was onboarded via gftools-packager.
 
@@ -59,12 +83,12 @@ familyName: "Cairo Play"
 
 This is a variable font built from a Glyphs source. The `config_yaml` field in METADATA.pb correctly points to `sources/cairoplay.yaml` in the upstream repository.
 
-## Conclusion
+### Conclusion
 
 All source metadata is complete and verified. The repository URL, commit hash, and config_yaml path are all in place and confirmed by the gftools-packager commit message (PR #5972). Status is `complete`.
 
 
-## Source-metadata review (2026-06-02) — build-time-generated `.glyphs` (no `.ufoz`; PENDING upstream fix)
+### Source-metadata review (2026-06-02) — build-time-generated `.glyphs` (no `.ufoz`; PENDING upstream fix)
 
 **Model**: Claude Opus 4.8
 

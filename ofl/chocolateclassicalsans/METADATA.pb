@@ -19,7 +19,7 @@ subsets: "latin-ext"
 subsets: "menu"
 subsets: "vietnamese"
 source {
-  repository_url: "https://github.com/MoonlitOwen/ChocolateSans"
+  repository_url: "https://github.com/googlefonts/ChocolateSans"
   commit: "624ecb8064d34258383bcbb08521f9fa2af00124"
   config_yaml: "source/config.yaml"
   files {

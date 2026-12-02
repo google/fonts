@@ -21,7 +21,7 @@ axes {
   max_value: 700.0
 }
 source {
-  repository_url: "https://github.com/SorkinType/VICWANTSchoolhandAustralia"
+  repository_url: "https://github.com/googlefonts/VICWANTSchoolhandAustralia"
   commit: "6529c525fceb9ec15e51dfa6d87244ef053c2d8a"
   archive_url: "https://github.com/SorkinType/VICWANTSchoolhandAustralia/releases/download/v1.000/VICWANTSchoolhandAustralia-v1.000.zip"
   files {

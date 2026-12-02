@@ -22,7 +22,7 @@ subsets: "menu"
 subsets: "tamil"
 subsets: "vietnamese"
 source {
-  repository_url: "https://github.com/kosbarts/Oi"
+  repository_url: "https://github.com/googlefonts/Oi"
   commit: "bd7ccfa844054ec4a0b2b17e56c33830646668ea"
   files {
     source_file: "fonts/ttf/Oi-Regular.ttf"

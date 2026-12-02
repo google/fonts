@@ -31,7 +31,7 @@ axes {
   max_value: 700.0
 }
 source {
-  repository_url: "https://github.com/Omnibus-Type/Rosario"
+  repository_url: "https://github.com/googlefonts/Rosario"
   commit: "d8bf83600979c82357d8023243d3d01a386fc7fe"
   files {
     source_file: "fonts/variable/Rosario[wght].ttf"

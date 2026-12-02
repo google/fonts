@@ -18,7 +18,7 @@ subsets: "latin"
 subsets: "latin-ext"
 subsets: "menu"
 source {
-  repository_url: "https://github.com/cyrealtype/Alice"
+  repository_url: "https://github.com/googlefonts/Alice"
   commit: "13be04734d33464e627bd201d35aa9697feed289"
   files {
     source_file: "OFL.txt"

@@ -1,10 +1,34 @@
-# Investigation Report: Hepta Slab
+# Hepta Slab
 
-## Summary
+**Model**: Claude Opus 5.5
+**Date**: 2026-12-02
+
+**Repo**: https://github.com/googlefonts/Hepta-Slab
+**Commit**: 8dd0f95d35d6e691e3006e7a32aaef0cdb84acc9
+**Upstream repo**: https://github.com/aaronbell/Hepta-Slab
+**Upstream commit**: 8dd0f95d35d6e691e3006e7a32aaef0cdb84acc9
+
+## Initial state
+
+The source block of METADATA.pb named the upstream repository, https://github.com/aaronbell/Hepta-Slab, at `8dd0f95d35d6`.
+
+## Actions taken
+
+https://github.com/aaronbell/Hepta-Slab was forked into https://github.com/googlefonts/Hepta-Slab, the googlefonts repository for this family. The fork holds `8dd0f95d35d6` on its `master` branch. `repository_url` in METADATA.pb was changed to the fork; the commit and file mapping were left unchanged.
+
+## Final state
+
+The source is https://github.com/googlefonts/Hepta-Slab at `8dd0f95d35d6`, the same commit as before. The project is developed upstream at https://github.com/aaronbell/Hepta-Slab; that repository and commit are recorded here and in the commit message so that later upstream changes can be found and brought into the fork.
+
+## Previous investigation
+
+## Investigation Report: Hepta Slab
+
+### Summary
 
 Hepta Slab is a variable weight slab-serif revival designed by Mike LaGattuta. The font was initially onboarded from `mjlagattuta/Hepta-Slab` at commit `4401d23` (v1.100) and later updated by Aaron Bell from his fork `aaronbell/Hepta-Slab` at commit `8dd0f95` (v1.102). The current METADATA.pb source block points to `mjlagattuta/Hepta-Slab` but is missing a commit hash, and the `files` path references `fonts/variable/HeptaSlab[wght].ttf` which no longer exists at the tip of the `mjlagattuta` repo. The upstream repo has a `.glyphs` source file but no `config.yaml`; an override `config.yaml` already exists in the google/fonts family directory.
 
-## Key Findings
+### Key Findings
 
 | Field              | Value |
 |--------------------|-------|
@@ -18,9 +42,9 @@ Hepta Slab is a variable weight slab-serif revival designed by Mike LaGattuta. T
 | Status             | needs_correction |
 | Confidence         | MEDIUM |
 
-## Investigation Details
+### Investigation Details
 
-### Upstream Repository
+#### Upstream Repository
 
 The upstream repository is https://github.com/mjlagattuta/Hepta-Slab. The remote is valid and the repo has 111 commits on the `master` branch.
 
@@ -30,7 +54,7 @@ The repo contains:
 - `fonts/HeptaSlabHairline-Regular.ttf` -- Hairline standalone binary
 - No `config.yaml` or `config.yml`
 
-### Onboarding History
+#### Onboarding History
 
 **Initial onboarding (v1.100)**:
 - google/fonts commit: `593c6a0b28cd09e0941c12d8fc5dbffcaf12f481` (2019-07-30)
@@ -45,7 +69,7 @@ The repo contains:
 - Commit `8dd0f95` does NOT exist in the `mjlagattuta/Hepta-Slab` repo -- it is from Aaron Bell's fork (`aaronbell/Hepta-Slab`)
 - The `aaronbell/Hepta-Slab` fork is NOT in the local cache
 
-### Source Block Issues
+#### Source Block Issues
 
 The current METADATA.pb source block has several issues:
 
@@ -53,7 +77,7 @@ The current METADATA.pb source block has several issues:
 2. **Incorrect files path**: References `fonts/variable/HeptaSlab[wght].ttf` but this path does not exist at HEAD of `mjlagattuta/Hepta-Slab`. The `fonts/variable/` directory existed in older commits (with `HeptaSlab-VF.ttf`, not `HeptaSlab[wght].ttf`) but was removed in commit `39e6a5b` (2019-02-11).
 3. **Fork discrepancy**: The most recent font update came from `aaronbell/Hepta-Slab` (a fork), but the source block points to the original `mjlagattuta/Hepta-Slab`. The fork likely has a different directory structure with the `fonts/variable/HeptaSlab[wght].ttf` naming.
 
-### Config YAML
+#### Config YAML
 
 An override `config.yaml` was added to the google/fonts family directory in commit `5ddf312e6` (2026-02-20) with the content:
 ```yaml
@@ -63,11 +87,11 @@ sources:
 
 This correctly references the `.glyphs` source file in the `mjlagattuta/Hepta-Slab` repo.
 
-### File Path History
+#### File Path History
 
 The `fonts/variable/` directory in the `mjlagattuta` repo contained `HeptaSlab-VF.ttf` (not `HeptaSlab[wght].ttf`) from commits `bb93812` through `39e6a5b`, after which the variable font was moved to `fonts/HeptaSlab-VF.ttf`. The `HeptaSlab[wght].ttf` filename convention likely came from the `aaronbell/Hepta-Slab` fork, which cannot be verified without access to that repository.
 
-## Conclusion
+### Conclusion
 
 **Status: needs_correction**
 
@@ -77,7 +101,7 @@ The source block needs correction:
 3. Since the override config.yaml is already in place and gftools-builder will compile from `sources/HeptaSlab.glyphs`, the `files` block (which maps pre-compiled binaries) could potentially be removed in favor of a build-from-source approach.
 4. Investigation of the `aaronbell/Hepta-Slab` fork would clarify the v1.102 update commit, but disk space constraints prevent cloning it.
 
-## Source repository and pin corrected (checked 2026-11-11)
+### Source repository and pin corrected (checked 2026-11-11)
 
 **Model**: Claude Opus 5.5
 

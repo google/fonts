@@ -22,7 +22,7 @@ axes {
   max_value: 900.0
 }
 source {
-  repository_url: "https://github.com/aaronbell/Hepta-Slab"
+  repository_url: "https://github.com/googlefonts/Hepta-Slab"
   commit: "8dd0f95d35d6e691e3006e7a32aaef0cdb84acc9"
   files {
     source_file: "fonts/variable/HeptaSlab[wght].ttf"

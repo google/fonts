@@ -16,7 +16,7 @@ subsets: "latin"
 subsets: "latin-ext"
 subsets: "menu"
 source {
-  repository_url: "https://github.com/rozgatype/Exile"
+  repository_url: "https://github.com/googlefonts/Exile"
   commit: "b5c737683dcc95f1e749e2189fc242c4a2b31e97"
   config_yaml: "Source/config.yaml"
   files {

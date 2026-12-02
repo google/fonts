@@ -16,7 +16,7 @@ subsets: "latin"
 subsets: "latin-ext"
 subsets: "menu"
 source {
-  repository_url: "https://github.com/etunni/mate"
+  repository_url: "https://github.com/googlefonts/mate"
   commit: "2ea8febc952610379af663b1651411493d34beea"
   config_yaml: "sources/matesc.yaml"
   files {

@@ -46,7 +46,7 @@ subsets: "latin-ext"
 subsets: "menu"
 subsets: "vietnamese"
 source {
-  repository_url: "https://github.com/alexeiva/philosopher"
+  repository_url: "https://github.com/googlefonts/philosopher"
   commit: "9983715d443b6be727d886cd16bce241cf9ad0b7"
   files {
     source_file: "fonts/ttf/Philosopher-Regular.ttf"

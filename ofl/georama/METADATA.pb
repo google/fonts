@@ -36,7 +36,7 @@ axes {
   max_value: 900.0
 }
 source {
-  repository_url: "https://github.com/productiontype/Georama"
+  repository_url: "https://github.com/googlefonts/Georama"
   commit: "1b063b6256c228a56d13b8b2f8f1d807f41467f8"
   config_yaml: "sources/builder.yaml"
   files {

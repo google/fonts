@@ -31,7 +31,7 @@ registry_default_overrides {
   value: 144.0
 }
 source {
-  repository_url: "https://github.com/floriankarsten/montagu-slab"
+  repository_url: "https://github.com/googlefonts/montagu-slab"
   commit: "317bc2344f39f20620fae2424afc645aff7ab0ef"
   config_yaml: "sources/glyphs-decomposed/config.yml"
   files {

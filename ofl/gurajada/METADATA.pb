@@ -16,7 +16,7 @@ subsets: "menu"
 subsets: "latin"
 subsets: "telugu"
 source {
-  repository_url: "https://github.com/appajid/gurajada"
+  repository_url: "https://github.com/googlefonts/gurajada"
   commit: "47d49279bffcb4cebab2dca10f8d7b20ff5230a2"
 }
 primary_script: "Telu"

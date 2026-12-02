@@ -38,7 +38,7 @@ subsets: "menu"
 subsets: "symbols"
 subsets: "vietnamese"
 source {
-  repository_url: "https://github.com/meirsadan/david-libre"
+  repository_url: "https://github.com/googlefonts/david-libre"
   commit: "15496c1be77e35f3fa3d0df14a2c2c6f9adfd297"
   files {
     source_file: "OFL.txt"

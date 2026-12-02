@@ -16,7 +16,7 @@ subsets: "latin"
 subsets: "latin-ext"
 subsets: "menu"
 source {
-  repository_url: "https://github.com/alphArtype/Delicious-Handrawn"
+  repository_url: "https://github.com/googlefonts/Delicious-Handrawn"
   commit: "454896185708d68530577800804c032756040370"
   files {
     source_file: "OFL.txt"

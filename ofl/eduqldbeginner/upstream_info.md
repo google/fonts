@@ -1,6 +1,30 @@
-# Investigation Report: Edu QLD Beginner
+# Edu QLD Beginner
 
-## Summary
+**Model**: Claude Opus 5.5
+**Date**: 2026-12-02
+
+**Repo**: https://github.com/googlefonts/AU-School-Handwriting-Fonts
+**Commit**: 1dd726bde8004743529cbeaab84ce993caf98f78
+**Upstream repo**: https://github.com/MezMerrit/AU-School-Handwriting-Fonts
+**Upstream commit**: 1dd726bde8004743529cbeaab84ce993caf98f78
+
+## Initial state
+
+The source block of METADATA.pb named the upstream repository, https://github.com/MezMerrit/AU-School-Handwriting-Fonts, at `1dd726bde800`.
+
+## Actions taken
+
+https://github.com/MezMerrit/AU-School-Handwriting-Fonts was forked into https://github.com/googlefonts/AU-School-Handwriting-Fonts, the googlefonts repository for this family. The fork holds `1dd726bde800` on its `main` branch. `repository_url` in METADATA.pb was changed to the fork; the commit, config and file mapping were left unchanged.
+
+## Final state
+
+The source is https://github.com/googlefonts/AU-School-Handwriting-Fonts at `1dd726bde800`, the same commit as before. The project is developed upstream at https://github.com/MezMerrit/AU-School-Handwriting-Fonts; that repository and commit are recorded here and in the commit message so that later upstream changes can be found and brought into the fork.
+
+## Previous investigation
+
+## Investigation Report: Edu QLD Beginner
+
+### Summary
 
 | Field | Value |
 |-------|-------|
@@ -14,7 +38,7 @@
 | **Status** | needs_correction |
 | **Confidence** | HIGH |
 
-## Source Block Status
+### Source Block Status
 
 The METADATA.pb already contains a `source {}` block. The `config_yaml` path is correct (`QLD-School-Fonts/sources/config.yaml`), but the **commit hash is wrong**. The current value is:
 
@@ -28,7 +52,7 @@ This is the commit from the v1.002 update (PR #4824, "Passed Beginners to singul
 commit: "0dbdee65c92d10e24e5d634719054f4f96b69133"
 ```
 
-## Upstream Repository
+### Upstream Repository
 
 - **Repository**: https://github.com/MezMerrit/AU-School-Handwriting-Fonts
 - **Cached at**: `MezMerrit/AU-School-Handwriting-Fonts`
@@ -36,7 +60,7 @@ commit: "0dbdee65c92d10e24e5d634719054f4f96b69133"
 
 This is a monorepo containing all five Australian school handwriting font families.
 
-## Source Files
+### Source Files
 
 At commit `0dbdee6`, the QLD directory contains:
 - `QLD-School-Fonts/sources/EduQLDBeginner.glyphs` -- Glyphs source file
@@ -56,30 +80,30 @@ buildOTF: False
 familyName: Edu QLD Beginner
 ```
 
-## Commit Verification
+### Commit Verification
 
 The commit currently in METADATA.pb (`1dd726bde8004743529cbeaab84ce993caf98f78`, "Passed Beginners to singular for consistency", 2022-06-22) is **not the correct commit** for the current binary.
 
-### Version History in google/fonts
+#### Version History in google/fonts
 
 1. **v1.002** -- PR #4824 (`9950d882`, 2022-06-22): QLD Beginner was onboarded separately from the other families at v1.002. [PR #4824](https://github.com/google/fonts/pull/4824) used upstream commit `1dd726b`.
 2. **v1.003** -- PR #4831 (`536d37fd9`, 2022-06-23): All five families updated together from upstream commit `0dbdee6` ("Corrected vertical metrics") -- **CURRENT**
 
 Note: QLD Beginner was NOT part of the initial v1.001 bulk onboarding. It was added later at v1.002 in a separate PR (#4824), then updated to v1.003 along with all other families.
 
-### How the Wrong Commit Was Set
+#### How the Wrong Commit Was Set
 
 The PR #4831 (v1.003 update) originally set the correct commit `0dbdee6` in the source block. The April 2024 "Merge upstream.yaml into METADATA.pb" commit (`66f91f10f`) confirmed it still had `0dbdee6`. However, a "sources info" commit (`a2ec62f78`, 2025-09-18) incorrectly changed the commit from `0dbdee6` to `1dd726b` (referencing the earlier v1.002 PR #4824 instead of the current v1.003 PR #4831).
 
-### Post-onboarding Upstream Changes
+#### Post-onboarding Upstream Changes
 
 After commit `0dbdee6`, the upstream repo has only had README updates and file cleanup. No source font files were modified.
 
-## Issues Found
+### Issues Found
 
 1. **WRONG commit hash**: The METADATA.pb commit field points to `1dd726b` (v1.002 onboarding) instead of `0dbdee6` (v1.003 update, which is the current binary).
 
-## Recommended Fix
+### Recommended Fix
 
 Change the `commit` field in the METADATA.pb source block from:
 ```

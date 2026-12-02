@@ -31,7 +31,7 @@ axes {
   max_value: 900.0
 }
 source {
-  repository_url: "https://github.com/mara-aa/elms-sans"
+  repository_url: "https://github.com/googlefonts/elms-sans"
   commit: "bc5a52f3499f1a9858e56430da9e955c15366b3e"
   files {
     source_file: "OFL.txt"

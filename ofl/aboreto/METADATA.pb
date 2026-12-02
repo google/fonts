@@ -16,7 +16,7 @@ subsets: "latin"
 subsets: "latin-ext"
 subsets: "menu"
 source {
-  repository_url: "https://github.com/domija/Aboreto"
+  repository_url: "https://github.com/googlefonts/Aboreto"
   commit: "6e64ee7e7ff1c53220d96b88a8d4bf2db9f76735"
   files {
     source_file: "OFL.txt"

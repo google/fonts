@@ -1,6 +1,30 @@
-# Investigation: Inter
+# Inter
 
-## Summary
+**Model**: Claude Opus 5.5
+**Date**: 2026-12-02
+
+**Repo**: https://github.com/googlefonts/inter
+**Commit**: 66647c0bbbe41a850d79d9c76fb13add3378940f
+**Upstream repo**: https://github.com/rsms/inter
+**Upstream commit**: 66647c0bbbe41a850d79d9c76fb13add3378940f
+
+## Initial state
+
+The source block of METADATA.pb named the upstream repository, https://github.com/rsms/inter, at `66647c0bbbe4`.
+
+## Actions taken
+
+https://github.com/rsms/inter was forked into https://github.com/googlefonts/inter, the googlefonts repository for this family. The fork holds `66647c0bbbe4` on its `master` branch. `repository_url` in METADATA.pb was changed to the fork; the commit and file mapping were left unchanged.
+
+## Final state
+
+The source is https://github.com/googlefonts/inter at `66647c0bbbe4`, the same commit as before. The project is developed upstream at https://github.com/rsms/inter; that repository and commit are recorded here and in the commit message so that later upstream changes can be found and brought into the fork.
+
+## Previous investigation
+
+## Investigation: Inter
+
+### Summary
 
 | Field | Value |
 |-------|-------|
@@ -13,7 +37,7 @@
 | Status | complete |
 | Confidence | HIGH |
 
-## Source Data (METADATA.pb)
+### Source Data (METADATA.pb)
 
 ```
 source {
@@ -32,7 +56,7 @@ source {
 }
 ```
 
-## Investigation
+### Investigation
 
 The font was most recently updated in google/fonts by commit `e1d648010` ("Inter: Version 4.001;git-66647c0bb added"). The commit body confirms:
 
@@ -61,6 +85,6 @@ Per policy, when an override `config.yaml` exists locally, the `config_yaml` fie
 
 The family also has a `minisite_url: "https://rsms.me/inter"` field.
 
-## Conclusion
+### Conclusion
 
 The source block is complete and correct. The `repository_url` and `commit` are verified against the cached repo. An override `config.yaml` exists in the google/fonts directory. The `archive_url` field indicates fonts were taken from a pre-built release zip rather than built from source. No changes are strictly needed. The `www.github.com` URL prefix is a minor cosmetic inconsistency but functional.

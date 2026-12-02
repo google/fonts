@@ -40,7 +40,7 @@ axes {
   max_value: 900.0
 }
 source {
-  repository_url: "https://www.github.com/rsms/inter"
+  repository_url: "https://github.com/googlefonts/inter"
   commit: "66647c0bbbe41a850d79d9c76fb13add3378940f"
   archive_url: "https://github.com/rsms/inter/files/15438431/Inter-4.1-GoogleFonts.zip"
   files {

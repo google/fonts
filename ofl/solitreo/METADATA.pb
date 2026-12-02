@@ -17,7 +17,7 @@ subsets: "latin"
 subsets: "latin-ext"
 subsets: "menu"
 source {
-  repository_url: "https://github.com/ladinoprojects/solitreo"
+  repository_url: "https://github.com/googlefonts/solitreo"
   commit: "9b03239708d7d37e86cb2594cf9360121be0740e"
   files {
     source_file: "OFL.txt"

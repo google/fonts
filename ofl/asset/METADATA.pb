@@ -19,7 +19,7 @@ subsets: "math"
 subsets: "menu"
 subsets: "symbols"
 source {
-  repository_url: "https://github.com/SorkinType/Asset"
+  repository_url: "https://github.com/googlefonts/Asset"
   commit: "8b65aa032ccd4cd76c6e1e6e28bad4601210c8fe"
   files {
     source_file: "OFL.txt"

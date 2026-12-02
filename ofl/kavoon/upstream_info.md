@@ -1,6 +1,30 @@
-# Investigation: Kavoon
+# Kavoon
 
-## Summary
+**Model**: Claude Opus 5.5
+**Date**: 2026-12-02
+
+**Repo**: https://github.com/googlefonts/Kavoon
+**Commit**: 0b985571f93c97f70ce9065bfc1a883a21b9deac
+**Upstream repo**: https://github.com/SorkinType/Kavoon
+**Upstream commit**: 0b985571f93c97f70ce9065bfc1a883a21b9deac
+
+## Initial state
+
+The source block of METADATA.pb named the upstream repository, https://github.com/SorkinType/Kavoon (recorded as https://github.com/EbenSorkin/Kavoon, which GitHub redirects to https://github.com/SorkinType/Kavoon), at `0b985571f93c`.
+
+## Actions taken
+
+https://github.com/SorkinType/Kavoon was forked into https://github.com/googlefonts/Kavoon, the googlefonts repository for this family. The fork holds `0b985571f93c` on its `master` branch. `repository_url` in METADATA.pb was changed to the fork; the commit and file mapping were left unchanged.
+
+## Final state
+
+The source is https://github.com/googlefonts/Kavoon at `0b985571f93c`, the same commit as before. The project is developed upstream at https://github.com/SorkinType/Kavoon; that repository and commit are recorded here and in the commit message so that later upstream changes can be found and brought into the fork.
+
+## Previous investigation
+
+## Investigation: Kavoon
+
+### Summary
 
 | Field | Value |
 |-------|-------|
@@ -13,7 +37,7 @@
 | Status | complete |
 | Confidence | HIGH |
 
-## Source Data (METADATA.pb)
+### Source Data (METADATA.pb)
 
 ```
 source {
@@ -24,7 +48,7 @@ stroke: "SERIF"
 classifications: "DISPLAY"
 ```
 
-## Investigation
+### Investigation
 
 The METADATA.pb contains `repository_url` and `commit`. The upstream repository `EbenSorkin/Kavoon` is cached at `upstream_repos/fontc_crater_cache/EbenSorkin/Kavoon`.
 
@@ -44,6 +68,6 @@ The latest commit in the upstream cache is `0b98557` ("Fixed typos in the read m
 
 Since there is no `config_yaml` field in METADATA.pb but there is an override `config.yaml` in the google/fonts family directory, google-fonts-sources will auto-detect the local override.
 
-## Conclusion
+### Conclusion
 
 Status is complete. The source block has repo URL and commit hash. An override `config.yaml` exists in the google/fonts directory referencing the UFO source. No changes needed to METADATA.pb.

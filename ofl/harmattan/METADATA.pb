@@ -44,7 +44,7 @@ subsets: "latin"
 subsets: "latin-ext"
 subsets: "menu"
 source {
-  repository_url: "https://github.com/silnrsi/font-harmattan"
+  repository_url: "https://github.com/googlefonts/font-harmattan"
   commit: "b8d089bdb2cf97351cff63beaa9d68a6273dcc42"
   archive_url: "https://github.com/silnrsi/font-harmattan/releases/download/v4.400/Harmattan-4.400.zip"
   files {

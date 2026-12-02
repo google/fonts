@@ -27,7 +27,7 @@ axes {
   max_value: 900.0
 }
 source {
-  repository_url: "https://github.com/Etcetera-Type-Co/Gluten"
+  repository_url: "https://github.com/googlefonts/Gluten"
   commit: "c8525e6a8d31dde1795485cc66f622beed3e5e80"
   files {
     source_file: "OFL.txt"

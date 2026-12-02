@@ -30,7 +30,7 @@ axes {
   max_value: 700.0
 }
 source {
-  repository_url: "https://github.com/tokotype/Mohave-Typefaces"
+  repository_url: "https://github.com/googlefonts/Mohave-Typefaces"
   commit: "703dda9b4da22ec66dd2a09cc492f6228401147a"
   config_yaml: "sources/config.yaml"
 }

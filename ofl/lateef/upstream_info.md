@@ -1,6 +1,30 @@
-# Investigation: Lateef
+# Lateef
 
-## Summary
+**Model**: Claude Opus 5.5
+**Date**: 2026-12-02
+
+**Repo**: https://github.com/googlefonts/font-lateef
+**Commit**: d682ea7cc0305b592058255167c83d059aa640fa
+**Upstream repo**: https://github.com/silnrsi/font-lateef
+**Upstream commit**: d682ea7cc0305b592058255167c83d059aa640fa
+
+## Initial state
+
+The source block of METADATA.pb named the upstream repository, https://github.com/silnrsi/font-lateef, at `d682ea7cc030`.
+
+## Actions taken
+
+https://github.com/silnrsi/font-lateef was forked into https://github.com/googlefonts/font-lateef, the googlefonts repository for this family. The fork holds `d682ea7cc030` on its `master` branch. `repository_url` in METADATA.pb was changed to the fork; the commit and file mapping were left unchanged.
+
+## Final state
+
+The source is https://github.com/googlefonts/font-lateef at `d682ea7cc030`, the same commit as before. The project is developed upstream at https://github.com/silnrsi/font-lateef; that repository and commit are recorded here and in the commit message so that later upstream changes can be found and brought into the fork.
+
+## Previous investigation
+
+## Investigation: Lateef
+
+### Summary
 
 | Field | Value |
 |-------|-------|
@@ -13,7 +37,7 @@
 | Status | complete |
 | Confidence | HIGH |
 
-## Source Data (METADATA.pb)
+### Source Data (METADATA.pb)
 
 ```
 source {
@@ -33,7 +57,7 @@ source {
 }
 ```
 
-## Investigation
+### Investigation
 
 The METADATA.pb has `repository_url`, `commit` hash, and `archive_url` pointing to the v4.400 release. The commit `d682ea7cc0305b592058255167c83d059aa640fa` was verified to exist in the upstream repo:
 
@@ -51,11 +75,11 @@ The `v4.400` tag in the upstream points to commit `934a8399` ("Finalize document
 
 The upstream repo uses `.designspace` sources in `source/` and does not have a `config.yaml` file.
 
-## Conclusion
+### Conclusion
 
 Commit hash, repository URL, and archive URL are all present. The commit `d682ea7cc` is a `[nobuild]` commit that is the HEAD of the repo at the time of the v4.400 release packaging. No `config.yaml` exists in the upstream repo; the sources use `.designspace` format with SIL's own build toolchain, and an override in google/fonts names the designspace (see the last section).
 
-## Override config corrected (2026-11-13)
+### Override config corrected (2026-11-13)
 
 **Model**: Claude Opus 5.5
 

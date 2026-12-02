@@ -18,7 +18,7 @@ subsets: "menu"
 subsets: "sinhala"
 subsets: "vietnamese"
 source {
-  repository_url: "https://github.com/mooniak/maname-font"
+  repository_url: "https://github.com/googlefonts/maname-font"
   commit: "626ceee1311626c5240a68b0ef27722f44c374af"
   archive_url: "https://github.com/mooniak/maname-font/releases/download/v1.002/maname-font-v1.002.zip"
   files {

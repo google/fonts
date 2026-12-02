@@ -30,7 +30,7 @@ axes {
   max_value: 800.0
 }
 source {
-  repository_url: "https://github.com/Dicotype/Funnel"
+  repository_url: "https://github.com/googlefonts/Funnel"
   commit: "f9509ce0df3c344ddc454600baf77df54b83c379"
   files {
     source_file: "OFL.txt"

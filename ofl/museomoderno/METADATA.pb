@@ -31,7 +31,7 @@ axes {
   max_value: 900.0
 }
 source {
-  repository_url: "https://github.com/Omnibus-Type/MuseoModerno"
+  repository_url: "https://github.com/googlefonts/MuseoModerno"
   commit: "ad2f135bea4525cf6d1f14d488593c0fc6ef82db"
   files {
     source_file: "OFL.txt"

@@ -16,7 +16,7 @@ subsets: "latin"
 subsets: "latin-ext"
 subsets: "menu"
 source {
-  repository_url: "https://github.com/noirblancrouge/YoungSerif"
+  repository_url: "https://github.com/googlefonts/YoungSerif"
   commit: "d307c79320df6b8ccc656b5ab83719519ddffc28"
   files {
     source_file: "OFL.txt"

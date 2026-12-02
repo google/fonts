@@ -1,6 +1,30 @@
-# Investigation: Jost
+# Jost
 
-## Summary
+**Model**: Claude Opus 5.5
+**Date**: 2026-12-02
+
+**Repo**: https://github.com/googlefonts/Jost
+**Commit**: 35f141c970538f1ed0f235789c19156b3ce2a762
+**Upstream repo**: https://github.com/indestructible-type/Jost
+**Upstream commit**: 35f141c970538f1ed0f235789c19156b3ce2a762
+
+## Initial state
+
+The source block of METADATA.pb named the upstream repository, https://github.com/indestructible-type/Jost, at `35f141c97053`.
+
+## Actions taken
+
+https://github.com/indestructible-type/Jost was forked into https://github.com/googlefonts/Jost, the googlefonts repository for this family. The fork holds `35f141c97053` on its `master` branch. `repository_url` in METADATA.pb was changed to the fork; the commit and file mapping were left unchanged.
+
+## Final state
+
+The source is https://github.com/googlefonts/Jost at `35f141c97053`, the same commit as before. The project is developed upstream at https://github.com/indestructible-type/Jost; that repository and commit are recorded here and in the commit message so that later upstream changes can be found and brought into the fork.
+
+## Previous investigation
+
+## Investigation: Jost
+
+### Summary
 
 | Field | Value |
 |-------|-------|
@@ -13,7 +37,7 @@
 | Status | needs_correction |
 | Confidence | HIGH |
 
-## Source Data (METADATA.pb)
+### Source Data (METADATA.pb)
 
 ```
 source {
@@ -31,7 +55,7 @@ source {
 }
 ```
 
-## Investigation
+### Investigation
 
 The fonts were added to google/fonts on 2021-09-22 via commit `91b26e2e0` (PR #3831, "Jost: Version 3.710 added"). The PR commit message states multiple attempts were made and references commits from `https://github.com/aaronbell/Jost`:
 - First attempt: `d4c4291c3a8b759c0823f15416582f5b6bf6c414`
@@ -52,6 +76,6 @@ sources:
   - sources/designspace/jost.designspace
 ```
 
-## Conclusion
+### Conclusion
 
 The repository URL is correct (pointing to the renamed repo `indestructible-type/Jost`). However, the commit hash `35f141c9` is wrong — it predates the actual onboarding. The correct commit is `f5029c3f20e310ef9f7a9c9c08fd808fd707db82` (as stated in PR #3831). An override `config.yaml` already exists in the google/fonts family directory. The commit hash needs to be corrected in METADATA.pb.

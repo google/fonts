@@ -23,7 +23,7 @@ axes {
   max_value: 900.0
 }
 source {
-  repository_url: "https://github.com/Gue3bara/Alexandria"
+  repository_url: "https://github.com/googlefonts/Alexandria"
   commit: "4fd1422be3488837c41fbdb84a77350f0f56a734"
   files {
     source_file: "DESCRIPTION.en_us.html"

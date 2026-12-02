@@ -22,6 +22,6 @@ axes {
   max_value: 900.0
 }
 source {
-  repository_url: "https://github.com/Omnibus-Type/Sansita-Swashed"
+  repository_url: "https://github.com/googlefonts/Sansita-Swashed"
   commit: "4b18bac65511ce185c1dc687472a8c77bdc6cc4d"
 }

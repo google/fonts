@@ -18,7 +18,7 @@ subsets: "math"
 subsets: "menu"
 subsets: "symbols"
 source {
-  repository_url: "https://github.com/cyrealtype/Alike-Angular"
+  repository_url: "https://github.com/googlefonts/Alike-Angular"
   commit: "20765691758ef999907b9a20950d4f57f62de1d1"
   files {
     source_file: "OFL.txt"

@@ -18,7 +18,7 @@ subsets: "latin-ext"
 subsets: "menu"
 subsets: "vietnamese"
 source {
-  repository_url: "https://github.com/carolinashort/mansalva"
+  repository_url: "https://github.com/googlefonts/mansalva"
   commit: "192d65ff2d1560ff6399abde05904d910965d483"
   files {
     source_file: "OFL.txt"

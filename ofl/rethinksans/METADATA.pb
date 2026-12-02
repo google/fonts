@@ -30,7 +30,7 @@ axes {
   max_value: 800.0
 }
 source {
-  repository_url: "https://github.com/hans-thiessen/Rethink-Sans"
+  repository_url: "https://github.com/googlefonts/Rethink-Sans"
   commit: "20d5980cd14ce827e82d7fc58d758f7cc5086c91"
   files {
     source_file: "OFL.txt"

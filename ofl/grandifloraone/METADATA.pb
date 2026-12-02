@@ -17,7 +17,7 @@ subsets: "latin"
 subsets: "latin-ext"
 subsets: "menu"
 source {
-  repository_url: "https://github.com/JAMO-TYPEFACE/Grandiflora"
+  repository_url: "https://github.com/googlefonts/Grandiflora"
   commit: "5e5d39d3d49c5de0815020ba3996e9725d717e3f"
   files {
     source_file: "OFL.txt"

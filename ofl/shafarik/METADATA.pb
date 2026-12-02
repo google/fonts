@@ -19,7 +19,7 @@ subsets: "latin"
 subsets: "latin-ext"
 subsets: "menu"
 source {
-  repository_url: "https://github.com/slavonic/shafarik"
+  repository_url: "https://github.com/googlefonts/Shafarik"
   commit: "e4045d59b275755b2b8532b201402786055466d8"
   files {
     source_file: "OFL.txt"

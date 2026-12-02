@@ -23,7 +23,7 @@ axes {
   max_value: 700.0
 }
 source {
-  repository_url: "https://github.com/aliftype/reem-kufi"
+  repository_url: "https://github.com/googlefonts/reem-kufi"
   commit: "d304c9a381a4b005d9527312c8d51508e57ed0ed"
   archive_url: "https://github.com/aliftype/reem-kufi/releases/download/v2.0/ReemKufi-2.0.zip"
   files {

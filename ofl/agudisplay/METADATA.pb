@@ -22,7 +22,7 @@ axes {
   max_value: 60.0
 }
 source {
-  repository_url: "https://github.com/theseunbadejo/Agu-Display"
+  repository_url: "https://github.com/googlefonts/Agu-Display"
   commit: "d520ebead8de4091a82040fe3d8f94d84c38c66f"
   archive_url: "https://github.com/theseunbadejo/Agu-Display/releases/download/1.05/Agu-Display-1.05.zip"
   files {

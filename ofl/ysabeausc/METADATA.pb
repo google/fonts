@@ -27,7 +27,7 @@ axes {
   max_value: 1000.0
 }
 source {
-  repository_url: "https://github.com/CatharsisFonts/Ysabeau"
+  repository_url: "https://github.com/googlefonts/Ysabeau"
   commit: "c21395fc7e596c66e8e03daa09babf245005ce01"
   files {
     source_file: "OFL.txt"

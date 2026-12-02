@@ -1,10 +1,34 @@
-# Lunasima — Source Investigation
+# Lunasima
+
+**Model**: Claude Opus 5.5
+**Date**: 2026-12-02
+
+**Repo**: https://github.com/googlefonts/lunasima-fonts
+**Commit**: 88f44d7a6c3693aa455dc7194c6e5a01cb2a39ae
+**Upstream repo**: https://github.com/docrepair-fonts/lunasima-fonts
+**Upstream commit**: 88f44d7a6c3693aa455dc7194c6e5a01cb2a39ae
+
+## Initial state
+
+The source block of METADATA.pb named the upstream repository, https://github.com/docrepair-fonts/lunasima-fonts, at `88f44d7a6c36`.
+
+## Actions taken
+
+https://github.com/docrepair-fonts/lunasima-fonts was forked into https://github.com/googlefonts/lunasima-fonts, the googlefonts repository for this family. The fork holds `88f44d7a6c36` on its `main` branch. `repository_url` in METADATA.pb was changed to the fork; the commit, config and file mapping were left unchanged.
+
+## Final state
+
+The source is https://github.com/googlefonts/lunasima-fonts at `88f44d7a6c36`, the same commit as before. The project is developed upstream at https://github.com/docrepair-fonts/lunasima-fonts; that repository and commit are recorded here and in the commit message so that later upstream changes can be found and brought into the fork.
+
+## Previous investigation
+
+## Lunasima — Source Investigation
 
 **Model**: Claude Opus 4.6
 **Date**: 2026-03-03
 **Status**: complete
 
-## METADATA.pb Source Block (current)
+### METADATA.pb Source Block (current)
 
 ```
 source {
@@ -31,7 +55,7 @@ source {
 }
 ```
 
-## Repository Analysis
+### Repository Analysis
 
 **Repository**: https://github.com/docrepair-fonts/lunasima-fonts
 **Description**: Lunasima OFL fonts
@@ -66,26 +90,26 @@ This config builds static TTF instances only (Regular and Bold), no variable fon
 
 Lunasima is a DocRepair project font, intended to improve compliance with the ISO/IEC 29500 standard by providing fallback for Lucida Grande. It is based on Noto Sans.
 
-## Onboarding History
+### Onboarding History
 
 Lunasima was added to Google Fonts through PR #6253, created by Yanone on 2023-05-05 and merged on 2023-06-16.
 
-### Commit timeline in google/fonts:
+#### Commit timeline in google/fonts:
 
 1. **`4c30359`** (2023-06-15) — `[gftools-packager] Lunasima: Version 2.009 added` — Original onboarding by Yanone. The commit message explicitly referenced upstream commit `88f44d7a6c3693aa455dc7194c6e5a01cb2a39ae`.
 2. **`66f91f1`** (2024-04-03) — `Merge upstream.yaml into METADATA.pb [skip ci]` — Simon Cozens merged the upstream.yaml file mappings into the METADATA.pb source block.
 3. **`4ad8ac6`** (2025-03-31) — `[Batch 2/4] port info from fontc_crater targets list` — Added `config_yaml: "sources/config.yaml"` to the source block.
 
-### PR body discrepancy:
+#### PR body discrepancy:
 
 The PR #6253 body originally referenced commit `3e135f62521c769a7a6ad724e21113cb2c92163d` ("Removed polytonic Greek" by twardoch, 2023-04-18). However, the final commit in google/fonts referenced `88f44d7a6c3693aa455dc7194c6e5a01cb2a39ae` ("Use production names" by Yanone, 2023-06-15). This is consistent with the gftools-packager workflow: the PR was created on 2023-05-05 with the then-latest commit, but additional upstream work continued (including glyphs remapping and new font builds by Yanone on 2023-06-14 and 2023-06-15). The packager was re-run before the final merge, updating the referenced commit to the latest one.
 
-### Contributors:
+#### Contributors:
 
 - **Yanone** (post@yanone.de) — Font engineer who created the PR and made the final upstream commits
 - **twardoch** (Adam Twardoch) — Contributor to the upstream repo, made earlier commits
 
-## Build Configuration
+### Build Configuration
 
 **Config path**: `sources/config.yaml`
 **Config status**: Present in upstream repo, correctly referenced in METADATA.pb
@@ -94,7 +118,7 @@ The config.yaml is a standard gftools-builder configuration that produces static
 
 Note: The local clone is a shallow clone (depth 1), which means only the latest commit (`88f44d7`) is available locally. The GitHub API confirmed that the full history has 30 commits, including the `3e135f6` commit referenced in the PR body.
 
-## Findings
+### Findings
 
 1. **Source block is complete and correct**: The METADATA.pb source block contains all required fields — repository_url, commit hash, file mappings, branch, and config_yaml.
 
@@ -106,7 +130,7 @@ Note: The local clone is a shallow clone (depth 1), which means only the latest 
 
 5. **No action needed**: All metadata is correct and complete.
 
-## Recommended Source Block
+### Recommended Source Block
 
 The current source block is correct and complete. No changes needed:
 

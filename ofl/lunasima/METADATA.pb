@@ -31,7 +31,7 @@ subsets: "latin-ext"
 subsets: "menu"
 subsets: "vietnamese"
 source {
-  repository_url: "https://github.com/docrepair-fonts/lunasima-fonts"
+  repository_url: "https://github.com/googlefonts/lunasima-fonts"
   commit: "88f44d7a6c3693aa455dc7194c6e5a01cb2a39ae"
   files {
     source_file: "OFL.txt"

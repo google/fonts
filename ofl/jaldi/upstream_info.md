@@ -1,6 +1,30 @@
-# Investigation: Jaldi
+# Jaldi
 
-## Summary
+**Model**: Claude Opus 5.5
+**Date**: 2026-12-02
+
+**Repo**: https://github.com/googlefonts/Jaldi
+**Commit**: 4460fe009455b96be92bf73d1f66d0490e1e10b3
+**Upstream repo**: https://github.com/Omnibus-Type/Jaldi
+**Upstream commit**: 4460fe009455b96be92bf73d1f66d0490e1e10b3
+
+## Initial state
+
+The source block of METADATA.pb named the upstream repository, https://github.com/Omnibus-Type/Jaldi, at `4460fe009455`.
+
+## Actions taken
+
+https://github.com/Omnibus-Type/Jaldi was forked into https://github.com/googlefonts/Jaldi, the googlefonts repository for this family. The fork holds `4460fe009455` on its `gh-pages` branch. `repository_url` in METADATA.pb was changed to the fork; the commit and file mapping were left unchanged.
+
+## Final state
+
+The source is https://github.com/googlefonts/Jaldi at `4460fe009455`, the same commit as before. The project is developed upstream at https://github.com/Omnibus-Type/Jaldi; that repository and commit are recorded here and in the commit message so that later upstream changes can be found and brought into the fork.
+
+## Previous investigation
+
+## Investigation: Jaldi
+
+### Summary
 
 | Field | Value |
 |-------|-------|
@@ -13,7 +37,7 @@
 | Status | complete |
 | Confidence | HIGH |
 
-## Source Data (METADATA.pb)
+### Source Data (METADATA.pb)
 
 ```
 source {
@@ -23,7 +47,7 @@ source {
 }
 ```
 
-## Investigation
+### Investigation
 
 The METADATA.pb already contains a complete source block with repository URL, commit hash, and config_yaml path.
 
@@ -44,11 +68,11 @@ In the upstream repository `Omnibus-Type/Jaldi`, commit `13315457c7dd2cadd03642a
 
 The file `sources/config.yaml` exists in the upstream repo and is valid.
 
-## Conclusion
+### Conclusion
 
 The source block in METADATA.pb is complete with all fields present. The commit hash `13315457c7dd2cadd03642a2edd9d9552d0c227f` comes from the fontc_crater targets list and is verified to exist in the upstream repo. Note that the most recent binary update ("jaldi: Updating to v1.007") did not record an upstream commit, so there may be a newer relevant commit in the upstream. However, the current data is the best available and no correction is needed at this time.
 
-## Source pin corrected (checked 2026-11-11)
+### Source pin corrected (checked 2026-11-11)
 
 **Model**: Claude Opus 5.5
 

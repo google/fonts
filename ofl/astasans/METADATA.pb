@@ -22,7 +22,7 @@ axes {
 }
 primary_script: "Kore"
 source {
-  repository_url: "https://github.com/42dot/Asta-Sans"
+  repository_url: "https://github.com/googlefonts/Asta-Sans"
   commit: "62b8301ac4b2e2ddf62eadca79b91fa944618848"
   branch: "main"
   config_yaml: "sources/config_variable.yaml"

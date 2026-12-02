@@ -24,7 +24,7 @@ axes {
   max_value: 900.0
 }
 source {
-  repository_url: "https://github.com/OdedEzer/heebo"
+  repository_url: "https://github.com/googlefonts/heebo"
   commit: "76c7d538568d3e6d7f052a12c5675c84430df25f"
   files {
     source_file: "OFL.txt"

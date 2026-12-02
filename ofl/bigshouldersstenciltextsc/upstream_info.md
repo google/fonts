@@ -1,6 +1,30 @@
-# Investigation Report: Big Shoulders Stencil Text SC
+# Big Shoulders Stencil Text SC
 
-## Family Information
+**Model**: Claude Opus 5.5
+**Date**: 2026-12-02
+
+**Repo**: https://github.com/googlefonts/big_shoulders
+**Commit**: 0b3d09a86862b19efae28eae0cd868f17c476b20
+**Upstream repo**: https://github.com/xotypeco/big_shoulders
+**Upstream commit**: 0b3d09a86862b19efae28eae0cd868f17c476b20
+
+## Initial state
+
+The source block of METADATA.pb named the upstream repository, https://github.com/xotypeco/big_shoulders, at `0b3d09a86862`.
+
+## Actions taken
+
+https://github.com/xotypeco/big_shoulders was forked into https://github.com/googlefonts/big_shoulders, the googlefonts repository for this family. The fork holds `0b3d09a86862` on its `master` branch. `repository_url` in METADATA.pb was changed to the fork; the commit and file mapping were left unchanged.
+
+## Final state
+
+The source is https://github.com/googlefonts/big_shoulders at `0b3d09a86862`, the same commit as before. The project is developed upstream at https://github.com/xotypeco/big_shoulders; that repository and commit are recorded here and in the commit message so that later upstream changes can be found and brought into the fork.
+
+## Previous investigation
+
+## Investigation Report: Big Shoulders Stencil Text SC
+
+### Family Information
 - **Family Name**: Big Shoulders Stencil Text SC
 - **Slug**: bigshouldersstenciltextsc
 - **Designer**: Patric King
@@ -9,7 +33,7 @@
 - **License**: OFL
 - **Family Directory**: ofl/bigshouldersstenciltextsc
 
-## Source Block (Current METADATA.pb)
+### Source Block (Current METADATA.pb)
 
 ```
 source {
@@ -31,17 +55,17 @@ source {
 }
 ```
 
-## Investigation
+### Investigation
 
-### Repository Verification
+#### Repository Verification
 
 The upstream repository at https://github.com/xotypeco/big_shoulders was verified. The local cache at `upstream_repos/fontc_crater_cache/xotypeco/big_shoulders` has the correct remote URL.
 
-### Commit Verification
+#### Commit Verification
 
 The commit `0b3d09a86862b19efae28eae0cd868f17c476b20` ("regenerate font files", 2024-02-26) was confirmed to exist in the upstream repository on the `master` branch.
 
-### How the Family Was Onboarded
+#### How the Family Was Onboarded
 
 The family was added to google/fonts via PR #7789 (branch: `gftools_packager_ofl_bigshouldersstenciltextsc`), merged on 2024-06-25 by Emma Marichal. The onboarding commit by Simon Cozens (2024-05-30) explicitly stated:
 
@@ -54,7 +78,7 @@ The commit introduced 5 files:
 - `OFL.txt`
 - `config.yaml` (override config)
 
-### Source File Verification
+#### Source File Verification
 
 At commit `0b3d09a`, the upstream repository contained:
 - `Big-Shoulders-Stencil/sources/BigShouldersStencil.glyphs` -- the primary source file
@@ -65,7 +89,7 @@ Notably, the `BigShouldersStencilTextSC[wght].ttf` binary did **not** exist in t
 
 The METADATA.pb `files` block references `Big-Shoulders-Stencil/fonts/variable/text/BigShouldersStencilTextSC[wght].ttf` as a source file, but this file did not exist at the referenced commit. This is a minor inaccuracy -- the font was actually built from the `.glyphs` source using the config.yaml recipe, not copied from a pre-built binary.
 
-### Override config.yaml
+#### Override config.yaml
 
 A local override `config.yaml` exists in the google/fonts family directory. It was included in the original onboarding commit. The config defines a build recipe that:
 
@@ -79,11 +103,11 @@ The config also builds the non-SC `BigShouldersStencilText[wght].ttf` alongside 
 
 Since an override `config.yaml` exists locally, the `config_yaml` field is correctly omitted from the METADATA.pb `source {}` block.
 
-### Upstream config.yml vs Override config.yaml
+#### Upstream config.yml vs Override config.yaml
 
 The upstream repository had a `Big-Shoulders-Stencil/sources/config.yml` at the referenced commit, but it only configured the full 2-axis (`opsz,wght`) Stencil variable font, without the SC variant build recipe. The override `config.yaml` in google/fonts was necessary to produce the small caps variant.
 
-## Conclusion
+### Conclusion
 
 - **Repository URL**: `https://github.com/xotypeco/big_shoulders` -- Verified correct
 - **Commit**: `0b3d09a86862b19efae28eae0cd868f17c476b20` -- Verified correct (explicitly referenced in onboarding commit message)
@@ -96,7 +120,7 @@ The source block is complete and accurate. The repository URL and commit hash we
 The only minor note is that the `files` block in METADATA.pb references a binary path (`BigShouldersStencilTextSC[wght].ttf`) that did not exist at the referenced upstream commit. The font was actually built from source using the config.yaml recipe. This is a cosmetic issue and does not affect functionality.
 
 
-## Correction (2026-05-28) — override config source path
+### Correction (2026-05-28) — override config source path
 
 **Model**: Claude Opus 4.8
 

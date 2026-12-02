@@ -17,7 +17,7 @@ subsets: "latin-ext"
 subsets: "malayalam"
 subsets: "menu"
 source {
-  repository_url: "https://github.com/smc/Chilanka"
+  repository_url: "https://github.com/googlefonts/Chilanka"
   commit: "4688e5c6fcfb5ccf8fc9f28dedaa15b2eacbe8e9"
   files {
     source_file: "OFL.txt"

@@ -1,6 +1,30 @@
-# Chilanka - Investigation Report
+# Chilanka
 
-## Source Data
+**Model**: Claude Opus 5.5
+**Date**: 2026-12-02
+
+**Repo**: https://github.com/googlefonts/Chilanka
+**Commit**: 4688e5c6fcfb5ccf8fc9f28dedaa15b2eacbe8e9
+**Upstream repo**: https://github.com/smc/Chilanka
+**Upstream commit**: 4688e5c6fcfb5ccf8fc9f28dedaa15b2eacbe8e9
+
+## Initial state
+
+The source block of METADATA.pb named the upstream repository, https://github.com/smc/Chilanka, at `4688e5c6fcfb`.
+
+## Actions taken
+
+https://github.com/smc/Chilanka was forked into https://github.com/googlefonts/Chilanka, the googlefonts repository for this family. The fork holds `4688e5c6fcfb` on its `master` branch. `repository_url` in METADATA.pb was changed to the fork; the commit and file mapping were left unchanged.
+
+## Final state
+
+The source is https://github.com/googlefonts/Chilanka at `4688e5c6fcfb`, the same commit as before. The project is developed upstream at https://github.com/smc/Chilanka; that repository and commit are recorded here and in the commit message so that later upstream changes can be found and brought into the fork.
+
+## Previous investigation
+
+## Chilanka - Investigation Report
+
+### Source Data
 
 | Field | Value |
 |-------|-------|
@@ -14,11 +38,11 @@
 | Config YAML | Override in google/fonts family directory |
 | Status | complete |
 
-## How URL Found
+### How URL Found
 
 The repository URL `https://github.com/smc/Chilanka` is documented in the METADATA.pb source block on google/fonts main. It was set during the gftools-packager onboarding in PR #6144.
 
-## How Commit Determined
+### How Commit Determined
 
 The commit history shows an interesting correction:
 
@@ -30,7 +54,7 @@ The commit history shows an interesting correction:
 
 4. **Rationale**: `4688e5c6` is the last commit on master that is part of the v1.600 release. Subsequent commits (`cd1aee0`, etc., from 2023-09-29) post-date the onboarding and include changes like "Remove unwanted files from repo" and "Remove dotted circle for rendering".
 
-## Config YAML Status
+### Config YAML Status
 
 **Override config.yaml exists** in the google/fonts family directory at `google/fonts/ofl/chilanka/config.yaml`:
 
@@ -44,7 +68,7 @@ The upstream repository does NOT have a config.yaml file. The override was creat
 
 Since an override config.yaml exists in google/fonts, the `config_yaml` field is correctly omitted from the METADATA.pb source block.
 
-## Verification
+### Verification
 
 - Repository URL verified: accessible at https://github.com/smc/Chilanka
 - Commit `4688e5c6` verified: exists in the upstream repo, authored 2023-03-11 by Santhosh Thottingal
@@ -52,10 +76,10 @@ Since an override config.yaml exists in google/fonts, the `config_yaml` field is
 - Override config.yaml present at `ofl/chilanka/config.yaml`
 - UFO sources confirmed at `sources/Chilanka-Regular.ufo` in upstream
 
-## Confidence Level
+### Confidence Level
 
 **HIGH** - The commit `4688e5c6` is the version bump commit for v1.600, which aligns with the onboarded version. The original `bbc2c94` commit is no longer accessible but was likely from the same release cycle. The override config.yaml correctly points to the UFO source.
 
-## Open Questions
+### Open Questions
 
 - The original commit `bbc2c94ae7af008975c81e509911b609444b3902` referenced by gftools-packager no longer exists in the upstream repo. This may have been from a force-push or a different branch. The replacement commit `4688e5c6` is a reasonable proxy as it is the version bump for v1.600.

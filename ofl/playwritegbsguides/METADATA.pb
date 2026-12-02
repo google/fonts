@@ -23,7 +23,7 @@ fonts {
 }
 subsets: "menu"
 source {
-  repository_url: "https://github.com/TypeTogether/Playwrite"
+  repository_url: "https://github.com/googlefonts/Playwrite"
   commit: "02e4e15767f5b6c2109413429fc51879b9507ab4"
   files {
     source_file: "OFL.txt"

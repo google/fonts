@@ -22,7 +22,7 @@ axes {
   max_value: 900.0
 }
 source {
-  repository_url: "https://github.com/xotypeco/big_shoulders"
+  repository_url: "https://github.com/googlefonts/big_shoulders"
   commit: "0b3d09a86862b19efae28eae0cd868f17c476b20"
   files {
     source_file: "OFL.txt"

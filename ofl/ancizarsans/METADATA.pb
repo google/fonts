@@ -32,7 +32,7 @@ axes {
 }
 display_name: "UNAL Ancizar Sans"
 source {
-  repository_url: "https://github.com/UNAL-OMD/UNAL-Ancizar"
+  repository_url: "https://github.com/googlefonts/UNAL-Ancizar"
   commit: "54a5aa2153b4485ff2710612d47183c346e6b842"
   config_yaml: "sources/config-sans.yaml"
   files {

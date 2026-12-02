@@ -18,7 +18,7 @@ subsets: "latin"
 subsets: "latin-ext"
 subsets: "menu"
 source {
-  repository_url: "https://github.com/duartp/gloock"
+  repository_url: "https://github.com/googlefonts/gloock"
   commit: "de92978ce821ae0cba86954b4c46abc70486981d"
   files {
     source_file: "OFL.txt"

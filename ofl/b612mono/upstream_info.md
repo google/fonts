@@ -1,11 +1,35 @@
 # B612 Mono
 
+**Model**: Claude Opus 5.5
+**Date**: 2026-12-02
+
+**Repo**: https://github.com/googlefonts/b612
+**Commit**: 48ac6ba67ecab8123e8e36d6aa05367db0c7b638
+**Upstream repo**: https://github.com/polarsys/b612
+**Upstream commit**: 48ac6ba67ecab8123e8e36d6aa05367db0c7b638
+
+## Initial state
+
+The source block of METADATA.pb named the upstream repository, https://github.com/polarsys/b612, at `48ac6ba67eca`.
+
+## Actions taken
+
+https://github.com/polarsys/b612 was forked into https://github.com/googlefonts/b612, the googlefonts repository for this family. The fork holds `48ac6ba67eca` on its `master` branch. `repository_url` in METADATA.pb was changed to the fork; the commit and file mapping were left unchanged.
+
+## Final state
+
+The source is https://github.com/googlefonts/b612 at `48ac6ba67eca`, the same commit as before. The project is developed upstream at https://github.com/polarsys/b612; that repository and commit are recorded here and in the commit message so that later upstream changes can be found and brought into the fork.
+
+## Previous investigation
+
+## B612 Mono
+
 - **Date**: 2026-03-03
 - **Model**: Claude Opus 4.6
 - **Status**: Complete (with commit hash note)
 - **Designer**: Nicolas Chauveau, Thomas Paillot, Jonathan Favre-Lamarine, Jean-Luc Vinot
 
-## Source Data
+### Source Data
 
 | Field            | Value                                                              |
 |------------------|--------------------------------------------------------------------|
@@ -13,17 +37,17 @@
 | commit           | 48ac6ba67ecab8123e8e36d6aa05367db0c7b638                           |
 | config_yaml      | *(omitted -- override config.yaml in google/fonts)*                |
 
-## Repository URL
+### Repository URL
 
 The repository URL `https://github.com/polarsys/b612` was already present in METADATA.pb. It was added by Simon Cozens in commit `5f2b22f` (2023-12-14, "Update upstreams"). The cached clone at `polarsys/b612` confirmed the remote matches this URL. The repository is a shared repo containing both B612 (sans-serif) and B612 Mono families.
 
-## Commit Hash
+### Commit Hash
 
-### Current state in METADATA.pb
+#### Current state in METADATA.pb
 
 The METADATA.pb records commit `48ac6ba67ecab8123e8e36d6aa05367db0c7b638`. This was added by Felipe Sanches in commit `edbfb125a` (2025-11-19, "sources info for b612mono: v1.008 (PR #1878)").
 
-### Onboarding history
+#### Onboarding history
 
 B612 Mono was onboarded in two stages:
 
@@ -31,7 +55,7 @@ B612 Mono was onboarded in two stages:
 
 2. **v1.008 (update, current binaries)**: Commit `bff0396e9` by Marc Foley (2019-03-13) updated the font files. The commit message explicitly stated: *"Taken from the upstream repo https://github.com/polarsys/b612 at commit https://github.com/polarsys/b612/commit/7b5a653a6ae2bb05479297fed05ddf8c212d5477"*.
 
-### Verification
+#### Verification
 
 The binary files in google/fonts were verified against the upstream repo:
 - `B612Mono-Regular.ttf` SHA-256 in google/fonts: `b98cb96cc8a6206dae08c063d60902df7e6d40f86139ebdb97256704253c9c69`
@@ -39,7 +63,7 @@ The binary files in google/fonts were verified against the upstream repo:
 
 This confirmed that the TTF files currently in google/fonts were taken from upstream commit `7b5a653`.
 
-### Commit hash discrepancy
+#### Commit hash discrepancy
 
 The METADATA.pb records `48ac6ba` (the latest commit in the repo, dated 2019-03-18), but the actual onboarding commit was `7b5a653` (dated 2019-03-12). The difference between these two commits consists of:
 
@@ -51,13 +75,13 @@ None of these three commits touched font sources or binaries. They only modified
 
 **Conclusion on commit**: The more precise commit hash would be `7b5a653a6ae2bb05479297fed05ddf8c212d5477`, which is the actual commit referenced in the google/fonts onboarding message and whose TTF files match byte-for-byte. The current hash `48ac6ba` is the repo HEAD and is functionally equivalent (no font/source changes between the two), but `7b5a653` better documents the actual onboarding point.
 
-## Build Configuration
+### Build Configuration
 
-### Upstream repo
+#### Upstream repo
 
 The upstream repository had **no config.yaml** at any commit. The sources are individual UFO files without a `.designspace` or `.glyphs` wrapper, located at `sources/ufo/B612Mono-*.ufo`.
 
-### Override config.yaml
+#### Override config.yaml
 
 An override `config.yaml` was already present in the google/fonts family directory at `ofl/b612mono/config.yaml`, added in commit `edbfb125a` (2025-11-19). Its contents:
 
@@ -72,6 +96,6 @@ sources:
 
 This configuration was verified: `buildVariable: false` is correct (there is no variable font; B612 Mono has four separate static masters). The source paths match the UFO directories present at commit `7b5a653` (and `48ac6ba`). The `config_yaml` field was correctly omitted from METADATA.pb since google-fonts-sources auto-detects the local override.
 
-## Conclusion
+### Conclusion
 
 B612 Mono's source metadata is **complete**. The repository URL, commit hash, and override config.yaml are all present and functional. The only note is that the commit hash `48ac6ba` in METADATA.pb is the repo HEAD rather than the more precise onboarding commit `7b5a653` referenced in the google/fonts commit message. Since no font or source files changed between these two commits, the current hash is functionally correct but less precise than the original onboarding reference.

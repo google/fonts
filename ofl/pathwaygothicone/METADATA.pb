@@ -16,7 +16,7 @@ subsets: "latin"
 subsets: "latin-ext"
 subsets: "menu"
 source {
-  repository_url: "https://github.com/etunni/pathway-gothic"
+  repository_url: "https://github.com/googlefonts/pathway-gothic"
   commit: "cb77ed5f79d4572096191b7c7dfb157b65abf748"
   files {
     source_file: "OFL.txt"

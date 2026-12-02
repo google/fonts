@@ -26,7 +26,7 @@ axes {
   max_value: 700.0
 }
 source {
-  repository_url: "https://github.com/fridamedrano/Kalnia-Glaze"
+  repository_url: "https://github.com/googlefonts/Kalnia-Glaze"
   commit: "3338853e096724f548386c608d7c42c63c6c33bd"
   archive_url: "https://github.com/fridamedrano/Kalnia-Glaze/releases/download/v1.110/Kalnia-Glaze-v1.110.zip"
   files {

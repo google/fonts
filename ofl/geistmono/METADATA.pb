@@ -34,7 +34,7 @@ axes {
   max_value: 900.0
 }
 source {
-  repository_url: "https://github.com/vercel/geist-font"
+  repository_url: "https://github.com/googlefonts/geist-font"
   commit: "77f0563c03009d6c15c6342183fa53b352255b22"
   files {
     source_file: "fonts/GeistMono/variable/GeistMono[wght].ttf"

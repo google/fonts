@@ -18,7 +18,7 @@ subsets: "latin"
 subsets: "latin-ext"
 subsets: "menu"
 source {
-  repository_url: "https://github.com/fontworks-fonts/Rampart"
+  repository_url: "https://github.com/googlefonts/Rampart"
   commit: "3f5fe9d544c290f6fc7c2176976ee7fe6ce14fbb"
   files {
     source_file: "fonts/ttf/RampartOne-Regular.ttf"

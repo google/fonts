@@ -63,7 +63,7 @@ subsets: "menu"
 subsets: "thai"
 subsets: "vietnamese"
 source {
-  repository_url: "https://github.com/cadsondemak/athiti"
+  repository_url: "https://github.com/googlefonts/athiti"
   commit: "541c0b5034964f8db50ef52921fede1422194abe"
 }
 primary_script: "Thai"

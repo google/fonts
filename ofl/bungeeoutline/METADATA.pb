@@ -17,7 +17,7 @@ subsets: "latin-ext"
 subsets: "menu"
 subsets: "vietnamese"
 source {
-  repository_url: "https://github.com/djrrb/Bungee"
+  repository_url: "https://github.com/googlefonts/Bungee"
   commit: "eb03cf69adab5094f6b84e95357789cdf3bfeb99"
   archive_url: "https://github.com/djrrb/Bungee/releases/download/v2.000/Bungee-fonts.zip"
   files {

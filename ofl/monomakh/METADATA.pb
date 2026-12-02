@@ -18,7 +18,7 @@ subsets: "latin"
 subsets: "latin-ext"
 subsets: "menu"
 source {
-  repository_url: "https://github.com/slavonic/Monomakh"
+  repository_url: "https://github.com/googlefonts/Monomakh"
   commit: "5131e23dcd584741d7481ecbd3e81a8cb3eea871"
   files {
     source_file: "OFL.txt"

@@ -1,6 +1,30 @@
-# Investigation: Black Ops One
+# Black Ops One
 
-## Summary
+**Model**: Claude Opus 5.5
+**Date**: 2026-12-02
+
+**Repo**: https://github.com/googlefonts/Black-Ops
+**Commit**: c955bed3517ad3d8606a8b0105d27538309fb70d
+**Upstream repo**: https://github.com/SorkinType/Black-Ops
+**Upstream commit**: c955bed3517ad3d8606a8b0105d27538309fb70d
+
+## Initial state
+
+The source block of METADATA.pb named the upstream repository, https://github.com/SorkinType/Black-Ops, at `c955bed3517a`.
+
+## Actions taken
+
+https://github.com/SorkinType/Black-Ops was forked into https://github.com/googlefonts/Black-Ops, the googlefonts repository for this family. The fork holds `c955bed3517a` on its `main` branch. `repository_url` in METADATA.pb was changed to the fork; the commit and file mapping were left unchanged.
+
+## Final state
+
+The source is https://github.com/googlefonts/Black-Ops at `c955bed3517a`, the same commit as before. The project is developed upstream at https://github.com/SorkinType/Black-Ops; that repository and commit are recorded here and in the commit message so that later upstream changes can be found and brought into the fork.
+
+## Previous investigation
+
+## Investigation: Black Ops One
+
+### Summary
 
 | Field | Value |
 |-------|-------|
@@ -13,7 +37,7 @@
 | Status | complete |
 | Confidence | HIGH |
 
-## Source Data (METADATA.pb)
+### Source Data (METADATA.pb)
 
 ```
 source {
@@ -31,7 +55,7 @@ source {
 }
 ```
 
-## Investigation
+### Investigation
 
 The METADATA.pb contains a source block with repository URL and commit hash. No `config_yaml` is set in METADATA.pb.
 
@@ -50,6 +74,6 @@ buildOTF: false
 
 Per policy, since an override `config.yaml` exists in the google/fonts directory, the `config_yaml` field is correctly omitted from METADATA.pb. The google-fonts-sources tool auto-detects the local override.
 
-## Conclusion
+### Conclusion
 
 The METADATA.pb source block is complete. The commit `c955bed3517ad3d8606a8b0105d27538309fb70d` is confirmed as the onboarding commit. An override `config.yaml` is present in the google/fonts family directory. No action needed.

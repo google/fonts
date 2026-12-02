@@ -18,7 +18,7 @@ subsets: "latin-ext"
 subsets: "menu"
 subsets: "vietnamese"
 source {
-  repository_url: "https://github.com/SorkinType/Black-Ops"
+  repository_url: "https://github.com/googlefonts/Black-Ops"
   commit: "c955bed3517ad3d8606a8b0105d27538309fb70d"
   files {
     source_file: "OFL.txt"

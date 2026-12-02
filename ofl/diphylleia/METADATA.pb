@@ -17,7 +17,7 @@ subsets: "latin"
 subsets: "latin-ext"
 subsets: "menu"
 source {
-  repository_url: "https://github.com/JAMO-TYPEFACE/Diphylleia"
+  repository_url: "https://github.com/googlefonts/Diphylleia"
   commit: "6a20531aa22286238d89f3bc1d8c29694acaec53"
   files {
     source_file: "OFL.txt"

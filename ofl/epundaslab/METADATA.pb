@@ -30,7 +30,7 @@ axes {
   max_value: 900.0
 }
 source {
-  repository_url: "https://github.com/typofactur/epundaslab"
+  repository_url: "https://github.com/googlefonts/epundaslab"
   commit: "b7f3ef7ccf9e7f1c0d8ef23bd5c6017a8c77a268"
   config_yaml: "sources/config.yaml"
   files {

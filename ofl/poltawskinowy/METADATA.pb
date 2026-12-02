@@ -31,7 +31,7 @@ axes {
   max_value: 700.0
 }
 source {
-  repository_url: "https://github.com/kosmynkab/Poltawski-Nowy"
+  repository_url: "https://github.com/googlefonts/Poltawski-Nowy"
   commit: "4d541846c51c5267937a06fd5da9ab7837be166f"
   files {
     source_file: "OFL.txt"

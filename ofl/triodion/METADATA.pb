@@ -17,7 +17,7 @@ subsets: "cyrillic-ext"
 subsets: "latin"
 subsets: "menu"
 source {
-  repository_url: "https://github.com/slavonic/Triodion"
+  repository_url: "https://github.com/googlefonts/Triodion"
   commit: "3274de97310bf4660d6fb2a1ea49f771071be4b0"
   files {
     source_file: "OFL.txt"

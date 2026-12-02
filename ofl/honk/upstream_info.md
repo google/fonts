@@ -1,10 +1,34 @@
-# Investigation Report: Honk
+# Honk
 
-## Summary
+**Model**: Claude Opus 5.5
+**Date**: 2026-12-02
+
+**Repo**: https://github.com/googlefonts/Honk
+**Commit**: 964739fca4b7f5485b21525df1e803fffbe6da99
+**Upstream repo**: https://github.com/EkType/Honk
+**Upstream commit**: 964739fca4b7f5485b21525df1e803fffbe6da99
+
+## Initial state
+
+The source block of METADATA.pb named the upstream repository, https://github.com/EkType/Honk, at `964739fca4b7`.
+
+## Actions taken
+
+https://github.com/EkType/Honk was forked into https://github.com/googlefonts/Honk, the googlefonts repository for this family. The fork holds `964739fca4b7` on its `main` branch. `repository_url` in METADATA.pb was changed to the fork; the commit, config and file mapping were left unchanged.
+
+## Final state
+
+The source is https://github.com/googlefonts/Honk at `964739fca4b7`, the same commit as before. The project is developed upstream at https://github.com/EkType/Honk; that repository and commit are recorded here and in the commit message so that later upstream changes can be found and brought into the fork.
+
+## Previous investigation
+
+## Investigation Report: Honk
+
+### Summary
 
 Honk is a variable color display font designed by Ek Type, licensed under OFL. It was onboarded via gftools-packager in November 2023 (PR #6961) from the upstream repository at `https://github.com/EkType/Honk`. The METADATA.pb source block is complete with repository_url, commit hash, config_yaml, file mappings, and branch. The font has two custom axes (MORF and SHLN) and uses COLRv1 technology.
 
-## Key Findings
+### Key Findings
 
 | Field              | Value                                              |
 |--------------------|----------------------------------------------------|
@@ -19,9 +43,9 @@ Honk is a variable color display font designed by Ek Type, licensed under OFL. I
 | Status             | **needs_correction**                               |
 | Confidence         | MEDIUM                                             |
 
-## Investigation Details
+### Investigation Details
 
-### METADATA.pb Analysis
+#### METADATA.pb Analysis
 
 The METADATA.pb at `ofl/honk/METADATA.pb` has a comprehensive source block:
 
@@ -48,7 +72,7 @@ source {
 
 The font has two variable axes (MORF: 0-45, SHLN: 0-100) and a registry default override for MORF at 15.0.
 
-### Git History in google/fonts
+#### Git History in google/fonts
 
 Key commits:
 
@@ -62,7 +86,7 @@ Key commits:
 6. **074b85abe** (2025-01-14) by Emma Marichal: "Honk" -- updated DESCRIPTION.en_us.html
 7. **6be7efb62** (2025-02-06) by Emma Marichal: "Honk update" -- further DESCRIPTION update
 
-### Commit Hash Discrepancy
+#### Commit Hash Discrepancy
 
 The original gftools-packager onboarding (commit b95114c98) explicitly referenced upstream commit `964739fca4b7f5485b21525df1e803fffbe6da99`. However, the batch port commit (19cdcec59) changed it to `99094d4f6e3e73745fe3f2a6387d56c19d2a04cd`.
 
@@ -74,7 +98,7 @@ The commit `99094d4` is from July 2024, which is 8 months AFTER the font was onb
 
 The batch port likely picked up the latest commit from fontc_crater targets rather than the original onboarding commit. Per policy, gftools-packager commit hashes are hints but should be cross-verified. In this case, the original packager hash (964739f) is more accurate for the onboarding, while 99094d4 may be the latest verified state but was never actually used for font compilation.
 
-### Upstream Repository Analysis
+#### Upstream Repository Analysis
 
 The cached repository at `EkType/Honk` (remote: `https://github.com/EkType/Honk`) is a shallow clone with only 1 accessible commit (`99094d4`).
 
@@ -86,7 +110,7 @@ Source files present:
 - `sources/generatedfonts/` directory
 - `fonts/variable/Honk[MORF,SHLN].ttf` -- pre-built variable font
 
-### Config.yaml Contents
+#### Config.yaml Contents
 
 ```yaml
 sources:
@@ -132,7 +156,7 @@ stat:
 
 Well-structured configuration with axis ordering, STAT table definitions, and variable-only build flag.
 
-## Conclusion
+### Conclusion
 
 **Status: needs_correction**
 

@@ -33,7 +33,7 @@ registry_default_overrides {
   value: 15.0
 }
 source {
-  repository_url: "https://github.com/EkType/Honk"
+  repository_url: "https://github.com/googlefonts/Honk"
   commit: "964739fca4b7f5485b21525df1e803fffbe6da99"
   files {
     source_file: "OFL.txt"

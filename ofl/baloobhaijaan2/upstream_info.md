@@ -1,11 +1,35 @@
 # Baloo Bhaijaan 2
 
+**Model**: Claude Opus 5.5
+**Date**: 2026-12-02
+
+**Repo**: https://github.com/googlefonts/Baloo2-Variable
+**Commit**: da4090c1dd5798a3e72d7138e379ee1f94d6349c
+**Upstream repo**: https://github.com/EkType/Baloo2-Variable
+**Upstream commit**: da4090c1dd5798a3e72d7138e379ee1f94d6349c
+
+## Initial state
+
+The source block of METADATA.pb named the upstream repository, https://github.com/EkType/Baloo2-Variable, at `da4090c1dd57`.
+
+## Actions taken
+
+https://github.com/EkType/Baloo2-Variable was forked into https://github.com/googlefonts/Baloo2-Variable, the googlefonts repository for this family. The fork holds `da4090c1dd57` on its `master` branch. `repository_url` in METADATA.pb was changed to the fork; the commit, config and file mapping were left unchanged.
+
+## Final state
+
+The source is https://github.com/googlefonts/Baloo2-Variable at `da4090c1dd57`, the same commit as before. The project is developed upstream at https://github.com/EkType/Baloo2-Variable; that repository and commit are recorded here and in the commit message so that later upstream changes can be found and brought into the fork.
+
+## Previous investigation
+
+## Baloo Bhaijaan 2
+
 - **Date**: 2026-03-03
 - **Model**: Claude Opus 4.6
 - **Status**: COMPLETE
 - **Designer**: Ek Type (Girish Dalvi and collaborators)
 
-## Source Data
+### Source Data
 
 | Field            | Value |
 |------------------|-------|
@@ -14,7 +38,7 @@
 | config_yaml      | builder/BalooBhaijaan2.yaml |
 | branch           | master |
 
-## Repository URL
+### Repository URL
 
 The METADATA.pb points to `https://github.com/EkType/Baloo2-Variable`. This is the correct upstream repository owned by EkType (the original Baloo designers). The repository is a multi-family mono-repo containing sources and build configs for all ten Baloo 2 script variants: Baloo 2 (Latin), Baloo Bhai 2 (Gujarati), Baloo Bhaijaan 2 (Arabic), Baloo Bhaina 2 (Odia), Baloo Chettan 2 (Malayalam), Baloo Da 2 (Bangla), Baloo Paaji 2 (Gurmukhi), Baloo Tamma 2 (Kannada), Baloo Tammudu 2 (Telugu), and Baloo Thambi 2 (Tamil).
 
@@ -24,7 +48,7 @@ Both repos are cached locally:
 - EkType/Baloo2-Variable (remote: https://github.com/EkType/Baloo2-Variable)
 - yanone/Baloo2-Variable (remote: https://github.com/yanone/Baloo2-Variable)
 
-## Commit Verification
+### Commit Verification
 
 The referenced commit `da4090c1dd5798a3e72d7138e379ee1f94d6349c` is the HEAD of the EkType/Baloo2-Variable master branch. It is a merge commit:
 
@@ -42,13 +66,13 @@ This commit modifies:
 - `fonts/variable/BalooBhaijaan2[wght].ttf` (272864 -> 285508 bytes)
 - `sources/BalooBhaijaan2.glyphs` (98289 changes)
 
-### Binary File Verification
+#### Binary File Verification
 
 The font binary at this commit matches the file in google/fonts exactly:
 - **Size**: 285508 bytes (both match)
 - **SHA256**: `3e9f07fbc796c0ddcb3e6e0aa26f9c86741d9f5b7f5cb72f4ed3c06e55a19336` (both match)
 
-### google/fonts Onboarding Commit
+#### google/fonts Onboarding Commit
 
 The font was onboarded via commit `d3d979f3d` in google/fonts (PR #5216):
 ```
@@ -61,7 +85,7 @@ https://github.com/EkType/Baloo2-Variable/commit/da4090c1dd5798a3e72d7138e379ee1
 
 Date: 2022-09-13 (4 days after the upstream commit on 2022-09-09). The timeline is consistent: Yanone made the upstream changes, they were merged into EkType's repo, and then Yanone packaged the font for google/fonts.
 
-## Config Verification
+### Config Verification
 
 The config file `builder/BalooBhaijaan2.yaml` exists at commit `da4090c`:
 
@@ -79,7 +103,7 @@ This is a valid gftools-builder configuration. It references `sources/BalooBhaij
 
 No local override config.yaml exists in the google/fonts family directory (one was generated on a branch `felipesanches/add_source_config_yaml_files` but never merged to main).
 
-## Conclusion
+### Conclusion
 
 All source metadata for Baloo Bhaijaan 2 is **complete and verified**:
 

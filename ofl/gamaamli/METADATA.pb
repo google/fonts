@@ -17,7 +17,7 @@ subsets: "latin-ext"
 subsets: "menu"
 subsets: "vietnamese"
 source {
-  repository_url: "https://github.com/SorkinType/GaMaamli"
+  repository_url: "https://github.com/googlefonts/GaMaamli"
   commit: "aed1210a08dacfa86e419caf81fdb42940ee4e2a"
   files {
     source_file: "OFL.txt"

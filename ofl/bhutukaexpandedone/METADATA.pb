@@ -17,7 +17,7 @@ subsets: "latin"
 subsets: "latin-ext"
 subsets: "menu"
 source {
-  repository_url: "https://github.com/erinmclaughlin/BhuTuka-Extended-One"
+  repository_url: "https://github.com/googlefonts/BhuTuka-Extended-One"
   commit: "ac2ad17bcd23da70b2c63a4ed794cbb7a7ebaac6"
   config_yaml: "sources/builder.yaml"
   files {

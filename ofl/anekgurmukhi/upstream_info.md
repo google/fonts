@@ -1,15 +1,39 @@
 # Anek Gurmukhi
 
+**Model**: Claude Opus 5.5
+**Date**: 2026-12-02
+
+**Repo**: https://github.com/googlefonts/Anek
+**Commit**: 34074c6b406f4112e20c7ad10254a6e954d0324b
+**Upstream repo**: https://github.com/EkType/Anek
+**Upstream commit**: 34074c6b406f4112e20c7ad10254a6e954d0324b
+
+## Initial state
+
+The source block of METADATA.pb named the upstream repository, https://github.com/EkType/Anek, at `34074c6b406f`.
+
+## Actions taken
+
+https://github.com/EkType/Anek was forked into https://github.com/googlefonts/Anek, the googlefonts repository for this family. The fork holds `34074c6b406f` on its `main` branch. `repository_url` in METADATA.pb was changed to the fork; the commit, config and file mapping were left unchanged.
+
+## Final state
+
+The source is https://github.com/googlefonts/Anek at `34074c6b406f`, the same commit as before. The project is developed upstream at https://github.com/EkType/Anek; that repository and commit are recorded here and in the commit message so that later upstream changes can be found and brought into the fork.
+
+## Previous investigation
+
+## Anek Gurmukhi
+
 - **Date**: 2026-03-03
 - **Model**: Claude Opus 4.6
 - **Status**: COMPLETE
 - **Confidence**: HIGH
 
-## Designer
+### Designer
 
 Ek Type
 
-## Source Data
+### Source Data
 
 | Field | Value |
 |---|---|
@@ -18,7 +42,7 @@ Ek Type
 | config_yaml | `sources/AnekGurmukhi/builder.yaml` |
 | branch | main |
 
-## Repository URL Verification
+### Repository URL Verification
 
 The upstream repository URL `https://github.com/EkType/Anek` is confirmed correct:
 - The cached repo at `EkType/Anek` has remote origin matching this URL.
@@ -27,7 +51,7 @@ The upstream repository URL `https://github.com/EkType/Anek` is confirmed correc
 
 **Note**: This is a monorepo containing multiple Anek script variants (Gurmukhi, Devanagari, Bangla, etc.), each under `sources/Anek{Script}/`.
 
-## Commit Verification
+### Commit Verification
 
 The commit `34074c6b406f4112e20c7ad10254a6e954d0324b` is verified:
 - **Exists in repo**: Yes, confirmed.
@@ -39,7 +63,7 @@ The commit `34074c6b406f4112e20c7ad10254a6e954d0324b` is verified:
 
 The commit hash is correct with high confidence.
 
-## Config Verification
+### Config Verification
 
 The builder config at `sources/AnekGurmukhi/builder.yaml` exists at the referenced commit and contains:
 
@@ -60,7 +84,7 @@ includeSourceFixes: true
 - The binary `fonts/AnekGurmukhi/variable/AnekGurmukhi[wdth,wght].ttf` exists at the commit.
 - No override `config.yaml` exists in the google/fonts family directory.
 
-## Google Fonts History
+### Google Fonts History
 
 | Commit | Date | Description |
 |---|---|---|
@@ -76,7 +100,7 @@ includeSourceFixes: true
 
 The font was initially added via PR #4278 on 2022-02-18 using gftools-packager. The source block was later added in commit `b2496ed68` (2025-09-24), which correctly references the original packager commit.
 
-## Conclusion
+### Conclusion
 
 All source metadata for Anek Gurmukhi is **complete and verified**:
 - Repository URL is correct and points to the EkType/Anek monorepo.

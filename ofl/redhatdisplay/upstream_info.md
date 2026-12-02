@@ -1,6 +1,30 @@
-# Investigation Report: Red Hat Display
+# Red Hat Display
 
-## Summary
+**Model**: Claude Opus 5.5
+**Date**: 2026-12-02
+
+**Repo**: https://github.com/googlefonts/RedHatFont
+**Commit**: 32287097803f6c58136b60bc7a4a594a7fcbd689
+**Upstream repo**: https://github.com/RedHatOfficial/RedHatFont
+**Upstream commit**: 32287097803f6c58136b60bc7a4a594a7fcbd689
+
+## Initial state
+
+The source block of METADATA.pb named the upstream repository, https://github.com/RedHatOfficial/RedHatFont, at `32287097803f`.
+
+## Actions taken
+
+https://github.com/RedHatOfficial/RedHatFont was forked into https://github.com/googlefonts/RedHatFont, the googlefonts repository for this family. The fork holds `32287097803f` on its `master` branch. `repository_url` in METADATA.pb was changed to the fork; the commit, config and file mapping were left unchanged.
+
+## Final state
+
+The source is https://github.com/googlefonts/RedHatFont at `32287097803f`, the same commit as before. The project is developed upstream at https://github.com/RedHatOfficial/RedHatFont; that repository and commit are recorded here and in the commit message so that later upstream changes can be found and brought into the fork.
+
+## Previous investigation
+
+## Investigation Report: Red Hat Display
+
+### Summary
 
 | Field | Value |
 |-------|-------|
@@ -11,7 +35,7 @@
 | **Config YAML** | `source/Proportional/RedHatDisplay/config.yaml` |
 | **Confidence** | MEDIUM |
 
-## Current State in google/fonts
+### Current State in google/fonts
 
 The METADATA.pb at `ofl/redhatdisplay/METADATA.pb` has:
 ```
@@ -25,7 +49,7 @@ source {
 
 The URL `https://github.com/bghryct/RedHatDisplay` returns **HTTP 404** — the repository has been deleted. The bghryct GitHub account (Mirko Velimirovic / Abyss Type Company) still exists with 121 public repos, but the three Red Hat per-family repos have been removed.
 
-## How the Correct URL Was Found
+### How the Correct URL Was Found
 
 The Red Hat font family has a complex repository history:
 
@@ -36,7 +60,7 @@ The Red Hat font family has a complex repository history:
 
 The canonical, surviving repository is `https://github.com/RedHatOfficial/RedHatFont` (HTTP 200).
 
-## How the Commit Hash Was Identified
+### How the Commit Hash Was Identified
 
 The original onboarding commit in google/fonts (PR #8500, merged 2024-11-20):
 ```
@@ -64,13 +88,13 @@ Date: Thu Mar 6 11:40:44 2025 -0500
 
 This is tagged as `4.1.0`. The merge brought in two commits by Mirko Velimirovic (bghryct) from 2024-11-26 containing the new fonts and build instructions.
 
-### Why MEDIUM Confidence
+#### Why MEDIUM Confidence
 
 The original bghryct commit hashes are unverifiable since the repos are deleted. Commit `3228709` is the merge commit that incorporated the equivalent content into RedHatOfficial/RedHatFont. The binary files at this commit should match what was onboarded, but the exact original hashes cannot be cross-referenced.
 
-## Verification
+### Verification
 
-### Config YAML
+#### Config YAML
 `source/Proportional/RedHatDisplay/config.yaml` exists at commit `3228709`:
 ```yaml
 sources:
@@ -83,21 +107,21 @@ buildOTF: true
 
 Source files: `source/Proportional/RedHatDisplay/RedHatDisplay.glyphs` and `RedHatDisplay-Italic.glyphs`
 
-### Font File Paths
+#### Font File Paths
 In RedHatOfficial/RedHatFont at commit `3228709`:
 - `fonts/Proportional/RedHatDisplay/variable/RedHatDisplay[wght].ttf`
 - `fonts/Proportional/RedHatDisplay/variable/RedHatDisplay-Italic[wght].ttf`
 
 Note: The old bghryct repo used `fonts/variable/` (flat), while the RedHatOfficial repo uses `fonts/Proportional/RedHatDisplay/variable/` (organized by family).
 
-### URL Verification
+#### URL Verification
 - `https://github.com/bghryct/RedHatDisplay` → HTTP 404 (deleted)
 - `https://github.com/RedHatOfficial/RedHatFont` → HTTP 200 (active)
 
-### Branch
+#### Branch
 The repo uses `master` (not `main`).
 
-## What Needs to Change
+### What Needs to Change
 
 In `ofl/redhatdisplay/METADATA.pb`, the source block should be updated:
 1. Fix `repository_url` from `bghryct/RedHatDisplay` to `RedHatOfficial/RedHatFont`

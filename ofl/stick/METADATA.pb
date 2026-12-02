@@ -18,7 +18,7 @@ subsets: "latin"
 subsets: "latin-ext"
 subsets: "menu"
 source {
-  repository_url: "https://github.com/fontworks-fonts/Stick"
+  repository_url: "https://github.com/googlefonts/Stick"
   files {
     source_file: "fonts/ttf/Stick-Regular.ttf"
     dest_file: "Stick-Regular.ttf"

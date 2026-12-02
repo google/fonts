@@ -40,7 +40,7 @@ axes {
   max_value: 900.0
 }
 source {
-  repository_url: "https://github.com/huertatipografica/piazzolla"
+  repository_url: "https://github.com/googlefonts/piazzolla"
   commit: "fbd775f98a0a27570de0eaf20206860021c68b6b"
   files {
     source_file: "fonts/variable/ttf/Piazzolla[opsz,wght].ttf"

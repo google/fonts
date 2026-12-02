@@ -21,7 +21,7 @@ axes {
   max_value: 900.0
 }
 source {
-  repository_url: "https://github.com/naipefoundry/gabarito"
+  repository_url: "https://github.com/googlefonts/gabarito"
   commit: "1f3fb39d6449eefa880543f109f33ede0cd4064f"
   files {
     source_file: "OFL.txt"

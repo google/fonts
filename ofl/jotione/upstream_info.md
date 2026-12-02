@@ -1,6 +1,30 @@
-# Investigation: Joti One
+# Joti One
 
-## Summary
+**Model**: Claude Opus 5.5
+**Date**: 2026-12-02
+
+**Repo**: https://github.com/googlefonts/joti
+**Commit**: 7feedf8bad69029e82ae281c7a100fb639d946e1
+**Upstream repo**: https://github.com/etunni/joti
+**Upstream commit**: 7feedf8bad69029e82ae281c7a100fb639d946e1
+
+## Initial state
+
+The source block of METADATA.pb named the upstream repository, https://github.com/etunni/joti, at `7feedf8bad69`.
+
+## Actions taken
+
+https://github.com/etunni/joti was forked into https://github.com/googlefonts/joti, the googlefonts repository for this family. The fork holds `7feedf8bad69` on its `master` branch. `repository_url` in METADATA.pb was changed to the fork; the commit and file mapping were left unchanged.
+
+## Final state
+
+The source is https://github.com/googlefonts/joti at `7feedf8bad69`, the same commit as before. The project is developed upstream at https://github.com/etunni/joti; that repository and commit are recorded here and in the commit message so that later upstream changes can be found and brought into the fork.
+
+## Previous investigation
+
+## Investigation: Joti One
+
+### Summary
 
 | Field | Value |
 |-------|-------|
@@ -13,7 +37,7 @@
 | Status | complete |
 | Confidence | HIGH |
 
-## Source Data (METADATA.pb)
+### Source Data (METADATA.pb)
 
 ```
 source {
@@ -31,7 +55,7 @@ source {
 }
 ```
 
-## Investigation
+### Investigation
 
 The `ofl/jotione/` directory contains the font, METADATA.pb, OFL.txt, DESCRIPTION, FONTLOG, and an override `config.yaml`.
 
@@ -53,6 +77,6 @@ sources:
 ```
 This correctly references the Glyphs source file. The commit `af137c900` added both the override config.yaml and the source block to METADATA.pb.
 
-## Conclusion
+### Conclusion
 
 The source block is complete with repository URL and commit hash. An override `config.yaml` exists in the google/fonts family directory referencing `sources/Joti.glyphs` from the upstream repo. The `config_yaml` field is intentionally absent from METADATA.pb (local override is auto-detected). Status is complete.

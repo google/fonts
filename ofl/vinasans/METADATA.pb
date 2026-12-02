@@ -17,7 +17,7 @@ subsets: "latin-ext"
 subsets: "menu"
 subsets: "vietnamese"
 source {
-  repository_url: "https://github.com/nguyentype/vinasans"
+  repository_url: "https://github.com/googlefonts/vinasans"
   commit: "e99f043b3542ccaf24a21f04601942ca8bc28d53"
   files {
     source_file: "OFL.txt"

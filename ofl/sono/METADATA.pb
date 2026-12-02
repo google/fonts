@@ -32,7 +32,7 @@ registry_default_overrides {
   value: 1.0
 }
 source {
-  repository_url: "https://github.com/sursly/sono"
+  repository_url: "https://github.com/googlefonts/sono"
   commit: "7dc859025b464e8530d90116782b5407b7b6376d"
   files {
     source_file: "OFL.txt"

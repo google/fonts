@@ -44,6 +44,6 @@ subsets: "latin-ext"
 subsets: "menu"
 subsets: "vietnamese"
 source {
-  repository_url: "https://github.com/impallari/Cabin"
+  repository_url: "https://github.com/googlefonts/Cabin"
   commit: "9476ee6f5459ee37cf8462452f3e4640c3a48519"
 }

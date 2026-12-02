@@ -27,7 +27,7 @@ registry_default_overrides {
   value: 1979.0
 }
 source {
-  repository_url: "https://github.com/dancoull/ClimateCrisis"
+  repository_url: "https://github.com/googlefonts/ClimateCrisis"
   commit: "8e3882135dddeb43f582ae88f337589dbba625f4"
   files {
     source_file: "OFL.txt"

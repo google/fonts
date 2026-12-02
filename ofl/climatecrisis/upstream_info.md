@@ -1,6 +1,30 @@
-# Climate Crisis - Investigation Report
+# Climate Crisis
 
-## Source Data
+**Model**: Claude Opus 5.5
+**Date**: 2026-12-02
+
+**Repo**: https://github.com/googlefonts/ClimateCrisis
+**Commit**: 8e3882135dddeb43f582ae88f337589dbba625f4
+**Upstream repo**: https://github.com/dancoull/ClimateCrisis
+**Upstream commit**: 8e3882135dddeb43f582ae88f337589dbba625f4
+
+## Initial state
+
+The source block of METADATA.pb named the upstream repository, https://github.com/dancoull/ClimateCrisis, at `8e3882135ddd`.
+
+## Actions taken
+
+https://github.com/dancoull/ClimateCrisis was forked into https://github.com/googlefonts/ClimateCrisis, the googlefonts repository for this family. The fork holds `8e3882135ddd` on its `main` branch. `repository_url` in METADATA.pb was changed to the fork; the commit, config and file mapping were left unchanged.
+
+## Final state
+
+The source is https://github.com/googlefonts/ClimateCrisis at `8e3882135ddd`, the same commit as before. The project is developed upstream at https://github.com/dancoull/ClimateCrisis; that repository and commit are recorded here and in the commit message so that later upstream changes can be found and brought into the fork.
+
+## Previous investigation
+
+## Climate Crisis - Investigation Report
+
+### Source Data
 
 | Field | Value |
 |-------|-------|
@@ -13,25 +37,25 @@
 | Status | Complete |
 | Date Added | 2022-09-30 |
 
-## How URL Found
+### How URL Found
 
 The repository URL `https://github.com/dancoull/ClimateCrisis` was documented in the METADATA.pb source block from the original onboarding PR.
 
-## How Commit Determined
+### How Commit Determined
 
-### Original Onboarding (Version 1.003)
+#### Original Onboarding (Version 1.003)
 
 PR #5350 ("Climate Crisis: Version 1.003 added", by Rosalie Wagner, 2022-10-06) explicitly states: "Climate Crisis Version 1.003 taken from the upstream repo https://github.com/dancoull/ClimateCrisis at commit https://github.com/dancoull/ClimateCrisis/commit/e0398e2d7e84a9f08cf7ec67bb463e4e2bb35431."
 
 Commit `e0398e2` ("Merge pull request #4 from RosaWagner/main", dated 2022-09-28) is the original onboarding commit.
 
-### Recent Update (Version 1.007)
+#### Recent Update (Version 1.007)
 
 Commit `9eabeac10` in google/fonts ("Climate Crisis: Version 1.007 added", by Emma Marichal, 2026-02-20) updated the font to a new version, referencing upstream commit `8e38821` ("Merge pull request #9 from emmamarichal/main"). The METADATA.pb was updated to reflect this new commit hash.
 
 The current METADATA.pb now records commit `8e38821` as the source commit, with `sources/config.yaml` as the config path and `main` as the branch.
 
-## Config YAML Status
+### Config YAML Status
 
 - **config.yaml exists in upstream**: Located at `sources/config.yaml` in the upstream repository.
 - **No override config.yaml**: Not needed since the upstream has the config file.
@@ -50,7 +74,7 @@ familyName: "Climate Crisis"
 
 The config also includes STAT table definitions and fvar instance overrides for the YEAR axis.
 
-## Verification
+### Verification
 
 - Original onboarding commit `e0398e2` verified to exist in upstream repo
 - Latest commit `8e38821` verified to exist in upstream repo (tip of origin/main)
@@ -58,15 +82,15 @@ The config also includes STAT table definitions and fvar instance overrides for 
 - `sources/ClimateCrisis.glyphs` confirmed as the source file referenced by config.yaml
 - The variable font uses a custom `YEAR` axis (range 1979-2050) representing climate data
 
-## Confidence Level
+### Confidence Level
 
 **High** - Both the original onboarding and the recent update are explicitly documented in google/fonts commit messages with upstream commit references. The config.yaml is present in the upstream repository and correctly referenced in METADATA.pb.
 
-## Open Questions
+### Open Questions
 
 None. The tracking data should be updated to reflect the latest commit hash `8e3882135dddeb43f582ae88f337589dbba625f4` which is now recorded in the current METADATA.pb in google/fonts.
 
-## Recent upstream/main activity (post-investigation)
+### Recent upstream/main activity (post-investigation)
 
 The original investigation already covered Emma Marichal's `9eabeac10` (2026-02-20, "Climate Crisis: Version 1.007 added"). One additional commit on the same day is now recorded here for completeness:
 

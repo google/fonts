@@ -1,11 +1,35 @@
 # Azeret Mono
 
+**Model**: Claude Opus 5.5
+**Date**: 2026-12-02
+
+**Repo**: https://github.com/googlefonts/Azeret
+**Commit**: 3d45a6c3e094f08bfc70551b525bd2037cac51ba
+**Upstream repo**: https://github.com/displaay/Azeret
+**Upstream commit**: 3d45a6c3e094f08bfc70551b525bd2037cac51ba
+
+## Initial state
+
+The source block of METADATA.pb named the upstream repository, https://github.com/displaay/Azeret, at `3d45a6c3e094`.
+
+## Actions taken
+
+https://github.com/displaay/Azeret was forked into https://github.com/googlefonts/Azeret, the googlefonts repository for this family. The fork holds `3d45a6c3e094` on its `main` branch. `repository_url` in METADATA.pb was changed to the fork; the commit, config and file mapping were left unchanged.
+
+## Final state
+
+The source is https://github.com/googlefonts/Azeret at `3d45a6c3e094`, the same commit as before. The project is developed upstream at https://github.com/displaay/Azeret; that repository and commit are recorded here and in the commit message so that later upstream changes can be found and brought into the fork.
+
+## Previous investigation
+
+## Azeret Mono
+
 - **Date**: 2026-03-03
 - **Model**: Claude Opus 4.6
 - **Status**: complete
 - **Designer**: Displaay, Martin Vacha
 
-## Source Data
+### Source Data
 
 | Field            | Value |
 |------------------|-------|
@@ -15,11 +39,11 @@
 | branch           | main |
 | Confidence       | HIGH |
 
-## How URL Found
+### How URL Found
 
 The repository URL `https://github.com/displaay/Azeret` was already present in METADATA.pb. It matches the copyright string in the font files ("Copyright 2021 The Azeret Project Authors (https://github.com/displaay/azeret)"). The cached clone at `displaay/Azeret` has this URL as its git remote origin.
 
-## How Commit Identified
+### How Commit Identified
 
 The commit `3d45a6c3e094f08bfc70551b525bd2037cac51ba` was already recorded in METADATA.pb. It was verified through multiple lines of evidence:
 
@@ -31,7 +55,7 @@ The commit `3d45a6c3e094f08bfc70551b525bd2037cac51ba` was already recorded in ME
 
 3. **Only commit in repo**: The upstream repo contains only a single commit (the merge commit `3d45a6c`), so there is no ambiguity. No additional work has been done in the upstream repo since onboarding.
 
-## How Config Resolved
+### How Config Resolved
 
 The upstream repo contains `sources/config.yaml` at the referenced commit. The config file was introduced in that same (and only) commit. Contents:
 
@@ -47,7 +71,7 @@ The upstream repo contains `sources/config.yaml` at the referenced commit. The c
 
 METADATA.pb correctly references this as `config_yaml: "sources/config.yaml"`. The source files (`AzeretMono.glyphs` and `AzeretMono-Italic.glyphs`) are present in the `sources/` directory. No override config is needed.
 
-## History in google/fonts
+### History in google/fonts
 
 | Date | Commit | Description |
 |------|--------|-------------|
@@ -60,7 +84,7 @@ METADATA.pb correctly references this as `config_yaml: "sources/config.yaml"`. T
 | 2024-04-03 | 66f91f1 | Merge upstream.yaml into METADATA.pb |
 | 2025-03-31 | 19cdcec | Batch 1/4: port info from fontc_crater targets list |
 
-## Conclusion
+### Conclusion
 
 Azeret Mono is fully documented. The METADATA.pb source block is complete and correct:
 - **repository_url** points to a valid, accessible upstream repo

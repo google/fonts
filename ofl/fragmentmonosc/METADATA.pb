@@ -27,7 +27,7 @@ subsets: "latin"
 subsets: "latin-ext"
 subsets: "menu"
 source {
-  repository_url: "https://github.com/weiweihuanghuang/fragment-mono"
+  repository_url: "https://github.com/googlefonts/fragment-mono"
   commit: "766d60703081ca3581e17764b36e8487c7ba6225"
   files {
     source_file: "OFL.txt"

@@ -1,9 +1,33 @@
-# National Park — Source Metadata Investigation
+# National Park
+
+**Model**: Claude Opus 5.5
+**Date**: 2026-12-02
+
+**Repo**: https://github.com/googlefonts/National-Park
+**Commit**: ef0531a85a833b90713743639e3c5ffb8e345833
+**Upstream repo**: https://github.com/benhoepner/National-Park
+**Upstream commit**: ef0531a85a833b90713743639e3c5ffb8e345833
+
+## Initial state
+
+The source block of METADATA.pb named the upstream repository, https://github.com/benhoepner/National-Park, at `ef0531a85a83`.
+
+## Actions taken
+
+https://github.com/benhoepner/National-Park was forked into https://github.com/googlefonts/National-Park, the googlefonts repository for this family. The fork holds `ef0531a85a83` on its `master` branch. `repository_url` in METADATA.pb was changed to the fork; the commit, config and file mapping were left unchanged.
+
+## Final state
+
+The source is https://github.com/googlefonts/National-Park at `ef0531a85a83`, the same commit as before. The project is developed upstream at https://github.com/benhoepner/National-Park; that repository and commit are recorded here and in the commit message so that later upstream changes can be found and brought into the fork.
+
+## Previous investigation
+
+## National Park — Source Metadata Investigation
 
 **Model**: Claude Opus 4.6
 **Date**: 2026-03-12
 
-## Repository
+### Repository
 
 - **URL**: https://github.com/benhoepner/National-Park
 - **Owner**: benhoepner (Ben Hoepner)
@@ -14,7 +38,7 @@
 
 The repo is not cached locally at `/mnt/shared/upstream_repos/fontc_crater_cache/`.
 
-## Source Files
+### Source Files
 
 The primary source is a single Glyphs file located at the root of the `sources/` directory:
 
@@ -26,7 +50,7 @@ Output fonts:
 - `fonts/variable/NationalPark[wght].ttf` — variable font (what Google Fonts uses)
 - `fonts/ttf/` — static instances
 
-## Build System
+### Build System
 
 The repo uses the **gftools builder** (`gftools builder sources/config.yaml`) driven by a standard Google Fonts project Makefile:
 
@@ -42,7 +66,7 @@ Requirements are pinned in `requirements.txt` (full lock file included). Key too
 
 CI is handled via GitHub Actions (`.github/` directory present).
 
-## config.yaml Status
+### config.yaml Status
 
 `sources/config.yaml` exists in the upstream repo and is correctly referenced in `METADATA.pb` as `source.config_yaml: "sources/config.yaml"`. Content:
 
@@ -55,7 +79,7 @@ buildOTF: False
 
 The config is minimal and functional. The `buildOTF: False` flag suppresses OTF generation (only TTF/VF outputs are produced). The `config_yaml` field in `METADATA.pb` is correctly populated.
 
-## Notes
+### Notes
 
 - The family is a variable font with a single `wght` axis (200–800); the static TTFs are instances derived from it.
 - The METADATA.pb `source.files` block correctly maps `fonts/variable/NationalPark[wght].ttf` → `NationalPark[wght].ttf`.

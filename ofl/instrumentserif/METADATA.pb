@@ -25,7 +25,7 @@ subsets: "latin"
 subsets: "latin-ext"
 subsets: "menu"
 source {
-  repository_url: "https://github.com/Instrument/instrument-serif"
+  repository_url: "https://github.com/googlefonts/instrument-serif"
   commit: "65c0ef225f386a3c7e87570a4aa9cc0262c2fd81"
   files {
     source_file: "OFL.txt"

@@ -1,4 +1,28 @@
-# Kurale - Investigation Report
+# Kurale
+
+**Model**: Claude Opus 5.5
+**Date**: 2026-12-02
+
+**Repo**: https://github.com/googlefonts/kurale
+**Commit**: 08bf7684d57c6faacff84e6c5ab31df6b7beae18
+**Upstream repo**: https://github.com/etunni/kurale
+**Upstream commit**: 08bf7684d57c6faacff84e6c5ab31df6b7beae18
+
+## Initial state
+
+The source block of METADATA.pb named the upstream repository, https://github.com/etunni/kurale, at `08bf7684d57c`.
+
+## Actions taken
+
+https://github.com/etunni/kurale was forked into https://github.com/googlefonts/kurale, the googlefonts repository for this family. The fork holds `08bf7684d57c` on its `master` branch. `repository_url` in METADATA.pb was changed to the fork; the commit and file mapping were left unchanged.
+
+## Final state
+
+The source is https://github.com/googlefonts/kurale at `08bf7684d57c`, the same commit as before. The project is developed upstream at https://github.com/etunni/kurale; that repository and commit are recorded here and in the commit message so that later upstream changes can be found and brought into the fork.
+
+## Previous investigation
+
+## Kurale - Investigation Report
 
 **Family Name**: Kurale
 **Directory Slug**: `kurale`
@@ -8,7 +32,7 @@
 
 ---
 
-## METADATA.pb Analysis
+### METADATA.pb Analysis
 
 The METADATA.pb file at `ofl/kurale/METADATA.pb` contained a source block with both a repository URL and a commit hash:
 
@@ -27,7 +51,7 @@ The `config_yaml` field was correctly omitted because an override `config.yaml` 
 **Primary Script**: Devanagari
 **Category**: Serif
 
-## Upstream Repository
+### Upstream Repository
 
 - **URL**: https://github.com/etunni/kurale
 - **Cached at**: `upstream_repos/fontc_crater_cache/etunni/kurale/`
@@ -36,7 +60,7 @@ The `config_yaml` field was correctly omitted because an override `config.yaml` 
 
 The repository contained a `.glyphs` source file at `sources/Kurale.glyphs` (68,490 lines, ~1.1 MB) and pre-built font binaries in `fonts/`. The DESCRIPTION.en_us.html also confirmed the upstream URL, describing Kurale as derived from Gabriela and linking to the same GitHub repository.
 
-## Source Files
+### Source Files
 
 At the referenced commit `ff36a9f`:
 - `sources/Kurale.glyphs` - Glyphs source file (Latin, Cyrillic, and Devanagari)
@@ -45,11 +69,11 @@ At the referenced commit `ff36a9f`:
 
 The source is a single-master, non-variable font (`buildVariable: false`).
 
-## Commit Hash Verification
+### Commit Hash Verification
 
 The METADATA.pb referenced commit `ff36a9f75711afc415a9a9f96968861d22d878cf` with message "sources | fonts | OFL: updated copyright string", dated 2016-12-14.
 
-### Binary Verification
+#### Binary Verification
 
 The TTF binary at the referenced commit was compared with the onboarded binary in google/fonts:
 
@@ -60,7 +84,7 @@ The TTF binary at the referenced commit was compared with the onboarded binary i
 
 **Exact match confirmed.** The commit hash `ff36a9f` is the correct onboarding reference.
 
-### Timeline Analysis
+#### Timeline Analysis
 
 - **2016-12-14**: Commit `ff36a9f` made in upstream (copyright string update)
 - **2016-12-14**: Merge commit `ffff94a` merged `ff36a9f` into master (PR #2 from m4rc1e)
@@ -69,7 +93,7 @@ The TTF binary at the referenced commit was compared with the onboarded binary i
 
 The commit `ff36a9f` is the actual content commit (not a merge commit), and both it and its merge `ffff94a` produce identical TTF binaries that match the onboarded file. Using the content commit rather than the merge commit is the correct choice for the source block reference.
 
-## Override config.yaml
+### Override config.yaml
 
 An override `config.yaml` existed in the google/fonts family directory (`ofl/kurale/config.yaml`):
 
@@ -83,7 +107,7 @@ This was added in commit `c2fdc6a7d` ("sources info for Kurale: v2.000 (PR #547)
 
 The `config_yaml` field was correctly omitted from METADATA.pb since google-fonts-sources auto-detects local overrides.
 
-## History in google/fonts
+### History in google/fonts
 
 Key commits affecting Kurale in google/fonts:
 
@@ -92,7 +116,7 @@ Key commits affecting Kurale in google/fonts:
 3. `21e98aac8` - "More upstreams (i,j,k)" - Simon Cozens added repository_url to source block (2024-01-14)
 4. `c2fdc6a7d` - "sources info for Kurale: v2.000 (PR #547)" - Added commit hash and override config.yaml (2025-10-30)
 
-## Conclusion
+### Conclusion
 
 The source block in METADATA.pb was complete with:
 - **Repository URL**: `https://github.com/etunni/kurale` (verified, accessible)
@@ -103,7 +127,7 @@ The source block in METADATA.pb was complete with:
 
 No further action was required for this family.
 
-## Recent upstream/main activity (post-investigation)
+### Recent upstream/main activity (post-investigation)
 
 - **2026-02-27** — Simon Cozens, commit [`c9a8edf41`](https://github.com/google/fonts/commit/c9a8edf41) ("Rebuild and update kurale"): rebuilt the binary locally with `ttfautohint` and rewrote the source block. The Kurale-Regular.ttf binary changed from 250224 bytes (`Version 2.000`) to 265304 bytes (`Version 2.000; ttfautohint (v1.8.4.7-5d5b)`); md5 changed from `7e63a40022b4b92268acd6a84d703a06` to `2636a6a61057bb6c505d14b3762be5e1`. Simon also added file mappings + `branch` and updated the recorded commit.
 

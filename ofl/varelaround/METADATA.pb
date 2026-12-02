@@ -18,7 +18,7 @@ subsets: "latin-ext"
 subsets: "menu"
 subsets: "vietnamese"
 source {
-  repository_url: "https://github.com/m4rc1e/Varela-Round-Hebrew"
+  repository_url: "https://github.com/googlefonts/Varela-Round-Hebrew"
   commit: "9bb2c89690095dd41f0f74d4954d3196eeaed68e"
   config_yaml: "sources/config.yaml"
   files {

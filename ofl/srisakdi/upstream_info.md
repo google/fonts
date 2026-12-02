@@ -1,23 +1,47 @@
-# Srisakdi — Source Metadata Investigation
+# Srisakdi
+
+**Model**: Claude Opus 5.5
+**Date**: 2026-12-02
+
+**Repo**: https://github.com/googlefonts/Srisakdi
+**Commit**: db08a3a88093caf28fddb5ec3e90825114c9ea8d
+**Upstream repo**: https://github.com/cadsondemak/Srisakdi
+**Upstream commit**: db08a3a88093caf28fddb5ec3e90825114c9ea8d
+
+## Initial state
+
+The source block of METADATA.pb named the upstream repository, https://github.com/cadsondemak/Srisakdi, at `db08a3a88093`.
+
+## Actions taken
+
+https://github.com/cadsondemak/Srisakdi was forked into https://github.com/googlefonts/Srisakdi, the googlefonts repository for this family. The fork holds `db08a3a88093` on its `master` branch. `repository_url` in METADATA.pb was changed to the fork; the commit and file mapping were left unchanged.
+
+## Final state
+
+The source is https://github.com/googlefonts/Srisakdi at `db08a3a88093`, the same commit as before. The project is developed upstream at https://github.com/cadsondemak/Srisakdi; that repository and commit are recorded here and in the commit message so that later upstream changes can be found and brought into the fork.
+
+## Previous investigation
+
+## Srisakdi — Source Metadata Investigation
 
 **Model**: Claude Opus 4.6
 **Date**: 2026-03-12
 
-## Source Repository
+### Source Repository
 - **URL**: https://github.com/cadsondemak/Srisakdi
 - **Commit**: `db08a3a88093caf28fddb5ec3e90825114c9ea8d`
 - **Status**: Commit hash was added to existing source block
 
-## What Was Done
+### What Was Done
 The upstream repository at https://github.com/cadsondemak/Srisakdi was identified as the source for Srisakdi. The latest commit on the default branch was retrieved via the GitHub API and added to the `source` block in METADATA.pb. No tagged releases were found in the repository.
 
-## Build System
+### Build System
 The repository contains a `source/` directory alongside pre-built fonts in the `fonts/` directory. The root directory also includes HTML, CSS, and JavaScript files consistent with a specimen website. No Makefile or explicit build script was found at the root level.
 
-## Notes
+### Notes
 Srisakdi is a Thai display typeface by Cadson Demak, available in Regular and Bold weights. The METADATA.pb source block previously lacked a commit hash, file mappings, and branch specification.
 
-## Source pin corrected (checked 2026-11-11)
+### Source pin corrected (checked 2026-11-11)
 
 **Model**: Claude Opus 5.5
 

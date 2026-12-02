@@ -1,6 +1,30 @@
-# Investigation: Jacquard 12 Charted
+# Jacquard 12 Charted
 
-## Summary
+**Model**: Claude Opus 5.5
+**Date**: 2026-12-02
+
+**Repo**: https://github.com/googlefonts/soft-type-jacquard
+**Commit**: b11565152caccd6eaedce5fe2ca0e377d1a7c597
+**Upstream repo**: https://github.com/scfried/soft-type-jacquard
+**Upstream commit**: b11565152caccd6eaedce5fe2ca0e377d1a7c597
+
+## Initial state
+
+The source block of METADATA.pb named the upstream repository, https://github.com/scfried/soft-type-jacquard, at `b11565152cac`.
+
+## Actions taken
+
+https://github.com/scfried/soft-type-jacquard was forked into https://github.com/googlefonts/soft-type-jacquard, the googlefonts repository for this family. The fork holds `b11565152cac` on its `main` branch. `repository_url` in METADATA.pb was changed to the fork; the commit, config and file mapping were left unchanged.
+
+## Final state
+
+The source is https://github.com/googlefonts/soft-type-jacquard at `b11565152cac`, the same commit as before. The project is developed upstream at https://github.com/scfried/soft-type-jacquard; that repository and commit are recorded here and in the commit message so that later upstream changes can be found and brought into the fork.
+
+## Previous investigation
+
+## Investigation: Jacquard 12 Charted
+
+### Summary
 
 | Field | Value |
 |-------|-------|
@@ -13,7 +37,7 @@
 | Status | complete |
 | Confidence | HIGH |
 
-## Source Data (METADATA.pb)
+### Source Data (METADATA.pb)
 
 ```
 source {
@@ -32,7 +56,7 @@ source {
 }
 ```
 
-## Investigation
+### Investigation
 
 The METADATA.pb already contains a complete source block with repository URL, commit hash, and config_yaml path.
 
@@ -46,6 +70,6 @@ The METADATA.pb was updated from the initial commit hash `9c5c14889fd148d3855366
 
 The upstream repository is the same as Jacquard 12: `scfried/soft-type-jacquard`, cached at `upstream_repos/fontc_crater_cache/scfried/soft-type-jacquard`. Commit `b11565152caccd6eaedce5fe2ca0e377d1a7c597` exists in the repo. The file `sources/config-jacquard12charted.yaml` exists in the upstream repo.
 
-## Conclusion
+### Conclusion
 
 No action needed. The source block in METADATA.pb is complete and accurate with repository URL, commit hash (`b11565152caccd6eaedce5fe2ca0e377d1a7c597`), and config_yaml (`sources/config-jacquard12charted.yaml`). All data is confirmed against the upstream repository and google/fonts commit history.

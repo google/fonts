@@ -1,6 +1,30 @@
-# Investigation Report: Frank Ruhl Libre
+# Frank Ruhl Libre
 
-## Summary
+**Model**: Claude Opus 5.5
+**Date**: 2026-12-02
+
+**Repo**: https://github.com/googlefonts/frankruhllibre
+**Commit**: 2372d1998e51dc011f86554c0d23f1ccf44afddf
+**Upstream repo**: https://github.com/fontef/frankruhllibre
+**Upstream commit**: 2372d1998e51dc011f86554c0d23f1ccf44afddf
+
+## Initial state
+
+The source block of METADATA.pb named the upstream repository, https://github.com/fontef/frankruhllibre, at `2372d1998e51`.
+
+## Actions taken
+
+https://github.com/fontef/frankruhllibre was forked into https://github.com/googlefonts/frankruhllibre, the googlefonts repository for this family. The fork holds `2372d1998e51` on its `master` branch. `repository_url` in METADATA.pb was changed to the fork; the commit, config and file mapping were left unchanged.
+
+## Final state
+
+The source is https://github.com/googlefonts/frankruhllibre at `2372d1998e51`, the same commit as before. The project is developed upstream at https://github.com/fontef/frankruhllibre; that repository and commit are recorded here and in the commit message so that later upstream changes can be found and brought into the fork.
+
+## Previous investigation
+
+## Investigation Report: Frank Ruhl Libre
+
+### Summary
 
 | Field | Value |
 |---|---|
@@ -15,7 +39,7 @@
 | Status | **complete** |
 | Confidence | **HIGH** |
 
-## METADATA.pb Source Block (Current)
+### METADATA.pb Source Block (Current)
 
 ```
 source {
@@ -34,13 +58,13 @@ source {
 }
 ```
 
-## Investigation Details
+### Investigation Details
 
-### Upstream Repository
+#### Upstream Repository
 
 The upstream repository is at https://github.com/fontef/frankruhllibre, maintained by Meir Sadan (fontef) and with significant contributions from Emma Marichal. The repo has 54 commits on master, with history going back to January 2016. The latest commit is `2372d19` (2024-02-25), which is the same commit referenced in METADATA.pb.
 
-### Font History in google/fonts
+#### Font History in google/fonts
 
 Frank Ruhl Libre was first added to Google Fonts on 2016-06-20. The font has gone through several updates:
 
@@ -53,7 +77,7 @@ Frank Ruhl Libre was first added to Google Fonts on 2016-06-20. The font has gon
 7. **Version 6.003** (commit `7f75b40b4`, PR #6355, 2023-06-14) - Referenced upstream commit `82ba585`
 8. **Version 6.004** (commit `3b340129b`, PR #7332, 2024-02-28) - Referenced upstream commit `2372d19` (current)
 
-### Commit Hash Verification
+#### Commit Hash Verification
 
 The commit `2372d1998e51dc011f86554c0d23f1ccf44afddf` in METADATA.pb is:
 - The HEAD of the `master` branch in the upstream repo
@@ -62,7 +86,7 @@ The commit `2372d1998e51dc011f86554c0d23f1ccf44afddf` in METADATA.pb is:
 
 **Binary verification**: The `FrankRuhlLibre[wght].ttf` in google/fonts matches the file at `fonts/variable/FrankRuhlLibre[wght].ttf` in the upstream repo at this commit exactly (MD5: `ebc976487074831f0b7a12e43e36da20`, size: 178,468 bytes).
 
-### Config YAML Verification
+#### Config YAML Verification
 
 The file `sources/config.yaml` exists in the upstream repo at commit `2372d19`. It was first introduced at commit `e942d45` (2022-10-13) and has not been modified since. Contents:
 
@@ -97,17 +121,17 @@ The file `sources/config.yaml` exists in the upstream repo at commit `2372d19`. 
 
 The source file `sources/FrankRuhlLibre.glyphs` exists at this commit (Glyphs format v3).
 
-### OFL.txt Difference
+#### OFL.txt Difference
 
 There is a minor difference between the OFL.txt files: the google/fonts copy references `https://openfontlicense.org` while the upstream copy references `https://scripts.sil.org/OFL`. This is a known URL migration for the OFL and is not material.
 
-### Files Mapping
+#### Files Mapping
 
 The METADATA.pb `files` entries correctly map:
 - `OFL.txt` -> `OFL.txt` (license file at repo root)
 - `fonts/variable/FrankRuhlLibre[wght].ttf` -> `FrankRuhlLibre[wght].ttf` (variable font binary)
 
-### Notes
+#### Notes
 
 - The `config_yaml` field was added by the fontc_crater batch commit `19cdcec59` (2025-03-31) and correctly points to `sources/config.yaml` in the upstream repo.
 - The `files` and `branch` fields were added by Simon Cozens' upstream.yaml merge commit `66f91f10f` (2024-04-03).
@@ -115,6 +139,6 @@ The METADATA.pb `files` entries correctly map:
 - The upstream repo has had no commits since `2372d19` (2024-02-25), so there is no drift between google/fonts and upstream.
 - The font was last updated by Emma Marichal via gftools-packager.
 
-## Conclusion
+### Conclusion
 
 All source metadata for Frank Ruhl Libre is complete and verified. The repository URL, commit hash, branch, config_yaml, and file mappings are all correct and consistent with the binary font file in google/fonts.

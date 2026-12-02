@@ -26,7 +26,7 @@ axes {
   max_value: 700.0
 }
 source {
-  repository_url: "https://github.com/AlistairMcCready/Special-Gothic"
+  repository_url: "https://github.com/googlefonts/Special-Gothic"
   commit: "17774cf97eec75a115aebc7ed66a57ce67b88177"
   files {
     source_file: "OFL.txt"

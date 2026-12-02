@@ -24,7 +24,7 @@ axes {
   max_value: 800.0
 }
 source {
-  repository_url: "https://github.com/jobosonchisa/ojuju"
+  repository_url: "https://github.com/googlefonts/ojuju"
   commit: "61052b2801035d3011c87708bd3367eeabd0bb82"
   files {
     source_file: "OFL.txt"

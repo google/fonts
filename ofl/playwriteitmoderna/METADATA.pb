@@ -19,7 +19,7 @@ axes {
   max_value: 400.0
 }
 source {
-  repository_url: "https://github.com/TypeTogether/Playwrite"
+  repository_url: "https://github.com/googlefonts/Playwrite"
   commit: "02e4e15767f5b6c2109413429fc51879b9507ab4"
   archive_url: "https://github.com/TypeTogether/Playwrite/releases/download/v1.003/Playwrite-fonts.zip"
   files {

@@ -28,7 +28,7 @@ axes {
   max_value: 700.0
 }
 source {
-  repository_url: "https://github.com/ThomasJockin/readexpro"
+  repository_url: "https://github.com/googlefonts/readexpro"
   commit: "563dfbb36ae45e52ec50829b016ce724ac2fca70"
   files {
     source_file: "fonts/variable/Readexpro[HEXP,wght].ttf"

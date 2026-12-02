@@ -16,7 +16,7 @@ subsets: "latin"
 subsets: "latin-ext"
 subsets: "menu"
 source {
-  repository_url: "https://github.com/etunni/gilda-display"
+  repository_url: "https://github.com/googlefonts/gilda-display"
   commit: "640bdfd3d2ee3b533d1f88687a9e4541136254e0"
   files {
     source_file: "OFL.txt"

@@ -1,9 +1,33 @@
-# Merriweather — Source Metadata Investigation
+# Merriweather
+
+**Model**: Claude Opus 5.5
+**Date**: 2026-12-02
+
+**Repo**: https://github.com/googlefonts/Merriweather4
+**Commit**: e586023aa0fe1dba9a7d4ec80fa8b9e546cb7ecf
+**Upstream repo**: https://github.com/EbenSorkin/Merriweather4
+**Upstream commit**: e586023aa0fe1dba9a7d4ec80fa8b9e546cb7ecf
+
+## Initial state
+
+The source block of METADATA.pb named the upstream repository, https://github.com/EbenSorkin/Merriweather4, at `e586023aa0fe`.
+
+## Actions taken
+
+https://github.com/EbenSorkin/Merriweather4 was forked into https://github.com/googlefonts/Merriweather4, the googlefonts repository for this family. The fork holds `e586023aa0fe` on its `main` branch. `repository_url` in METADATA.pb was changed to the fork; the commit, config and file mapping were left unchanged.
+
+## Final state
+
+The source is https://github.com/googlefonts/Merriweather4 at `e586023aa0fe`, the same commit as before. The project is developed upstream at https://github.com/EbenSorkin/Merriweather4; that repository and commit are recorded here and in the commit message so that later upstream changes can be found and brought into the fork.
+
+## Previous investigation
+
+## Merriweather — Source Metadata Investigation
 
 **Model**: Claude Opus 4.6
 **Date**: 2026-03-12
 
-## Repository
+### Repository
 
 - **URL**: https://github.com/EbenSorkin/Merriweather4
 - **Commit**: `e586023aa0fe1dba9a7d4ec80fa8b9e546cb7ecf`
@@ -12,7 +36,7 @@
 - **Author**: Eben Sorkin (sorkineben@gmail.com)
 - **Latest release**: 4.008 (published 2024-12-20), archive `Merriweather4-4.008.zip`
 
-## Source Files
+### Source Files
 
 The `sources/` directory at the specified commit contains Glyphs sources (not UFOs):
 
@@ -29,7 +53,7 @@ The variable fonts directory (`fonts/variable/`) contains four files at this com
 
 Note: Only the Roman and Italic (non-SC) variable fonts are referenced in METADATA.pb.
 
-## Build System
+### Build System
 
 - **Build tool**: `gftools builder` (invoked via `Makefile` target `build.stamp`)
 - **Config**: `sources/config.yaml` (referenced directly in METADATA.pb as `config_yaml: "sources/config.yaml"`)
@@ -48,11 +72,11 @@ Note: Only the Roman and Italic (non-SC) variable fonts are referenced in METADA
   ```
 - **Release archive**: `https://github.com/EbenSorkin/Merriweather4/releases/download/4.008/Merriweather4-4.008.zip` (referenced in METADATA.pb `archive_url`)
 
-## config.yaml Status
+### config.yaml Status
 
 No `config.yaml` currently exists in the google/fonts `ofl/merriweather/` directory. However, METADATA.pb already references `sources/config.yaml` in the upstream repository, and the METADATA.pb `source` block already points to the pre-built variable fonts via explicit `files` entries. A local `config.yaml` for the google/fonts directory would only be needed if gftools is expected to build the fonts from source rather than using the pre-built binaries. The current METADATA.pb structure uses `archive_url` and explicit file mappings, suggesting it relies on the upstream release artifacts.
 
-## Notes
+### Notes
 
 - This is a major revision (version 4.x) of Merriweather, remastered as a variable font with three axes: `opsz` (18–144), `wdth` (87–112), and `wght` (300–900).
 - The `familyName` in `sources/config.yaml` reads `Merriweather21` — this appears to be a working/internal name used during the remaster project and does not affect the distributed font metadata.

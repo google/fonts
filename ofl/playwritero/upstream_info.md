@@ -1,13 +1,37 @@
-# Playwrite RO — Source Investigation
+# Playwrite RO
+
+**Model**: Claude Opus 5.5
+**Date**: 2026-12-02
+
+**Repo**: https://github.com/googlefonts/Playwrite
+**Commit**: 02e4e15767f5b6c2109413429fc51879b9507ab4
+**Upstream repo**: https://github.com/TypeTogether/Playwrite
+**Upstream commit**: 02e4e15767f5b6c2109413429fc51879b9507ab4
+
+## Initial state
+
+The source block of METADATA.pb named the upstream repository, https://github.com/TypeTogether/Playwrite, at `02e4e15767f5`.
+
+## Actions taken
+
+https://github.com/TypeTogether/Playwrite was forked into https://github.com/googlefonts/Playwrite, the googlefonts repository for this family. The fork holds `02e4e15767f5` on its `main` branch. `repository_url` in METADATA.pb was changed to the fork; the commit, config and file mapping were left unchanged.
+
+## Final state
+
+The source is https://github.com/googlefonts/Playwrite at `02e4e15767f5`, the same commit as before. The project is developed upstream at https://github.com/TypeTogether/Playwrite; that repository and commit are recorded here and in the commit message so that later upstream changes can be found and brought into the fork.
+
+## Previous investigation
+
+## Playwrite RO — Source Investigation
 
 **Model**: Claude Opus 4.6
 
-## Source Repository
+### Source Repository
 - **URL**: https://github.com/TypeTogether/Playwrite
 - **Commit**: 02e4e15767f5b6c2109413429fc51879b9507ab4
 
-## Findings
+### Findings
 The METADATA.pb contained a source block pointing to the TypeTogether/Playwrite repository with a specific commit hash and archive URL for the v1.003 release.
 
-## Status
+### Status
 - **Category**: WITH_SOURCE

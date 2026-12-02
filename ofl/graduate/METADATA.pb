@@ -16,7 +16,7 @@ subsets: "latin"
 subsets: "latin-ext"
 subsets: "menu"
 source {
-  repository_url: "https://github.com/etunni/graduate"
+  repository_url: "https://github.com/googlefonts/graduate"
   commit: "d6031c4ce60208e8e68f5e4dee771420d22c3815"
   files {
     source_file: "fonts/ttf/Graduate-Regular.ttf"

@@ -1,10 +1,34 @@
-# Investigation Report: Graduate
+# Graduate
 
-## Summary
+**Model**: Claude Opus 5.5
+**Date**: 2026-12-02
+
+**Repo**: https://github.com/googlefonts/graduate
+**Commit**: d6031c4ce60208e8e68f5e4dee771420d22c3815
+**Upstream repo**: https://github.com/etunni/graduate
+**Upstream commit**: d6031c4ce60208e8e68f5e4dee771420d22c3815
+
+## Initial state
+
+The source block of METADATA.pb named the upstream repository, https://github.com/etunni/graduate, at `d6031c4ce602`.
+
+## Actions taken
+
+https://github.com/etunni/graduate was forked into https://github.com/googlefonts/graduate, the googlefonts repository for this family. The fork holds `d6031c4ce602` on its `master` branch. `repository_url` in METADATA.pb was changed to the fork; the commit, config and file mapping were left unchanged.
+
+## Final state
+
+The source is https://github.com/googlefonts/graduate at `d6031c4ce602`, the same commit as before. The project is developed upstream at https://github.com/etunni/graduate; that repository and commit are recorded here and in the commit message so that later upstream changes can be found and brought into the fork.
+
+## Previous investigation
+
+## Investigation Report: Graduate
+
+### Summary
 
 Graduate is a Latin slab-serif/display font by Eduardo Tunni, available in a single Regular weight. It was originally added to Google Fonts in its initial commit (2012-03-14) and later updated via PR #7623 by Emma Marichal on 2024-05-01, which added the source block pointing to https://github.com/etunni/graduate at commit d6031c4. The upstream repo contains a .glyphs source file and a config.yaml for gftools-builder. The METADATA.pb source block is already complete.
 
-## Key Findings
+### Key Findings
 
 | Field             | Value |
 |-------------------|-------|
@@ -18,9 +42,9 @@ Graduate is a Latin slab-serif/display font by Eduardo Tunni, available in a sin
 | Status            | **complete** |
 | Confidence        | HIGH |
 
-## Investigation Details
+### Investigation Details
 
-### Onboarding and Update History
+#### Onboarding and Update History
 
 Graduate was part of the initial commit of the google/fonts repository (`90abd17b4` dated 2012). It was subsequently updated via PR #7623 ("Graduate: Version 1.100; ttfautohint (v1.8.4.7-5d5b) added") authored by Emma Marichal and merged on 2024-05-01. The PR body states:
 
@@ -30,7 +54,7 @@ This update (commit `d0b20c8a1` in google/fonts) added the source block to METAD
 
 The `config_yaml` field was later added by commit `19cdcec59` ("[Batch 1/4] port info from fontc_crater targets list") on 2025-03-31.
 
-### Upstream Repository Analysis
+#### Upstream Repository Analysis
 
 The upstream repository `etunni/graduate` contains:
 
@@ -51,7 +75,7 @@ The `config.yaml` content:
 
 **Note on case sensitivity**: The config.yaml references `graduate.glyphs` (lowercase) but the actual file is `Graduate.glyphs` (uppercase G). This works on case-insensitive filesystems (macOS) but could be an issue on case-sensitive systems (Linux). Since this was already successfully used in the google/fonts update pipeline, it appears to work in the Google Fonts build environment.
 
-### Commit History
+#### Commit History
 
 The upstream repo has a relatively short history, restructured by Emma Marichal in April 2024:
 
@@ -63,7 +87,7 @@ The upstream repo has a relatively short history, restructured by Emma Marichal 
 
 The referenced commit `d6031c4` is the latest commit (HEAD) on the master branch, which is a merge commit updating the OFL license.
 
-### Source Block Verification
+#### Source Block Verification
 
 The current METADATA.pb source block on main includes:
 - `repository_url`: https://github.com/etunni/graduate -- **correct**
@@ -74,11 +98,11 @@ The current METADATA.pb source block on main includes:
 
 All fields are verified and accurate.
 
-## Conclusion
+### Conclusion
 
 Graduate's METADATA.pb source block is already complete and correct. The upstream repo at `etunni/graduate` contains a .glyphs source and config.yaml at the referenced commit `d6031c4`. No changes are needed.
 
-### Current METADATA.pb Source Block (already correct)
+#### Current METADATA.pb Source Block (already correct)
 
 ```
 source {

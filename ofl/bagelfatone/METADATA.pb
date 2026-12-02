@@ -17,7 +17,7 @@ subsets: "latin"
 subsets: "latin-ext"
 subsets: "menu"
 source {
-  repository_url: "https://github.com/JAMO-TYPEFACE/BagelFat"
+  repository_url: "https://github.com/googlefonts/BagelFat"
   commit: "d8dd4e8b5dd0e74fbf87a78290ee9a9aaed1270b"
   files {
     source_file: "OFL.txt"

@@ -1,6 +1,30 @@
-# Investigation: Imprima
+# Imprima
 
-## Summary
+**Model**: Claude Opus 5.5
+**Date**: 2026-12-02
+
+**Repo**: https://github.com/googlefonts/imprima
+**Commit**: efec6ee25d2ba461487c391b62ae26817614741a
+**Upstream repo**: https://github.com/etunni/imprima
+**Upstream commit**: efec6ee25d2ba461487c391b62ae26817614741a
+
+## Initial state
+
+The source block of METADATA.pb named the upstream repository, https://github.com/etunni/imprima, at `efec6ee25d2b`.
+
+## Actions taken
+
+https://github.com/etunni/imprima was forked into https://github.com/googlefonts/imprima, the googlefonts repository for this family. The fork holds `efec6ee25d2b` on its `master` branch. `repository_url` in METADATA.pb was changed to the fork; the commit and file mapping were left unchanged.
+
+## Final state
+
+The source is https://github.com/googlefonts/imprima at `efec6ee25d2b`, the same commit as before. The project is developed upstream at https://github.com/etunni/imprima; that repository and commit are recorded here and in the commit message so that later upstream changes can be found and brought into the fork.
+
+## Previous investigation
+
+## Investigation: Imprima
+
+### Summary
 
 | Field | Value |
 |-------|-------|
@@ -13,7 +37,7 @@
 | Status | missing_config |
 | Confidence | HIGH |
 
-## Source Data (METADATA.pb)
+### Source Data (METADATA.pb)
 
 ```
 source {
@@ -31,7 +55,7 @@ source {
 }
 ```
 
-## Investigation
+### Investigation
 
 The METADATA.pb for Imprima (at `google/fonts/ofl/imprima/METADATA.pb`) contains a source block with `repository_url` and `commit` but no `config_yaml`.
 
@@ -47,6 +71,6 @@ The font was designed by Eduardo Tunni and was originally added to Google Fonts 
 
 An override `config.yaml` could be created in the google/fonts family directory referencing the `.glyphs` source, enabling automated rebuilds.
 
-## Conclusion
+### Conclusion
 
 The source block for Imprima has `repository_url` and `commit` but is missing `config_yaml`. The upstream repository has a `.glyphs` source file (`sources/Imprima.glyphs`) but no `config.yaml`. An override `config.yaml` should be created in the google/fonts `ofl/imprima/` directory referencing `sources/Imprima.glyphs`. Status: `missing_config`.

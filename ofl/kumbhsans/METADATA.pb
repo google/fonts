@@ -32,7 +32,7 @@ registry_default_overrides {
   value: 300.0
 }
 source {
-  repository_url: "https://github.com/xconsau/KumbhSans"
+  repository_url: "https://github.com/googlefonts/KumbhSans"
   commit: "b1c41a8ff0916a5421bd3976c361f1980c0e7cfc"
   files {
     source_file: "fonts/variable/KumbhSans[YOPQ,wght].ttf"

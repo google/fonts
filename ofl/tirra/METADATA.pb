@@ -62,7 +62,7 @@ subsets: "latin-ext"
 subsets: "menu"
 subsets: "tifinagh"
 source {
-  repository_url: "https://github.com/silnrsi/font-akatab"
+  repository_url: "https://github.com/googlefonts/font-akatab"
   commit: "faaa0ba74f0709b88969d83888508271d0a2f627"
   archive_url: "https://github.com/silnrsi/font-akatab/releases/download/v4.100/Tirra-4.100.zip"
   files {

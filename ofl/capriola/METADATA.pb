@@ -22,7 +22,7 @@ axes {
   max_value: 700.0
 }
 source {
-  repository_url: "https://github.com/SorkinType/Capriola-VF"
+  repository_url: "https://github.com/googlefonts/Capriola-VF"
   commit: "048a515c14cebe8ffe4a821c3c9c075450a80b97"
   config_yaml: "sources/config.yaml"
   files {

@@ -40,7 +40,7 @@ axes {
   max_value: 900.0
 }
 source {
-  repository_url: "https://github.com/kosbarts/Commissioner"
+  repository_url: "https://github.com/googlefonts/Commissioner"
   commit: "7fbf3f7d183e3b211a1a027ce8de44f41a87e8c1"
   files {
     source_file: "OFL.txt"

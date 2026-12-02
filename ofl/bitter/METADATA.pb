@@ -33,7 +33,7 @@ axes {
   max_value: 900.0
 }
 source {
-  repository_url: "https://github.com/solmatas/BitterPro"
+  repository_url: "https://github.com/googlefonts/BitterPro"
   commit: "3238d7ae2cb0b564b81225d68b3c893a40b1d3ce"
   files {
     source_file: "OFL.txt"

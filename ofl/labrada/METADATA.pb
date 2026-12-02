@@ -31,7 +31,7 @@ axes {
   max_value: 900.0
 }
 source {
-  repository_url: "https://github.com/Omnibus-Type/Labrada"
+  repository_url: "https://github.com/googlefonts/Labrada"
   commit: "b15424f8840bda81f5dfa88f97bb634598faeadc"
   files {
     source_file: "OFL.txt"

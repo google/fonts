@@ -1,10 +1,34 @@
-# Investigation Report: Gantari
+# Gantari
 
-## Summary
+**Model**: Claude Opus 5.5
+**Date**: 2026-12-02
+
+**Repo**: https://github.com/googlefonts/Gantari
+**Commit**: 363a3dd5634bfec7e9f7db11ca3e1f4739a182ab
+**Upstream repo**: https://github.com/Lafontype/Gantari
+**Upstream commit**: 363a3dd5634bfec7e9f7db11ca3e1f4739a182ab
+
+## Initial state
+
+The source block of METADATA.pb named the upstream repository, https://github.com/Lafontype/Gantari, at `363a3dd5634b`.
+
+## Actions taken
+
+https://github.com/Lafontype/Gantari was forked into https://github.com/googlefonts/Gantari, the googlefonts repository for this family. The fork holds `363a3dd5634b` on its `main` branch. `repository_url` in METADATA.pb was changed to the fork; the commit, config and file mapping were left unchanged.
+
+## Final state
+
+The source is https://github.com/googlefonts/Gantari at `363a3dd5634b`, the same commit as before. The project is developed upstream at https://github.com/Lafontype/Gantari; that repository and commit are recorded here and in the commit message so that later upstream changes can be found and brought into the fork.
+
+## Previous investigation
+
+## Investigation Report: Gantari
+
+### Summary
 
 Gantari is a sans-serif variable font family by Lafontype, added to Google Fonts on June 2, 2022 via PR #4720. The upstream repo at `https://github.com/Lafontype/Gantari` has a single commit (`363a3dd`) which contains the complete project including source `.glyphs` files, compiled variable fonts, and a `sources/config.yaml`. The METADATA.pb source block is complete and correct.
 
-## Key Findings
+### Key Findings
 
 | Field             | Value                                                         |
 |-------------------|---------------------------------------------------------------|
@@ -15,9 +39,9 @@ Gantari is a sans-serif variable font family by Lafontype, added to Google Fonts
 | Status            | **complete**                                                  |
 | Confidence        | **HIGH**                                                      |
 
-## Investigation Details
+### Investigation Details
 
-### Onboarding History
+#### Onboarding History
 
 The font was onboarded via commit `b57c3acbd` (google/fonts PR #4720) on June 2, 2022, authored by Emma Marichal with co-author Rosalie Wagner. The commit message states:
 
@@ -25,13 +49,13 @@ The font was onboarded via commit `b57c3acbd` (google/fonts PR #4720) on June 2,
 
 The referenced commit hash `5115aa7` no longer exists in the upstream repository. The repo appears to have been force-pushed at some point, leaving only a single commit `363a3dd` (dated June 1, 2022 -- the day before the google/fonts onboarding merge).
 
-### METADATA.pb Evolution
+#### METADATA.pb Evolution
 
 1. **Initial onboarding** (b57c3acbd, June 2, 2022): Created METADATA.pb with `upstream.yaml` referencing commit `5115aa7`.
 2. **upstream.yaml merge** (66f91f10f, April 3, 2024): Simon Cozens merged upstream.yaml into the METADATA.pb source block, still with the old commit hash.
 3. **fontc_crater batch** (19cdcec59, March 31, 2025): Updated commit hash from `5115aa7` to `363a3dd` (the current and only commit in the repo) and added `config_yaml: "sources/config.yaml"`.
 
-### Upstream Repository Analysis
+#### Upstream Repository Analysis
 
 - **URL**: https://github.com/Lafontype/Gantari
 - **Remote verified**: Yes, `git fetch` succeeds
@@ -46,7 +70,7 @@ The single commit contains:
 - Static OTF and TTF instances
 - Documentation images
 
-### Binary Verification
+#### Binary Verification
 
 The compiled variable fonts in the upstream repo at `363a3dd` are identical to those in google/fonts:
 
@@ -55,7 +79,7 @@ The compiled variable fonts in the upstream repo at `363a3dd` are identical to t
 | Gantari[wght].ttf           | 124,976     | Yes          |
 | Gantari-Italic[wght].ttf    | 131,240     | Yes          |
 
-### Config YAML
+#### Config YAML
 
 The upstream repo has `sources/config.yaml` with proper gftools-builder configuration:
 - Sources: `Gantari.glyphs`, `Gantari-Italic.glyphs`
@@ -65,15 +89,15 @@ The upstream repo has `sources/config.yaml` with proper gftools-builder configur
 
 No override config.yaml exists in the google/fonts family directory.
 
-### Note on Original Commit Hash
+#### Note on Original Commit Hash
 
 The original onboarding referenced commit `5115aa7` which no longer exists. It is likely that the repo was force-pushed between the onboarding and the fontc_crater batch update. Since the current sole commit `363a3dd` produces binary-identical fonts, this commit is the correct reference.
 
-## Conclusion
+### Conclusion
 
 The METADATA.pb source block is **complete and correct**. No changes needed.
 
-### Current METADATA.pb Source Block
+#### Current METADATA.pb Source Block
 
 ```
 source {

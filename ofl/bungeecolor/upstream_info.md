@@ -1,6 +1,30 @@
-# Investigation: Bungee Color
+# Bungee Color
 
-## Summary
+**Model**: Claude Opus 5.5
+**Date**: 2026-12-02
+
+**Repo**: https://github.com/googlefonts/Bungee
+**Commit**: bb29250eb071b59c4e48f44cf146943e2aafae61
+**Upstream repo**: https://github.com/djrrb/Bungee
+**Upstream commit**: bb29250eb071b59c4e48f44cf146943e2aafae61
+
+## Initial state
+
+The source block of METADATA.pb named the upstream repository, https://github.com/djrrb/Bungee, at `bb29250eb071`.
+
+## Actions taken
+
+https://github.com/djrrb/Bungee was forked into https://github.com/googlefonts/Bungee, the googlefonts repository for this family. The fork holds `bb29250eb071` on its `master` branch. `repository_url` in METADATA.pb was changed to the fork; the commit and file mapping were left unchanged.
+
+## Final state
+
+The source is https://github.com/googlefonts/Bungee at `bb29250eb071`, the same commit as before. The project is developed upstream at https://github.com/djrrb/Bungee; that repository and commit are recorded here and in the commit message so that later upstream changes can be found and brought into the fork.
+
+## Previous investigation
+
+## Investigation: Bungee Color
+
+### Summary
 
 | Field | Value |
 |-------|-------|
@@ -13,7 +37,7 @@
 | Status | complete |
 | Confidence | HIGH |
 
-## Source Data (METADATA.pb)
+### Source Data (METADATA.pb)
 
 ```
 source {
@@ -22,7 +46,7 @@ source {
 }
 ```
 
-## Investigation
+### Investigation
 
 The source block was added to METADATA.pb by Cosimo Lupo (anthrotype) in google/fonts commit `e9ba362c8` ("Revert BungeeColor-Regular.ttf to COLRv0 only", PR #5137, 2022-08-26). The PR body states: "replaced the current BungeeColor-Regular.ttf with the upstream one found on djrrb/Bungee repository." This was the same commit that set the repository_url and commit fields.
 
@@ -47,6 +71,6 @@ buildOTF: false
 
 The source file `sources/2-build/Bungee_Color/Bungee_Color-Regular.ufo` was verified to exist at the recorded commit `bb29250e`. Since an override config.yaml exists in google/fonts, the `config_yaml` field is correctly omitted from the METADATA.pb source block.
 
-## Conclusion
+### Conclusion
 
 All source metadata is complete and verified. The repository URL, commit hash, and override config.yaml are all in place. The status is `complete`. The minor discrepancy between the PR-referenced commit (`a8a8a21`) and the METADATA.pb-recorded commit (`bb29250e`) is not a functional issue since both produce identical COLRv0 font files.

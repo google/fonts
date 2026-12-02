@@ -17,7 +17,7 @@ subsets: "cyrillic-ext"
 subsets: "latin"
 subsets: "menu"
 source {
-  repository_url: "https://github.com/slavonic/Ponomar"
+  repository_url: "https://github.com/googlefonts/Ponomar"
   commit: "a3023c5d838ee65b5617f3f9179269160bd177e5"
   files {
     source_file: "OFL.txt"

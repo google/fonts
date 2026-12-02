@@ -16,7 +16,7 @@ subsets: "latin"
 subsets: "latin-ext"
 subsets: "menu"
 source {
-  repository_url: "https://github.com/scfried/soft-type-jersey"
+  repository_url: "https://github.com/googlefonts/soft-type-jersey"
   commit: "afc20d521110d3ba6d6614d226896c74d62f8f2f"
   config_yaml: "sources/config-jersey25charted.yaml"
   files {

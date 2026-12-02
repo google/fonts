@@ -29,7 +29,7 @@ axes {
   max_value: 800.0
 }
 source {
-  repository_url: "https://github.com/evilmartians/mono"
+  repository_url: "https://github.com/googlefonts/mono"
   commit: "17865aac562a1a800888de6604f7251f135cf3b5"
   files {
     source_file: "OFL.txt"

@@ -27,7 +27,7 @@ subsets: "menu"
 subsets: "thai"
 subsets: "vietnamese"
 source {
-  repository_url: "https://github.com/cadsondemak/Charm"
+  repository_url: "https://github.com/googlefonts/Charm"
   commit: "873c5516023ae978e5a9de9e67b654d9ed92fc30"
 }
 primary_script: "Thai"

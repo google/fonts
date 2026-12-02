@@ -1,11 +1,35 @@
-# Investigation Report: Bitcount Grid Single Ink
+# Bitcount Grid Single Ink
+
+**Model**: Claude Opus 5.5
+**Date**: 2026-12-02
+
+**Repo**: https://github.com/googlefonts/TYPETR-Bitcount
+**Commit**: 89e7994f73b7f5ced80e7cf493d40be9e66ff82f
+**Upstream repo**: https://github.com/petrvanblokland/TYPETR-Bitcount
+**Upstream commit**: 89e7994f73b7f5ced80e7cf493d40be9e66ff82f
+
+## Initial state
+
+The source block of METADATA.pb named the upstream repository, https://github.com/petrvanblokland/TYPETR-Bitcount, at `89e7994f73b7`.
+
+## Actions taken
+
+https://github.com/petrvanblokland/TYPETR-Bitcount was forked into https://github.com/googlefonts/TYPETR-Bitcount, the googlefonts repository for this family. The fork holds `89e7994f73b7` on its `main` branch. `repository_url` in METADATA.pb was changed to the fork; the commit and file mapping were left unchanged.
+
+## Final state
+
+The source is https://github.com/googlefonts/TYPETR-Bitcount at `89e7994f73b7`, the same commit as before. The project is developed upstream at https://github.com/petrvanblokland/TYPETR-Bitcount; that repository and commit are recorded here and in the commit message so that later upstream changes can be found and brought into the fork.
+
+## Previous investigation
+
+## Investigation Report: Bitcount Grid Single Ink
 
 **Family slug:** bitcountgridsingleink
 **Family directory:** `ofl/bitcountgridsingleink`
 **Date:** 2026-03-03
 **Model:** Claude Opus 4.6
 
-## Summary
+### Summary
 
 | Field | Value |
 |---|---|
@@ -15,7 +39,7 @@
 | **Status** | Complete |
 | **Confidence** | HIGH |
 
-## METADATA.pb Source Block
+### METADATA.pb Source Block
 
 The METADATA.pb already contains a complete source block:
 
@@ -37,13 +61,13 @@ source {
 
 No `config_yaml` field is set, which is correct because an override config.yaml exists locally in the google/fonts family directory.
 
-## Repository Verification
+### Repository Verification
 
 - **Remote URL:** https://github.com/petrvanblokland/TYPETR-Bitcount (confirmed via `git remote -v`)
 - **Cached at:** `upstream_repos/fontc_crater_cache/petrvanblokland/TYPETR-Bitcount`
 - **Repo is clean:** Yes (no local modifications)
 
-## Commit Verification
+### Commit Verification
 
 The referenced commit `89e7994f73b7f5ced80e7cf493d40be9e66ff82f` was verified:
 
@@ -52,7 +76,7 @@ The referenced commit `89e7994f73b7f5ced80e7cf493d40be9e66ff82f` was verified:
 - **Message:** "Merge pull request #37 from petrvanblokland/fix-ligatures"
 - **This is the latest commit in the repo** (HEAD of main). No newer commits exist after it.
 
-### Binary File Match
+#### Binary File Match
 
 The font binary at the referenced commit matches exactly what is in google/fonts:
 
@@ -63,7 +87,7 @@ The font binary at the referenced commit matches exactly what is in google/fonts
 
 Identical SHA256 hashes confirm the binary was taken directly from this commit.
 
-## Onboarding History
+### Onboarding History
 
 This family was onboarded in two stages:
 
@@ -72,7 +96,7 @@ This family was onboarded in two stages:
 
 The current binary and METADATA.pb reflect the Version 1.001 update from PR #8962.
 
-## Source Files
+### Source Files
 
 The upstream repo at commit `89e7994` contains:
 
@@ -83,7 +107,7 @@ The upstream repo at commit `89e7994` contains:
 
 The upstream `sources/config.yaml` is insufficient for building "Bitcount Grid Single Ink" specifically, as it only declares `familyName: Bitcount`.
 
-## Override config.yaml
+### Override config.yaml
 
 A local override `config.yaml` exists in the google/fonts family directory with the following content:
 
@@ -102,7 +126,7 @@ The override correctly:
 - Sets the specific family name "Bitcount Grid Single Ink"
 - Configures variable font build only (no OTF)
 
-## Conclusions
+### Conclusions
 
 The source metadata for Bitcount Grid Single Ink is complete and accurate:
 
@@ -111,13 +135,13 @@ The source metadata for Bitcount Grid Single Ink is complete and accurate:
 3. **Override config.yaml** exists locally in google/fonts, so no `config_yaml` field is needed in METADATA.pb.
 4. **No action needed** -- all source metadata is in order.
 
-## Notes
+### Notes
 
 - This family is part of the larger Bitcount project by Petr van Blokland, which produces many variants (Bitcount, Bitcount Grid Single, Bitcount Grid Single Ink, Bitcount Grid Double, Bitcount Prop Single, etc.) from a shared template designspace.
 - The upstream repo has a `sources/config.yaml` but it only sets `familyName: Bitcount` and does not cover the other Bitcount variants. The override config in google/fonts addresses this gap for this specific variant.
 - The font was added to Google Fonts on 2025-01-10 (per `date_added` in METADATA.pb) and updated to Version 1.001 on 2025-09-05.
 
-## Recent upstream/main activity (post-investigation)
+### Recent upstream/main activity (post-investigation)
 
 - **2025-09-05** — Emma Marichal, commit [`3f08adabc`](https://github.com/google/fonts/commit/3f08adabc) ("Bitcount Grid Single Ink: Version 1.001 added"): initial v1.001 onboarding via gftools-packager. Source block references `petrvanblokland/TYPETR-Bitcount@89e7994f73b7f5ced80e7cf493d40be9e66ff82f` (shared with the Bitcount sibling families).
 - **2025-09-05** — Emma Marichal, commit [`f869115df`](https://github.com/google/fonts/commit/f869115df) ("OFL link"): same-day OFL.txt URL fix. License-file change tracked here per policy.

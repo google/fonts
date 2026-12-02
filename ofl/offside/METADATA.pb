@@ -16,7 +16,7 @@ subsets: "latin"
 subsets: "latin-ext"
 subsets: "menu"
 source {
-  repository_url: "https://github.com/etunni/offside"
+  repository_url: "https://github.com/googlefonts/offside"
   commit: "025804545334bb6270119f43fb8fe7d05b31cd7d"
   files {
     source_file: "OFL.txt"

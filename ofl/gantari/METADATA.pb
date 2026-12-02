@@ -30,7 +30,7 @@ axes {
   max_value: 900.0
 }
 source {
-  repository_url: "https://github.com/Lafontype/Gantari"
+  repository_url: "https://github.com/googlefonts/Gantari"
   commit: "363a3dd5634bfec7e9f7db11ca3e1f4739a182ab"
   files {
     source_file: "OFL.txt"

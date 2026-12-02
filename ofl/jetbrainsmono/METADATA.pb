@@ -34,7 +34,7 @@ axes {
   max_value: 800.0
 }
 source {
-  repository_url: "https://github.com/JetBrains/JetBrainsMono"
+  repository_url: "https://github.com/googlefonts/JetBrainsMono"
   commit: "19371302b95d218af43299bce79ddbddd0bc364d"
   files {
     source_file: "fonts/variable/JetBrainsMono[wght].ttf"

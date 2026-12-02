@@ -42,7 +42,7 @@ axes {
   max_value: 1000.0
 }
 source {
-  repository_url: "https://github.com/arrowtype/recursive"
+  repository_url: "https://github.com/googlefonts/recursive"
   commit: "071fc21f217781110d67e8d0bf5021f31cbdcb85"
   files {
     source_file: "fonts/recursive_for_googlefonts/Recursive[CASL,CRSV,MONO,slnt,wght].ttf"

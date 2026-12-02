@@ -37,7 +37,7 @@ axes {
   max_value: 900.0
 }
 source {
-  repository_url: "https://github.com/chiron-fonts/chiron-hei-hk"
+  repository_url: "https://github.com/googlefonts/chiron-hei-hk"
   commit: "5d80c2cecb7d0d702c23b4caa71e524b030d99d5"
   config_yaml: "scripts/config.yaml"
   branch: "source"

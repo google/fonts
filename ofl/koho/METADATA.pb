@@ -117,7 +117,7 @@ subsets: "menu"
 subsets: "thai"
 subsets: "vietnamese"
 source {
-  repository_url: "https://github.com/cadsondemak/Koho"
+  repository_url: "https://github.com/googlefonts/Koho"
   commit: "066267ad87e1bd2de617bf4129902317ccb6c04c"
 }
 primary_script: "Thai"

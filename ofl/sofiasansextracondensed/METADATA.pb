@@ -33,7 +33,7 @@ axes {
   max_value: 1000.0
 }
 source {
-  repository_url: "https://github.com/lettersoup/Sofia-Sans"
+  repository_url: "https://github.com/googlefonts/Sofia-Sans"
   commit: "185877d082cebb40facd65143326147431863688"
   config_yaml: "sources/Extra-Condensed/sofia-ext-cond.yml"
   files {

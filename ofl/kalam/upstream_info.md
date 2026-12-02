@@ -1,6 +1,30 @@
-# Investigation: Kalam
+# Kalam
 
-## Summary
+**Model**: Claude Opus 5.5
+**Date**: 2026-12-02
+
+**Repo**: https://github.com/googlefonts/kalam
+**Commit**: 03a4d8a33849b1ad9afdee95006bc66d2d4aed94
+**Upstream repo**: https://github.com/itfoundry/kalam
+**Upstream commit**: 03a4d8a33849b1ad9afdee95006bc66d2d4aed94
+
+## Initial state
+
+The source block of METADATA.pb named the upstream repository, https://github.com/itfoundry/kalam, at `03a4d8a33849`.
+
+## Actions taken
+
+https://github.com/itfoundry/kalam was forked into https://github.com/googlefonts/kalam, the googlefonts repository for this family. The fork holds `03a4d8a33849` on its `master` branch. `repository_url` in METADATA.pb was changed to the fork; the commit and file mapping were left unchanged.
+
+## Final state
+
+The source is https://github.com/googlefonts/kalam at `03a4d8a33849`, the same commit as before. The project is developed upstream at https://github.com/itfoundry/kalam; that repository and commit are recorded here and in the commit message so that later upstream changes can be found and brought into the fork.
+
+## Previous investigation
+
+## Investigation: Kalam
+
+### Summary
 
 | Field | Value |
 |-------|-------|
@@ -13,7 +37,7 @@
 | Status | complete |
 | Confidence | HIGH |
 
-## Source Data (METADATA.pb)
+### Source Data (METADATA.pb)
 
 ```
 source {
@@ -22,7 +46,7 @@ source {
 }
 ```
 
-## Investigation
+### Investigation
 
 The METADATA.pb for Kalam has a source block with `repository_url` and `commit` but no `config_yaml` field. The upstream repository is `https://github.com/itfoundry/kalam`, maintained by Indian Type Foundry (ITF).
 
@@ -42,6 +66,6 @@ This correctly references `masters/Kalam.glyphs` which exists at the referenced 
 
 Kalam is a Devanagari handwriting font supporting Latin and Devanagari scripts. It has three weights: Light (300), Regular (400), and Bold (700).
 
-## Conclusion
+### Conclusion
 
 Kalam is in a complete state. The METADATA.pb has `repository_url` and `commit` correctly set. A valid override `config.yaml` exists in google/fonts referencing `masters/Kalam.glyphs` which exists at the referenced commit. No action needed.

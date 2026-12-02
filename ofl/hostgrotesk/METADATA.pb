@@ -30,7 +30,7 @@ axes {
   max_value: 800.0
 }
 source {
-  repository_url: "https://github.com/Element-Type/HostGrotesk"
+  repository_url: "https://github.com/googlefonts/HostGrotesk"
   commit: "ab2ba6769119e7ae71aa2fab46eedcb993c670a3"
   archive_url: "https://github.com/Element-Type/HostGrotesk/releases/download/1.002/HostGrotesk-1.002.zip"
   files {

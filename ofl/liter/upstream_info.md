@@ -1,10 +1,34 @@
-# Liter — Source Investigation
+# Liter
+
+**Model**: Claude Opus 5.5
+**Date**: 2026-12-02
+
+**Repo**: https://github.com/googlefonts/liter
+**Commit**: 3808843f982fae783aedd11d2f6ed8956f37fa04
+**Upstream repo**: https://github.com/skugiz/liter
+**Upstream commit**: 3808843f982fae783aedd11d2f6ed8956f37fa04
+
+## Initial state
+
+The source block of METADATA.pb named the upstream repository, https://github.com/skugiz/liter, at `3808843f982f`.
+
+## Actions taken
+
+https://github.com/skugiz/liter was forked into https://github.com/googlefonts/liter, the googlefonts repository for this family. The fork holds `3808843f982f` on its `main` branch. `repository_url` in METADATA.pb was changed to the fork; the commit, config and file mapping were left unchanged.
+
+## Final state
+
+The source is https://github.com/googlefonts/liter at `3808843f982f`, the same commit as before. The project is developed upstream at https://github.com/skugiz/liter; that repository and commit are recorded here and in the commit message so that later upstream changes can be found and brought into the fork.
+
+## Previous investigation
+
+## Liter — Source Investigation
 
 **Model**: Claude Opus 4.6
 **Date**: 2026-03-03
 **Status**: complete
 
-## METADATA.pb Source Block (current)
+### METADATA.pb Source Block (current)
 
 ```
 source {
@@ -23,7 +47,7 @@ source {
 }
 ```
 
-## Repository Analysis
+### Repository Analysis
 
 The upstream repository is at `https://github.com/skugiz/liter`, maintained by Anton Skugarov (skugiz@gmail.com). The repository was created using the `googlefonts/googlefonts-project-template`.
 
@@ -46,7 +70,7 @@ buildVariable: false
 buildTTF: true
 buildOTF: false
 buildWebfont: true
-# removeOutlineOverlaps: false
+## removeOutlineOverlaps: false
 sources:
   - liter.glyphs
 familyName: Liter
@@ -65,7 +89,7 @@ The config references `liter.glyphs` (relative to the `sources/` directory), whi
 
 The repository has only 4 commits total, with `3808843` being the root commit. This is notable because the onboarding PR (#8819) referenced a different commit hash `4bcb5b1fcac534445cb40ac31c1c4c5669fcbbc6`, which no longer exists in the repository.
 
-## Onboarding History
+### Onboarding History
 
 **PR #8819** — "Liter: Version 1.004; ttfautohint (v1.8.4.7-5d5b) added"
 - Author: Emma Marichal (@emmamarichal)
@@ -89,13 +113,13 @@ The batch 2/4 commit (`4ad8ac68`, 2025-03-31) updated the METADATA.pb source blo
 
 The `Liter-Regular.ttf` in google/fonts and the one at commit `3808843` in the upstream repo have identical MD5 hashes (`a1ebbed47d71a738ac473c8758b1d3b8`), confirming that the font binary was not altered in the repository reset. The current commit hash `3808843` is a valid reference for the same font content that was originally onboarded.
 
-## Build Configuration
+### Build Configuration
 
 A `config.yaml` file exists in the upstream repository at `sources/config.yaml` at the referenced commit. The METADATA.pb correctly points to this path via `config_yaml: "sources/config.yaml"`. The configuration builds static TTF from the `liter.glyphs` source file.
 
 No override config.yaml is needed in google/fonts since the upstream repo already has one.
 
-## Findings
+### Findings
 
 1. **Source block is complete and correct.** The current METADATA.pb source block has all required fields: `repository_url`, `commit`, `files` mappings, `branch`, and `config_yaml`.
 
@@ -109,7 +133,7 @@ No override config.yaml is needed in google/fonts since the upstream repo alread
 
 6. **Single-weight font.** Liter is a single-weight (Regular 400) sans-serif family supporting Latin and Cyrillic scripts.
 
-## Recommended Source Block
+### Recommended Source Block
 
 The current source block in METADATA.pb is correct and complete. No changes are needed:
 

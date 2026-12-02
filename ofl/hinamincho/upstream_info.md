@@ -1,10 +1,34 @@
-# Investigation Report: Hina Mincho
+# Hina Mincho
 
-## Summary
+**Model**: Claude Opus 5.5
+**Date**: 2026-12-02
+
+**Repo**: https://github.com/googlefonts/Hina-Mincho
+**Commit**: 7642eb499ceef47074cb344a4800a537bce19c60
+**Upstream repo**: https://github.com/satsuyako/Hina-Mincho
+**Upstream commit**: 7642eb499ceef47074cb344a4800a537bce19c60
+
+## Initial state
+
+The source block of METADATA.pb named the upstream repository, https://github.com/satsuyako/Hina-Mincho, at `7642eb499cee`.
+
+## Actions taken
+
+https://github.com/satsuyako/Hina-Mincho was forked into https://github.com/googlefonts/Hina-Mincho, the googlefonts repository for this family. The fork holds `7642eb499cee` on its `master` branch. `repository_url` in METADATA.pb was changed to the fork; the commit and file mapping were left unchanged.
+
+## Final state
+
+The source is https://github.com/googlefonts/Hina-Mincho at `7642eb499cee`, the same commit as before. The project is developed upstream at https://github.com/satsuyako/Hina-Mincho; that repository and commit are recorded here and in the commit message so that later upstream changes can be found and brought into the fork.
+
+## Previous investigation
+
+## Investigation Report: Hina Mincho
+
+### Summary
 
 Hina Mincho is a Japanese serif/display font designed by Satsuyako, first added to Google Fonts in 2021-04-14 (PR #3312) and updated to Version 1.100 on 2021-06-09 (PR #3486). The upstream repository at `https://github.com/satsuyako/Hina-Mincho` has buildable source files (.glyphs format at the onboarding commit, later migrated to .glyphspackage). The onboarding commit `7642eb4` is explicitly referenced in the PR body and verified. The repo has no config.yaml; it uses a custom `build.py` that requires the Glyphs application. An override config.yaml is needed for gftools-builder compatibility.
 
-## Key Findings
+### Key Findings
 
 | Field             | Value                                                                 |
 |-------------------|-----------------------------------------------------------------------|
@@ -16,9 +40,9 @@ Hina Mincho is a Japanese serif/display font designed by Satsuyako, first added 
 | Status            | missing_config                                                        |
 | Confidence        | HIGH                                                                  |
 
-## Investigation Details
+### Investigation Details
 
-### METADATA.pb Analysis
+#### METADATA.pb Analysis
 
 The current METADATA.pb in google/fonts already has a source block with:
 - `repository_url: "https://github.com/satsuyako/Hina-Mincho"`
@@ -28,7 +52,7 @@ The current METADATA.pb in google/fonts already has a source block with:
 
 The source block was initially added by Simon Cozens in commit `2423d2aef` (2023-12-14, "Update upstreams") with just the repository_url, then expanded in commit `66f91f10f` (2024-04-03, "Merge upstream.yaml into METADATA.pb") with file mappings and branch.
 
-### Git History in google/fonts
+#### Git History in google/fonts
 
 1. **Initial onboarding** (PR #3312, `bf63dbc0b`, 2021-04-21): "Hina Mincho: Version 1.000; ttfautohint (v1.8.3) added" by Aaron Bell. The commit body references upstream commit `f159a133f9aa8bdbc2f610bef25f0408f3b6ec76`. Added the font file (14.7 MB), METADATA.pb, OFL.txt, DESCRIPTION.en_us.html, and upstream.yaml.
 
@@ -36,7 +60,7 @@ The source block was initially added by Simon Cozens in commit `2423d2aef` (2023
 
 The font binary was last modified in commit `0bac7827e`. This is the current version in Google Fonts.
 
-### Upstream Repository Analysis
+#### Upstream Repository Analysis
 
 The cached repo at `fontc_crater_cache/satsuyako/Hina-Mincho` is clean and up to date with origin.
 
@@ -58,7 +82,7 @@ The repository has continued development after the onboarding:
 
 The source has been significantly updated since the onboarding commit, including a format migration from `.glyphs` to `.glyphspackage`.
 
-### Build System
+#### Build System
 
 The upstream `build.py` is a custom script that:
 1. Uses the Glyphs application (via JSTalk/NSConnection on macOS) to export TTF
@@ -66,7 +90,7 @@ The upstream `build.py` is a custom script that:
 
 This is **not compatible** with gftools-builder. An override config.yaml would be needed. At the onboarding commit (7642eb4), the source file is `sources/Hina-Mincho.glyphs`, which is a standard Glyphs format file that gftools-builder can process.
 
-### Commit Verification
+#### Commit Verification
 
 The commit `7642eb499ceef47074cb344a4800a537bce19c60` is:
 - A merge commit: "Merge pull request #4 from aaronbell/master" (2021-06-09)
@@ -76,11 +100,11 @@ The commit `7642eb499ceef47074cb344a4800a537bce19c60` is:
 
 This is verified as the correct onboarding commit for the current version.
 
-### No Override config.yaml in google/fonts
+#### No Override config.yaml in google/fonts
 
 There is no `config.yaml` override file in `ofl/hinamincho/` in google/fonts.
 
-## Conclusion
+### Conclusion
 
 **Status: missing_config**
 

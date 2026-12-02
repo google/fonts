@@ -21,7 +21,7 @@ subsets: "math"
 subsets: "menu"
 subsets: "symbols"
 source {
-  repository_url: "https://github.com/NaN-xyz/Rubik-Filtered"
+  repository_url: "https://github.com/googlefonts/Rubik-Filtered"
   commit: "c70421b2f209e0aa88a84210d94da557602a5e56"
   config_yaml: "lines/sources/config.yaml"
   files {

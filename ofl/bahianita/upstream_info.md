@@ -1,11 +1,35 @@
 # Bahianita
 
+**Model**: Claude Opus 5.5
+**Date**: 2026-12-02
+
+**Repo**: https://github.com/googlefonts/Bahiana
+**Commit**: e96af6905aadd095bf2568c44fc643c1b2c412d4
+**Upstream repo**: https://github.com/Omnibus-Type/Bahiana
+**Upstream commit**: e96af6905aadd095bf2568c44fc643c1b2c412d4
+
+## Initial state
+
+The source block of METADATA.pb named the upstream repository, https://github.com/Omnibus-Type/Bahiana, at `e96af6905aad`.
+
+## Actions taken
+
+https://github.com/Omnibus-Type/Bahiana was forked into https://github.com/googlefonts/Bahiana, the googlefonts repository for this family. The fork holds `e96af6905aad` on its `master` branch. `repository_url` in METADATA.pb was changed to the fork; the commit and file mapping were left unchanged.
+
+## Final state
+
+The source is https://github.com/googlefonts/Bahiana at `e96af6905aad`, the same commit as before. The project is developed upstream at https://github.com/Omnibus-Type/Bahiana; that repository and commit are recorded here and in the commit message so that later upstream changes can be found and brought into the fork.
+
+## Previous investigation
+
+## Bahianita
+
 **Date investigated**: 2026-02-26
 **Status**: complete
 **Designer**: Omnibus-Type
 **METADATA.pb path**: `ofl/bahianita/METADATA.pb`
 
-## Source Data
+### Source Data
 
 | Field | Value |
 |-------|-------|
@@ -14,7 +38,7 @@
 | **Config YAML** | Override in google/fonts |
 | Branch | master |
 
-## How the Repository URL Was Found
+### How the Repository URL Was Found
 
 The upstream repository URL was identified from:
 1. The copyright string in METADATA.pb: "Copyright 2018 The Bahianita Project Authors (https://github.com/Omnibus-Type/Bahiana/tree/master/Bahianita)"
@@ -23,7 +47,7 @@ The upstream repository URL was identified from:
 
 **Note**: Bahianita shares the same upstream repository as Bahiana (`Omnibus-Type/Bahiana`). The Bahianita sources live in the `Bahianita/` subdirectory within that repo.
 
-## How the Commit Hash Was Identified
+### How the Commit Hash Was Identified
 
 PR #1669 explicitly references the onboarding commit: "at commit https://github.com/Omnibus-Type/Bahiana/commit/e96af6905aadd095bf2568c44fc643c1b2c412d4"
 
@@ -37,26 +61,26 @@ The PR was explicitly created referencing `e96af69`, not HEAD. The source file `
 
 Also note: the METADATA.pb currently has NO source block at all. The repository_url and commit are only tracked in `gfonts_library_sources.json`, not in METADATA.pb.
 
-## How Config YAML Was Resolved
+### How Config YAML Was Resolved
 
 No config.yaml or builder.yaml exists in the upstream repository. An override config.yaml in the google/fonts family directory references `Bahianita/sources/Bahianita.glyphs`. The source files at the onboarding commit are `Bahianita/sources/Bahianita.glyphs` and `Bahianita/sources/Bahianita.ufo`.
 
 
-## Verification
+### Verification
 
 - Commit exists in upstream repo: Yes
 - Commit date: 2018-08-07 14:03:43 +0100
 - Commit message: "Fixed bad glyph names and vertical metrics"
 - Source files at commit: `Bahianita/sources/Bahianita.glyphs`, `Bahianita/sources/Bahianita.ufo`, `Bahianita/sources/Backup/` (containing older versions)
 
-## Confidence
+### Confidence
 
 **High**: PR #1669 explicitly references commit `e96af69`. The commit exists in the upstream repo and pre-dates the PR merge. The PR was merged on 2019-06-12 in google/fonts, and the referenced commit is from 2018-08-07. While two later commits exist in the repo, the PR explicitly named this commit as the source.
 
 **Note**: The tracking file should be corrected from `0efedac` to `e96af69`.
 
 
-## Override Config YAML
+### Override Config YAML
 
 An override `config.yaml` has been added to the google/fonts family directory. Contents:
 
@@ -68,11 +92,11 @@ buildVariable: false
 
 This override config enables gftools-builder to compile the font from upstream sources.
 
-## Open Questions
+### Open Questions
 
 1. The tracking file commit should be corrected from `0efedac` (HEAD) to `e96af69` (the commit actually referenced in PR #1669).
 
-## Source pin corrected (checked 2026-11-11)
+### Source pin corrected (checked 2026-11-11)
 
 **Model**: Claude Opus 5.5
 

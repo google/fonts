@@ -17,7 +17,7 @@ subsets: "latin"
 subsets: "latin-ext"
 subsets: "menu"
 source {
-  repository_url: "https://github.com/fontdasu/ShipporiAntique"
+  repository_url: "https://github.com/googlefonts/ShipporiAntique"
   files {
     source_file: "fonts/ttf/ShipporiAntique-Regular.ttf"
     dest_file: "ShipporiAntique-Regular.ttf"

@@ -1,10 +1,34 @@
-# Londrina Solid — Source Investigation
+# Londrina Solid
+
+**Model**: Claude Opus 5.5
+**Date**: 2026-12-02
+
+**Repo**: https://github.com/googlefonts/Londrina-Typeface
+**Commit**: 7f4129ee609e13f4dc9bcdce6f8a08f5d9bc8060
+**Upstream repo**: https://github.com/marcelommp/Londrina-Typeface
+**Upstream commit**: 7f4129ee609e13f4dc9bcdce6f8a08f5d9bc8060
+
+## Initial state
+
+The source block of METADATA.pb named the upstream repository, https://github.com/marcelommp/Londrina-Typeface, at `7f4129ee609e`.
+
+## Actions taken
+
+https://github.com/marcelommp/Londrina-Typeface was forked into https://github.com/googlefonts/Londrina-Typeface, the googlefonts repository for this family. The fork holds `7f4129ee609e` on its `master` branch. `repository_url` in METADATA.pb was changed to the fork; the commit and file mapping were left unchanged.
+
+## Final state
+
+The source is https://github.com/googlefonts/Londrina-Typeface at `7f4129ee609e`, the same commit as before. The project is developed upstream at https://github.com/marcelommp/Londrina-Typeface; that repository and commit are recorded here and in the commit message so that later upstream changes can be found and brought into the fork.
+
+## Previous investigation
+
+## Londrina Solid — Source Investigation
 
 **Model**: Claude Opus 4.6
 **Date**: 2026-03-03
 **Status**: complete
 
-## METADATA.pb Source Block (current)
+### METADATA.pb Source Block (current)
 
 ```
 source {
@@ -15,7 +39,7 @@ source {
 
 An override `config.yaml` exists in the google/fonts family directory (added in commit `cf231062f`, 2025-12-12), so the `config_yaml` field is correctly omitted from METADATA.pb.
 
-## Repository Analysis
+### Repository Analysis
 
 **Repository**: https://github.com/marcelommp/Londrina-Typeface
 **Owner**: marcelommp (Marcelo Magalhaes)
@@ -37,7 +61,7 @@ The repository contains the full Londrina typeface family (Solid, Outline, Shado
 
 The UFO files in `FONTLAB_UFO_FILES/` were created by Marc Foley (m4rc1e) during the mastering process for Google Fonts onboarding in July 2017 (upstream PR #2).
 
-## Onboarding History
+### Onboarding History
 
 **Initial addition**: The font was originally added to Google Fonts on 2012-03-14 (per `date_added` in METADATA.pb), appearing in the initial commit (`90abd17b4`). At that time, only LondrinaSolid-Regular.ttf was included.
 
@@ -62,7 +86,7 @@ The upstream PR #2 was merged by Marcelo Magalhaes on 2017-07-17 (merge commit `
 - `e75f8240` (2023-12-14, "Update upstreams") — Added the `source { repository_url }` block
 - `cf231062f` (2025-12-12, "sources info for Londrina Solid: v1.002 (PR #1084)") — Added `commit` hash and override `config.yaml`
 
-## Build Configuration
+### Build Configuration
 
 **Upstream config.yaml**: None exists in the upstream repository.
 
@@ -78,7 +102,7 @@ sources:
 
 This override was added in commit `cf231062f` (2025-12-12). It references the four UFO source files in the `FONTLAB_UFO_FILES/` directory, building four static (non-variable) fonts. The source paths are relative to the upstream repo root at the referenced commit.
 
-## Findings
+### Findings
 
 1. **Commit hash verified**: The commit `7f4129ee609e13f4dc9bcdce6f8a08f5d9bc8060` ("fixed rfn in copyright strings", 2017-07-13 by Marc Foley) is the last commit in the mastering branch before the upstream merge. TTF file sizes match exactly between this commit and the google/fonts files:
    - LondrinaSolid-Black.ttf: 93,408 bytes
@@ -96,7 +120,7 @@ This override was added in commit `cf231062f` (2025-12-12). It references the fo
 
 6. **No further action needed**: All metadata is correct and complete for this family.
 
-## Recommended Source Block
+### Recommended Source Block
 
 The current source block is correct and complete:
 

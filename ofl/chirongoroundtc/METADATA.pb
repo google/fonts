@@ -25,7 +25,7 @@ axes {
   max_value: 900.0
 }
 source {
-  repository_url: "https://github.com/chiron-fonts/chiron-go-round-tc"
+  repository_url: "https://github.com/googlefonts/chiron-go-round-tc"
   commit: "803fb2f0423d5ce9683859cdaa19942896abaf74"
   config_yaml: "scripts/config.yaml"
   branch: "source"

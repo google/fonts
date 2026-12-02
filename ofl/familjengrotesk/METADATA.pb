@@ -31,7 +31,7 @@ axes {
   max_value: 700.0
 }
 source {
-  repository_url: "https://github.com/Familjen-Sthlm/Familjen-Grotesk"
+  repository_url: "https://github.com/googlefonts/Familjen-Grotesk"
   commit: "de7dfe09f6014e43bfad3724ac4a07b95972763c"
   files {
     source_file: "OFL.txt"

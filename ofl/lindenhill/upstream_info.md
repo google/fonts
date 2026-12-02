@@ -1,4 +1,28 @@
-# Investigation Report: Linden Hill
+# Linden Hill
+
+**Model**: Claude Opus 5.5
+**Date**: 2026-12-02
+
+**Repo**: https://github.com/googlefonts/linden-hill
+**Commit**: a3f7ae6c4cac1b7e5ce5269e1fcc6a2fbb9e31ee
+**Upstream repo**: https://github.com/theleagueof/linden-hill
+**Upstream commit**: a3f7ae6c4cac1b7e5ce5269e1fcc6a2fbb9e31ee
+
+## Initial state
+
+The source block of METADATA.pb named the upstream repository, https://github.com/theleagueof/linden-hill, at `a3f7ae6c4cac`.
+
+## Actions taken
+
+https://github.com/theleagueof/linden-hill was forked into https://github.com/googlefonts/linden-hill, the googlefonts repository for this family. The fork holds `a3f7ae6c4cac` on its `master` branch. `repository_url` in METADATA.pb was changed to the fork; the commit and file mapping were left unchanged.
+
+## Final state
+
+The source is https://github.com/googlefonts/linden-hill at `a3f7ae6c4cac`, the same commit as before. The project is developed upstream at https://github.com/theleagueof/linden-hill; that repository and commit are recorded here and in the commit message so that later upstream changes can be found and brought into the fork.
+
+## Previous investigation
+
+## Investigation Report: Linden Hill
 
 **Family Name**: Linden Hill
 **Slug**: lindenhill
@@ -7,7 +31,7 @@
 **Date Added**: 2011-10-19
 **Model**: Claude Opus 4.6
 
-## METADATA.pb Source Block (Current)
+### METADATA.pb Source Block (Current)
 
 ```
 source {
@@ -17,7 +41,7 @@ source {
 
 The source block was added in commit `658d6674d` ("Update upstreams", 2024-03-04) by Simon Cozens as part of PR #7343 ("Update more upstreams (1/2)"). The block contains a `repository_url` but no `commit` hash and no `config_yaml` path.
 
-## Upstream Repository
+### Upstream Repository
 
 - **URL**: https://github.com/theleagueof/linden-hill (verified accessible, HTTP 200)
 - **Owner**: theleagueof (The League of Moveable Type)
@@ -29,7 +53,7 @@ The source block was added in commit `658d6674d` ("Update upstreams", 2024-03-04
 
 The repository was created on GitHub on 2011-05-25. It contains a single commit with the full font package including source UFOs, compiled OTF files, webfont files, and license/readme.
 
-## Source Files in Upstream
+### Source Files in Upstream
 
 The upstream repo contains the following source-relevant files at commit `a3f7ae6`:
 
@@ -44,7 +68,7 @@ Both `features.fea` files in the UFOs are empty (0 bytes). The UFO sources have 
 
 No `config.yaml`, `.designspace`, or `.glyphs` files were found in the upstream repo.
 
-## Font Binaries in google/fonts
+### Font Binaries in google/fonts
 
 - `LindenHill-Regular.ttf` (124,844 bytes)
 - `LindenHill-Italic.ttf` (94,540 bytes)
@@ -56,7 +80,7 @@ Both files were added in the google/fonts initial commit (`90abd17b4`, 2015-03-0
 
 The fonts were built with FontForge on 2011-10-28, approximately 5 months after the only upstream commit (2011-05-25). The TTF files in google/fonts are significantly larger than the upstream webfont TTFs and do not correspond to them. The TTFs were likely generated from FontForge SFD sources (possibly from the Sortsmill Fonts project at bitbucket.org/sortsmill/sortsmill-fonts, as referenced in the DESCRIPTION.en_us.html) rather than from the UFO sources in the League of Moveable Type repo.
 
-## Background: Sortsmill / League of Moveable Type Connection
+### Background: Sortsmill / League of Moveable Type Connection
 
 Barry Schwartz (chemoelectric) created fonts under the "Sortsmill" umbrella. The DESCRIPTION.en_us.html references both:
 - `bitbucket.org/sortsmill/sortsmill-fonts` (original source repository, now likely defunct)
@@ -64,11 +88,11 @@ Barry Schwartz (chemoelectric) created fonts under the "Sortsmill" umbrella. The
 
 The League of Moveable Type repo (`theleagueof/linden-hill`) served as a distribution point with UFO exports, while the original development likely happened in FontForge SFD format in the Sortsmill project. The copyright in the OFL states "Copyright (c) 2011, Barry Schwartz (chemoelectric@chemoelectric.org)".
 
-## Commit Hash Determination
+### Commit Hash Determination
 
 Since the upstream repo has only a single commit (`a3f7ae6c4cac1b7e5ce5269e1fcc6a2fbb9e31ee`), and it predates both the font build date (2011-10-28) and the google/fonts addition (2015-03-07), this is the correct commit hash to reference. There are no other commits or merged PRs to consider.
 
-## Config.yaml Assessment
+### Config.yaml Assessment
 
 The upstream repo has UFO sources compatible with gftools-builder but lacks a `config.yaml` file. An override `config.yaml` could be created in the google/fonts family directory referencing the two UFO sources:
 
@@ -77,14 +101,14 @@ The upstream repo has UFO sources compatible with gftools-builder but lacks a `c
 
 Since there is no `.designspace` file, a config.yaml would need to define the sources explicitly. However, building these single-master UFOs without a designspace is straightforward for gftools-builder.
 
-## PR History in google/fonts
+### PR History in google/fonts
 
 | PR | Title | Date | Relevance |
 |----|-------|------|-----------|
 | #7343 | Update more upstreams (1/2) | 2024-03-04 | Added source block with `repository_url` |
 | #435 | Update URL of Sortsmill source repository in descriptions | 2017-02-08 | Updated description links |
 
-## Summary
+### Summary
 
 | Field | Value |
 |-------|-------|

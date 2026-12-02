@@ -1,6 +1,30 @@
-# Investigation: League Spartan
+# League Spartan
 
-## Summary
+**Model**: Claude Opus 5.5
+**Date**: 2026-12-02
+
+**Repo**: https://github.com/googlefonts/league-spartan
+**Commit**: 27341b9bf93a2c7faa140538a64ce342486c5fb5
+**Upstream repo**: https://github.com/theleagueof/league-spartan
+**Upstream commit**: 27341b9bf93a2c7faa140538a64ce342486c5fb5
+
+## Initial state
+
+The source block of METADATA.pb named the upstream repository, https://github.com/theleagueof/league-spartan, at `27341b9bf93a`.
+
+## Actions taken
+
+https://github.com/theleagueof/league-spartan was forked into https://github.com/googlefonts/league-spartan, the googlefonts repository for this family. The fork holds `27341b9bf93a` on its `master` branch. `repository_url` in METADATA.pb was changed to the fork; the commit, config and file mapping were left unchanged.
+
+## Final state
+
+The source is https://github.com/googlefonts/league-spartan at `27341b9bf93a`, the same commit as before. The project is developed upstream at https://github.com/theleagueof/league-spartan; that repository and commit are recorded here and in the commit message so that later upstream changes can be found and brought into the fork.
+
+## Previous investigation
+
+## Investigation: League Spartan
+
+### Summary
 
 | Field | Value |
 |-------|-------|
@@ -13,7 +37,7 @@
 | Status | complete |
 | Confidence | HIGH |
 
-## Source Data (METADATA.pb)
+### Source Data (METADATA.pb)
 
 ```
 source {
@@ -32,7 +56,7 @@ source {
 }
 ```
 
-## Investigation
+### Investigation
 
 The METADATA.pb has `repository_url`, `commit` hash, and `config_yaml` all populated. The commit `27341b9bf93a2c7faa140538a64ce342486c5fb5` was verified to exist in the upstream repo at `upstream_repos/fontc_crater_cache/theleagueof/league-spartan/`:
 
@@ -51,6 +75,6 @@ The google/fonts history shows:
 
 All fields are present and verified.
 
-## Conclusion
+### Conclusion
 
 All source metadata fields are complete and verified. No action needed.

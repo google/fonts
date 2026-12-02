@@ -22,7 +22,7 @@ axes {
   max_value: 900.0
 }
 source {
-  repository_url: "https://github.com/theleagueof/league-spartan"
+  repository_url: "https://github.com/googlefonts/league-spartan"
   commit: "27341b9bf93a2c7faa140538a64ce342486c5fb5"
   files {
     source_file: "OFL.txt"

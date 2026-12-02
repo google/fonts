@@ -16,7 +16,7 @@ subsets: "latin"
 subsets: "latin-ext"
 subsets: "menu"
 source {
-  repository_url: "https://github.com/huertatipografica/betania-patmos"
+  repository_url: "https://github.com/googlefonts/betania-patmos"
   commit: "08c83ac9540b0b2bf86ddf6b632651142f31a93c"
   config_yaml: "sources/config.yaml"
   files {

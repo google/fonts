@@ -53,7 +53,7 @@ subsets: "latin-ext"
 subsets: "menu"
 subsets: "vietnamese"
 source {
-  repository_url: "https://github.com/CatharsisFonts/Cormorant"
+  repository_url: "https://github.com/googlefonts/Cormorant"
   commit: "b1a0a7781e3a59d3c2a96f953650463469a2e841"
   files {
     source_file: "OFL.txt"

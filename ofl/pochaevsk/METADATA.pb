@@ -17,7 +17,7 @@ subsets: "cyrillic-ext"
 subsets: "latin"
 subsets: "menu"
 source {
-  repository_url: "https://github.com/slavonic/pochaevsk"
+  repository_url: "https://github.com/googlefonts/Pochaevsk"
   commit: "2117e7362d9b465ff0ac1850b535860d43d05f1d"
   files {
     source_file: "OFL.txt"

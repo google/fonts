@@ -26,7 +26,7 @@ subsets: "devanagari"
 subsets: "latin"
 subsets: "latin-ext"
 source {
-  repository_url: "https://github.com/Omnibus-Type/Jaldi"
+  repository_url: "https://github.com/googlefonts/Jaldi"
   commit: "4460fe009455b96be92bf73d1f66d0490e1e10b3"
 }
 primary_script: "Deva"

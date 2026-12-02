@@ -17,7 +17,7 @@ subsets: "latin-ext"
 subsets: "menu"
 subsets: "vietnamese"
 source {
-  repository_url: "https://github.com/SorkinType/Calistoga"
+  repository_url: "https://github.com/googlefonts/Calistoga"
   commit: "61662683b93028d797e7ddb327fd33ff7e2838d4"
   files {
     source_file: "OFL.txt"

@@ -17,7 +17,7 @@ subsets: "latin"
 subsets: "latin-ext"
 subsets: "menu"
 source {
-  repository_url: "https://github.com/sovichet/kdam-thmor-pro"
+  repository_url: "https://github.com/googlefonts/kdam-thmor-pro"
   commit: "02b97ee272f9a32d06135f70e220d2c4d6dd218f"
   files {
     source_file: "OFL.txt"

@@ -15,7 +15,7 @@ fonts {
 subsets: "latin"
 subsets: "menu"
 source {
-  repository_url: "https://github.com/cyrealtype/Artifika"
+  repository_url: "https://github.com/googlefonts/Artifika"
   commit: "c317fd292b4e15dc5f42f91c3ec9dff3f7654535"
   config_yaml: "sources/builder.yaml"
   files {

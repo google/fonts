@@ -33,7 +33,7 @@ axes {
   max_value: 700.0
 }
 source {
-  repository_url: "https://github.com/alexeiva/cuprum"
+  repository_url: "https://github.com/googlefonts/cuprum"
   commit: "98adc59dc00ca00dbde9eb42a23ace5f924b4f90"
   files {
     source_file: "OFL.txt"

@@ -22,7 +22,7 @@ axes {
   max_value: 800.0
 }
 source {
-  repository_url: "https://github.com/Kief-Type-Foundry/Fustat"
+  repository_url: "https://github.com/googlefonts/Fustat"
   commit: "642499b606f79bc6c25e63a4f8335a40afd96a13"
   archive_url: "https://github.com/Kief-Type-Foundry/Fustat/releases/download/v1.010/Fustat-v1.010.zip"
   files {

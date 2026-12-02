@@ -22,7 +22,7 @@ axes {
   max_value: 100.0
 }
 source {
-  repository_url: "https://github.com/sursly/league-gothic"
+  repository_url: "https://github.com/googlefonts/league-gothic"
   commit: "f1d4a1c8c1db3c4a32cc13763c5fbb1776b5d478"
   files {
     source_file: "OFL.txt"

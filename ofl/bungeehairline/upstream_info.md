@@ -1,6 +1,30 @@
-# Investigation: Bungee Hairline
+# Bungee Hairline
 
-## Summary
+**Model**: Claude Opus 5.5
+**Date**: 2026-12-02
+
+**Repo**: https://github.com/googlefonts/Bungee
+**Commit**: eb03cf69adab5094f6b84e95357789cdf3bfeb99
+**Upstream repo**: https://github.com/djrrb/Bungee
+**Upstream commit**: eb03cf69adab5094f6b84e95357789cdf3bfeb99
+
+## Initial state
+
+The source block of METADATA.pb named the upstream repository, https://github.com/djrrb/Bungee, at `eb03cf69adab`.
+
+## Actions taken
+
+https://github.com/djrrb/Bungee was forked into https://github.com/googlefonts/Bungee, the googlefonts repository for this family. The fork holds `eb03cf69adab` on its `master` branch. `repository_url` in METADATA.pb was changed to the fork; the commit and file mapping were left unchanged.
+
+## Final state
+
+The source is https://github.com/googlefonts/Bungee at `eb03cf69adab`, the same commit as before. The project is developed upstream at https://github.com/djrrb/Bungee; that repository and commit are recorded here and in the commit message so that later upstream changes can be found and brought into the fork.
+
+## Previous investigation
+
+## Investigation: Bungee Hairline
+
+### Summary
 
 | Field | Value |
 |-------|-------|
@@ -13,7 +37,7 @@
 | Status | complete |
 | Confidence | HIGH |
 
-## Source Data (METADATA.pb)
+### Source Data (METADATA.pb)
 
 ```
 source {
@@ -28,7 +52,7 @@ source {
 }
 ```
 
-## Investigation
+### Investigation
 
 The version 2.000 update was onboarded via google/fonts commit `93c3a3d13` ("Bungee Hairline: Version 2.000 added", Viviana Monsalve, 2024-05-30). The commit message explicitly states: "Taken from the upstream repo https://github.com/djrrb/Bungee at commit https://github.com/djrrb/Bungee/commit/eb03cf69adab5094f6b84e95357789cdf3bfeb99."
 
@@ -50,6 +74,6 @@ buildOTF: false
 
 The source file `sources/2-build/Bungee_Basic/Bungee-Hairline.ufo` was verified to exist at the recorded commit `eb03cf69`. Since an override config.yaml exists in google/fonts, the `config_yaml` field is correctly omitted from the METADATA.pb source block.
 
-## Conclusion
+### Conclusion
 
 All source metadata is complete and verified. The repository URL, commit hash, and override config.yaml are all in place. The commit hash is well-documented in the google/fonts commit message for the v2.000 update. Status is `complete`.

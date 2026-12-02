@@ -36,7 +36,7 @@ axes {
   max_value: 900.0
 }
 source {
-  repository_url: "https://github.com/Etcetera-Type-Co/Tourney"
+  repository_url: "https://github.com/googlefonts/Tourney"
   commit: "643f1026ad6d41b4527f42cd93c776414fdd6503"
   files {
     source_file: "OFL.txt"

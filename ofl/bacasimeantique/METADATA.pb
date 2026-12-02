@@ -16,7 +16,7 @@ subsets: "latin"
 subsets: "latin-ext"
 subsets: "menu"
 source {
-  repository_url: "https://github.com/docrepair-fonts/bacasime-antique-fonts"
+  repository_url: "https://github.com/googlefonts/bacasime-antique-fonts"
   commit: "673db74ee28486bb370847e062a97a5f94cec2e0"
   files {
     source_file: "OFL.txt"

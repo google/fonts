@@ -1,15 +1,39 @@
-# Investigation Report: Lacquer
+# Lacquer
+
+**Model**: Claude Opus 5.5
+**Date**: 2026-12-02
+
+**Repo**: https://github.com/googlefonts/Lacquer
+**Commit**: efffa0e54fbf2a6cd5e1b3909a9a8082cab61b5a
+**Upstream repo**: https://github.com/Lacquer-Font/Lacquer
+**Upstream commit**: efffa0e54fbf2a6cd5e1b3909a9a8082cab61b5a
+
+## Initial state
+
+The source block of METADATA.pb named the upstream repository, https://github.com/Lacquer-Font/Lacquer, at `efffa0e54fbf`.
+
+## Actions taken
+
+https://github.com/Lacquer-Font/Lacquer was forked into https://github.com/googlefonts/Lacquer, the googlefonts repository for this family. The fork holds `efffa0e54fbf` on its `master` branch. `repository_url` in METADATA.pb was changed to the fork; the commit and file mapping were left unchanged.
+
+## Final state
+
+The source is https://github.com/googlefonts/Lacquer at `efffa0e54fbf`, the same commit as before. The project is developed upstream at https://github.com/Lacquer-Font/Lacquer; that repository and commit are recorded here and in the commit message so that later upstream changes can be found and brought into the fork.
+
+## Previous investigation
+
+## Investigation Report: Lacquer
 
 **Model**: Claude Opus 4.6
 **Date**: 2026-03-03
 **Status**: complete
 **Confidence**: HIGH
 
-## Summary
+### Summary
 
 Lacquer is an expressive display font featuring heavy drips and dozens of alternate glyphs. It was hand drawn using a paint pen by Niki Polyocan and extrapolated and finished by Eli Block at Google Creative Lab. The upstream repository, commit hash, and override config.yaml were all verified as correct. The source metadata in METADATA.pb is complete.
 
-## METADATA.pb Analysis
+### METADATA.pb Analysis
 
 The METADATA.pb file at `ofl/lacquer/METADATA.pb` contained a source block with:
 - `repository_url`: `https://github.com/Lacquer-Font/Lacquer`
@@ -18,7 +42,7 @@ The METADATA.pb file at `ofl/lacquer/METADATA.pb` contained a source block with:
 
 The `repository_url` was originally populated by Simon Cozens on 2023-08-15 in commit `f7455d78` ("Populate source.repository_url"). The `commit` field and override `config.yaml` were added by Felipe Sanches on 2025-10-24 in commit `eaf40e51` ("sources info for lacquer: v1.100 (PR #2054)").
 
-## Upstream Repository
+### Upstream Repository
 
 - **URL**: https://github.com/Lacquer-Font/Lacquer
 - **Local cache**: `upstream_repos/fontc_crater_cache/Lacquer-Font/Lacquer/`
@@ -27,7 +51,7 @@ The `repository_url` was originally populated by Simon Cozens on 2023-08-15 in c
 
 The upstream repository had 10 commits total. The most recent commit was the merge commit `efffa0e` ("Merge pull request #1 from m4rc1e/gf-mastering"), dated 2019-07-16. This was also the HEAD of the repository, meaning no additional changes were made after the onboarding.
 
-## Onboarding History
+### Onboarding History
 
 Lacquer was onboarded to Google Fonts via PR #2054, authored by Marc Foley. The timeline was:
 
@@ -38,7 +62,7 @@ Lacquer was onboarded to Google Fonts via PR #2054, authored by Marc Foley. The 
 
 The onboarding commit message explicitly referenced commit `36ea768` from upstream PR #1. The METADATA.pb uses the merge commit `efffa0e` instead, which is the HEAD of the repo. Since `36ea768` is an ancestor of `efffa0e` and the merge did not modify any files, both commits contain the identical font binary.
 
-## Binary Verification
+### Binary Verification
 
 The SHA-256 hash of `Lacquer-Regular.ttf` was compared across all locations:
 - google/fonts: `140c21f71907a16952926ee354c81081092c90d599c89fe8b4557baeaebbbe83`
@@ -47,7 +71,7 @@ The SHA-256 hash of `Lacquer-Regular.ttf` was compared across all locations:
 
 All three matched exactly, confirming the font binary in google/fonts was taken from the upstream repository at the referenced commit.
 
-## Build Configuration
+### Build Configuration
 
 The upstream repository did not have a `config.yaml` file. It had a `sources/build.sh` script that used `fontmake` directly to build from `sources/Lacquer.glyphs`. The source file is a Glyphs format file, which is compatible with gftools-builder.
 
@@ -61,7 +85,7 @@ sources:
 
 This override config correctly references the Glyphs source file at `sources/Lacquer.glyphs` in the upstream repo root. Since the override config exists locally, the `config_yaml` field was correctly omitted from the METADATA.pb source block (google-fonts-sources auto-detects local overrides).
 
-## Conclusion
+### Conclusion
 
 The source metadata for Lacquer is complete and verified:
 - **Repository URL**: Correct, points to the legitimate upstream repository

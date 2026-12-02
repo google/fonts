@@ -1,6 +1,30 @@
-# Investigation: Jacquard Abastarda 9 Charted
+# Jacquarda Bastarda 9 Charted
 
-## Summary
+**Model**: Claude Opus 5.5
+**Date**: 2026-12-02
+
+**Repo**: https://github.com/googlefonts/soft-type-jacquarda-bastarda
+**Commit**: ca6bf8560d7e3fd2aae341ffe0838b61b35b3c61
+**Upstream repo**: https://github.com/scfried/soft-type-jacquarda-bastarda
+**Upstream commit**: ca6bf8560d7e3fd2aae341ffe0838b61b35b3c61
+
+## Initial state
+
+The source block of METADATA.pb named the upstream repository, https://github.com/scfried/soft-type-jacquarda-bastarda, at `ca6bf8560d7e`.
+
+## Actions taken
+
+https://github.com/scfried/soft-type-jacquarda-bastarda was forked into https://github.com/googlefonts/soft-type-jacquarda-bastarda, the googlefonts repository for this family. The fork holds `ca6bf8560d7e` on its `main` branch. `repository_url` in METADATA.pb was changed to the fork; the commit, config and file mapping were left unchanged.
+
+## Final state
+
+The source is https://github.com/googlefonts/soft-type-jacquarda-bastarda at `ca6bf8560d7e`, the same commit as before. The project is developed upstream at https://github.com/scfried/soft-type-jacquarda-bastarda; that repository and commit are recorded here and in the commit message so that later upstream changes can be found and brought into the fork.
+
+## Previous investigation
+
+## Investigation: Jacquard Abastarda 9 Charted
+
+### Summary
 
 | Field | Value |
 |-------|-------|
@@ -13,7 +37,7 @@
 | Status | complete |
 | Confidence | HIGH |
 
-## Source Data (METADATA.pb)
+### Source Data (METADATA.pb)
 
 ```
 source {
@@ -32,7 +56,7 @@ source {
 }
 ```
 
-## Investigation
+### Investigation
 
 The METADATA.pb already contains a complete source block with repository URL, commit hash, and config_yaml path.
 
@@ -48,6 +72,6 @@ The METADATA.pb was updated from the initial commit hash `cfc133ee284c74b8f76980
 
 The upstream repository is the same as Jacquarda Bastarda 9: `scfried/soft-type-jacquarda-bastarda`, cached at `upstream_repos/fontc_crater_cache/scfried/soft-type-jacquarda-bastarda`. Commit `ca6bf8560d7e3fd2aae341ffe0838b61b35b3c61` exists in the repo. The file `sources/config-charted.yaml` exists in the upstream repo.
 
-## Conclusion
+### Conclusion
 
 No action needed. The source block in METADATA.pb is complete and accurate with repository URL, commit hash (`ca6bf8560d7e3fd2aae341ffe0838b61b35b3c61`), and config_yaml (`sources/config-charted.yaml`). All data is confirmed against the upstream repository and google/fonts commit history.

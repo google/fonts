@@ -22,7 +22,7 @@ subsets: "menu"
 subsets: "symbols2"
 subsets: "vietnamese"
 source {
-  repository_url: "https://github.com/aaronbell/LxgwMarkerGothic"
+  repository_url: "https://github.com/googlefonts/LxgwMarkerGothic"
   commit: "fe8357007423a983e696d2d3ff545ac9bb1bb89e"
   files {
     source_file: "OFL.txt"

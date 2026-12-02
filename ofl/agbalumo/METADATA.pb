@@ -19,7 +19,7 @@ subsets: "latin-ext"
 subsets: "menu"
 subsets: "vietnamese"
 source {
-  repository_url: "https://github.com/SorkinType/Agbalumo"
+  repository_url: "https://github.com/googlefonts/Agbalumo"
   commit: "261ad51ef2291821685c1bebf10cf0fb9f7e08f9"
   files {
     source_file: "OFL.txt"

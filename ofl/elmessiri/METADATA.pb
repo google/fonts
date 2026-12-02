@@ -23,7 +23,7 @@ axes {
   max_value: 700.0
 }
 source {
-  repository_url: "https://github.com/Gue3bara/El-Messiri"
+  repository_url: "https://github.com/googlefonts/El-Messiri"
   commit: "553b98d8e374318694b50862849af666268fd278"
   files {
     source_file: "fonts/variable/ElMessiri[wght].ttf"

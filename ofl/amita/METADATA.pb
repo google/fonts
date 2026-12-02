@@ -26,7 +26,7 @@ subsets: "latin"
 subsets: "latin-ext"
 subsets: "menu"
 source {
-  repository_url: "https://github.com/etunni/Amita"
+  repository_url: "https://github.com/googlefonts/Amita"
   commit: "bc05021c474e3b5fbe7c97f037df6331f9fb2b53"
 }
 primary_script: "Deva"

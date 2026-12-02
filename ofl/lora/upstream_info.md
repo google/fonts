@@ -1,10 +1,34 @@
-# Lora — Source Investigation
+# Lora
+
+**Model**: Claude Opus 5.5
+**Date**: 2026-12-02
+
+**Repo**: https://github.com/googlefonts/Lora-Cyrillic
+**Commit**: 403b1a66ca2e79f81d749c5299559e168591a4df
+**Upstream repo**: https://github.com/cyrealtype/Lora-Cyrillic
+**Upstream commit**: 403b1a66ca2e79f81d749c5299559e168591a4df
+
+## Initial state
+
+The source block of METADATA.pb named the upstream repository, https://github.com/cyrealtype/Lora-Cyrillic, at `403b1a66ca2e`.
+
+## Actions taken
+
+https://github.com/cyrealtype/Lora-Cyrillic was forked into https://github.com/googlefonts/Lora-Cyrillic, the googlefonts repository for this family. The fork holds `403b1a66ca2e` on its `main` branch. `repository_url` in METADATA.pb was changed to the fork; the commit, config and file mapping were left unchanged.
+
+## Final state
+
+The source is https://github.com/googlefonts/Lora-Cyrillic at `403b1a66ca2e`, the same commit as before. The project is developed upstream at https://github.com/cyrealtype/Lora-Cyrillic; that repository and commit are recorded here and in the commit message so that later upstream changes can be found and brought into the fork.
+
+## Previous investigation
+
+## Lora — Source Investigation
 
 **Model**: Claude Opus 4.6
 **Date**: 2026-03-03
 **Status**: needs_correction
 
-## METADATA.pb Source Block (current)
+### METADATA.pb Source Block (current)
 
 ```
 source {
@@ -27,7 +51,7 @@ source {
 }
 ```
 
-## Repository Analysis
+### Repository Analysis
 
 - **Repository URL**: https://github.com/cyrealtype/Lora-Cyrillic (verified accessible, HTTP 200)
 - **Repository owner**: Cyreal (cyrealtype)
@@ -43,7 +67,7 @@ source {
 
 The upstream repo has a well-structured layout with Glyphs sources, compiled font outputs in `fonts/` subdirectories (variable, ttf, otf, webfonts), and a proper `sources/config.yaml`.
 
-## Onboarding History
+### Onboarding History
 
 Lora has a long history in Google Fonts, dating back to the initial commit (2011-07-06):
 
@@ -56,16 +80,16 @@ Lora has a long history in Google Fonts, dating back to the initial commit (2011
 7. **v3.008** — PR #7103, merged 2024-01-09. Taken from upstream commit `403b1a66ca2e79f81d749c5299559e168591a4df`. Updated by Emma Marichal via gftools-packager. The commit message and PR body both reference this exact upstream commit.
 8. **Batch 2/4** — Commit `4ad8ac680`, 2025-03-31. This batch update from fontc_crater targets changed the commit hash from `403b1a66` to `c44a1dde` and added `config_yaml: "sources/config.yaml"`.
 
-## Build Configuration
+### Build Configuration
 
 - **Config file**: `sources/config.yaml` exists in the upstream repo at both the correct commit (`403b1a66`) and at HEAD.
 - **Config content**: References two Glyphs sources (`Lora.glyphs` and `Lora-Italic.glyphs`), specifies `wght` axis order, family name "Lora", and STAT table definitions for both Roman and Italic variable font files.
 - **Build method**: gftools-builder with Glyphs sources.
 - **Config path in METADATA.pb**: `sources/config.yaml` — this is correct and points to the config in the upstream repo.
 
-## Findings
+### Findings
 
-### Critical Issue: Wrong Commit Hash
+#### Critical Issue: Wrong Commit Hash
 
 The commit hash currently in METADATA.pb (`c44a1dde19a3fcff5bf549677e08a64510837e9d`, "built fonts v3.11", 2024-11-06) is **incorrect**. It was introduced by the Batch 2/4 fontc_crater port (commit `4ad8ac680` in google/fonts, 2025-03-31), which sourced the hash from fontc_crater's target.json file.
 
@@ -91,7 +115,7 @@ The fontc_crater target.json apparently pointed to a newer commit (`c44a1dde`, v
 
 These additional changes have NOT been reviewed or onboarded to Google Fonts. If they are to be incorporated, they would need a separate review process.
 
-### Other Observations
+#### Other Observations
 
 - The `repository_url` is correct and accessible.
 - The `branch` field ("main") is correct.
@@ -99,7 +123,7 @@ These additional changes have NOT been reviewed or onboarded to Google Fonts. If
 - The `config_yaml` field ("sources/config.yaml") is correct — config.yaml exists at that path in the upstream repo at the correct commit.
 - There are 2 even newer commits on upstream main (from May 2025) beyond `c44a1dde`.
 
-## Recommended Source Block
+### Recommended Source Block
 
 ```
 source {

@@ -17,7 +17,7 @@ subsets: "latin"
 subsets: "latin-ext"
 subsets: "menu"
 source {
-  repository_url: "https://github.com/ManiackersDesign/slackside"
+  repository_url: "https://github.com/googlefonts/slackside"
   files {
     source_file: "fonts/ttf/SlacksideOne-Regular.ttf"
     dest_file: "SlacksideOne-Regular.ttf"

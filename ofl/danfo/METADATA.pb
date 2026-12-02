@@ -22,7 +22,7 @@ axes {
   max_value: 100.0
 }
 source {
-  repository_url: "https://github.com/Afrotype/danfo"
+  repository_url: "https://github.com/googlefonts/danfo"
   commit: "a66fc9ded8f42ad2d39b91c9cd8a1960737ad02a"
   files {
     source_file: "OFL.txt"

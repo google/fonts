@@ -22,7 +22,7 @@ axes {
   max_value: 400.0
 }
 source {
-  repository_url: "https://github.com/nagamaki008/kapakana"
+  repository_url: "https://github.com/googlefonts/kapakana"
   commit: "0074870cd85239e8c5cf8949da54e0b111333a87"
   files {
     source_file: "fonts/ttf/Kapakana-Light.ttf"

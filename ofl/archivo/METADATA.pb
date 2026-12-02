@@ -36,7 +36,7 @@ axes {
   max_value: 900.0
 }
 source {
-  repository_url: "https://github.com/Omnibus-Type/Archivo"
+  repository_url: "https://github.com/googlefonts/Archivo"
   commit: "b5d63988ce19d044d3e10362de730af00526b672"
   files {
     source_file: "fonts/variable/Archivo[wdth,wght].ttf"

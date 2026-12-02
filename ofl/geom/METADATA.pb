@@ -31,7 +31,7 @@ axes {
   max_value: 900.0
 }
 source {
-  repository_url: "https://github.com/ThanosPoulakidas/Geom"
+  repository_url: "https://github.com/googlefonts/Geom"
   commit: "c20a14c68c717e28fdb6e1cc7cc6b453fef5fef7"
   config_yaml: "sources/config.yaml"
   files {

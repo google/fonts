@@ -24,7 +24,7 @@ axes {
   max_value: 700.0
 }
 source {
-  repository_url: "https://github.com/suman51284/Alkatra"
+  repository_url: "https://github.com/googlefonts/Alkatra"
   commit: "0192cbf706f1dc560534c73153fd0e566323b31e"
   files {
     source_file: "OFL.txt"

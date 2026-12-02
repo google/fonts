@@ -30,7 +30,7 @@ axes {
   max_value: 900.0
 }
 source {
-  repository_url: "https://github.com/jrgdrs/Wittgenstein"
+  repository_url: "https://github.com/googlefonts/Wittgenstein"
   commit: "56c1cf1b4a9f5127d4621f1e167f6415b0a284e9"
   files {
     source_file: "OFL.txt"

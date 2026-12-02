@@ -1,10 +1,34 @@
-# Matemasie — Source Investigation
+# Matemasie
+
+**Model**: Claude Opus 5.5
+**Date**: 2026-12-02
+
+**Repo**: https://github.com/googlefonts/Matemasie-Font
+**Commit**: a6dbde5f9eb448066e8c751ee4c5b4146a7fbc99
+**Upstream repo**: https://github.com/YADAMSS/Matemasie-Font
+**Upstream commit**: a6dbde5f9eb448066e8c751ee4c5b4146a7fbc99
+
+## Initial state
+
+The source block of METADATA.pb named the upstream repository, https://github.com/YADAMSS/Matemasie-Font, at `a6dbde5f9eb4`.
+
+## Actions taken
+
+https://github.com/YADAMSS/Matemasie-Font was forked into https://github.com/googlefonts/Matemasie-Font, the googlefonts repository for this family. The fork holds `a6dbde5f9eb4` on its `main` branch. `repository_url` in METADATA.pb was changed to the fork; the commit, config and file mapping were left unchanged.
+
+## Final state
+
+The source is https://github.com/googlefonts/Matemasie-Font at `a6dbde5f9eb4`, the same commit as before. The project is developed upstream at https://github.com/YADAMSS/Matemasie-Font; that repository and commit are recorded here and in the commit message so that later upstream changes can be found and brought into the fork.
+
+## Previous investigation
+
+## Matemasie — Source Investigation
 
 **Model**: Claude Opus 4.6
 **Date**: 2026-03-03
 **Status**: complete
 
-## METADATA.pb Source Block (current)
+### METADATA.pb Source Block (current)
 
 The source block was present and fully populated:
 
@@ -45,7 +69,7 @@ source {
 }
 ```
 
-## Repository Analysis
+### Repository Analysis
 
 **Repository**: https://github.com/YADAMSS/Matemasie-Font
 **Owner**: YADAMSS (Adam Yeo)
@@ -61,7 +85,7 @@ The upstream repository was built from the googlefonts project template. It cont
 
 The repository had only one branch (`main`) and the entire visible history consisted of a single commit (`a6dbde5`), which was a merge of PR #34 ("Restore Actions with change to build.yaml") dated 2024-10-09. This indicated the repository was force-pushed or rebased at some point, squashing all prior history.
 
-### Force-Push Evidence
+#### Force-Push Evidence
 
 Multiple commit hashes referenced in google/fonts history no longer existed in the upstream repo:
 - `f8b28b0ecb71e4556e18b2f4af23ca151243cac0` (referenced in PR #7875 body)
@@ -71,7 +95,7 @@ Multiple commit hashes referenced in google/fonts history no longer existed in t
 
 All of these hashes were lost when the repo was apparently reset/force-pushed. The only surviving commit was the final `a6dbde5` merge commit.
 
-### config.yaml
+#### config.yaml
 
 The config file at `sources/config.yaml` contained:
 
@@ -84,7 +108,7 @@ autohintOTF: False
 
 This was a valid gftools-builder configuration referencing the `.glyphspackage` source.
 
-### Binary Verification
+#### Binary Verification
 
 The font binary in google/fonts (`ofl/matemasie/Matemasie-Regular.ttf`) was verified to be identical to the one in the upstream repo (`fonts/ttf/Matemasie-Regular.ttf`):
 - MD5: `d2e20b8efc02a584dd916c92a1f7cfaa`
@@ -92,9 +116,9 @@ The font binary in google/fonts (`ofl/matemasie/Matemasie-Regular.ttf`) was veri
 
 This confirmed that the current HEAD commit (`a6dbde5`) contained the same font file that was onboarded.
 
-## Onboarding History
+### Onboarding History
 
-### Initial Onboarding (PR #7875, merged 2024-07-17)
+#### Initial Onboarding (PR #7875, merged 2024-07-17)
 
 - **Title**: "Matemasie: Version 1.001; ttfautohint (v1.8.4.7-5d5b) added"
 - **Author**: Nathan Willis (@n8willis)
@@ -105,7 +129,7 @@ This confirmed that the current HEAD commit (`a6dbde5`) contained the same font 
 
 The discrepancy between the PR body and the commit message hashes was notable. This was a known gftools-packager behavior where the commit message could reference a different hash than the PR body if the packager ran at a different time or the upstream was updated between runs.
 
-### Article Update (PR #8208, merged 2024-10-01)
+#### Article Update (PR #8208, merged 2024-10-01)
 
 - **Title**: "Matemasie: Update article"
 - **Author**: Nathan Willis (@n8willis)
@@ -116,14 +140,14 @@ The discrepancy between the PR body and the commit message hashes was notable. T
 
 This update added social media images, expanded the ARTICLE.en_us.html, and updated the source block in METADATA.pb with file mappings. The font binary was not modified in this commit.
 
-### Additional Related PRs
+#### Additional Related PRs
 
 - **PR #7989** (merged 2024-08-01): "Matemasie description" by Viviana Monsalve (@vv-monsalve)
 - **PR #8035** (merged 2024-08-16): "Add designer: Adam Yeo" by Viviana Monsalve
 - **PR #8229** (merged 2024-10-01): "Matemasie image size fix" by Viviana Monsalve
 - **PR #8253** (merged 2024-10-03): "Matemasie is failing to push" by Rod Sheeter (@rsheeter)
 
-### Source Block Enrichment (Batch 2/4, commit 4ad8ac6)
+#### Source Block Enrichment (Batch 2/4, commit 4ad8ac6)
 
 The commit `4ad8ac6` (2025-03-31) by Felipe Sanches updated the source block:
 - Changed commit hash from `a53371edff5c32131e93492ccb7618f4c567fbe0` to `a6dbde5f9eb448066e8c751ee4c5b4146a7fbc99`
@@ -131,7 +155,7 @@ The commit `4ad8ac6` (2025-03-31) by Felipe Sanches updated the source block:
 
 The new hash `a6dbde5` was the only commit remaining in the repository after the force-push, and it was sourced from fontc_crater's targets list.
 
-## Build Configuration
+### Build Configuration
 
 - **Config file**: `sources/config.yaml` in the upstream repo
 - **Source format**: Glyphs 3 package (`.glyphspackage`)
@@ -139,7 +163,7 @@ The new hash `a6dbde5` was the only commit remaining in the repository after the
 - **Override config in google/fonts**: None (not needed; config existed in upstream)
 - **METADATA.pb config_yaml field**: `sources/config.yaml` (correct)
 
-## Findings
+### Findings
 
 1. **Source block is complete**: The METADATA.pb contained all necessary fields — repository_url, commit, branch, config_yaml, and file mappings.
 
@@ -151,7 +175,7 @@ The new hash `a6dbde5` was the only commit remaining in the repository after the
 
 5. **No corrections needed**: The current source block accurately represented the state of the upstream repository.
 
-## Recommended Source Block
+### Recommended Source Block
 
 The current source block was correct and complete. No changes were needed:
 

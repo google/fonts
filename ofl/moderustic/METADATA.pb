@@ -24,7 +24,7 @@ axes {
   max_value: 800.0
 }
 source {
-  repository_url: "https://github.com/Tural/Moderustic"
+  repository_url: "https://github.com/googlefonts/Moderustic"
   commit: "6f0d4e1bbc8725b0e8b936a6ae94103f7104defa"
   files {
     source_file: "OFL.txt"

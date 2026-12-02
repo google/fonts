@@ -16,7 +16,7 @@ subsets: "latin"
 subsets: "latin-ext"
 subsets: "menu"
 source {
-  repository_url: "https://github.com/etunni/Strait"
+  repository_url: "https://github.com/googlefonts/strait"
   commit: "527c8d122601563758492117058d6727aa58cd32"
   files {
     source_file: "OFL.txt"

@@ -16,7 +16,7 @@ subsets: "latin"
 subsets: "latin-ext"
 subsets: "menu"
 source {
-  repository_url: "https://github.com/christiannaths/redacted-font"
+  repository_url: "https://github.com/googlefonts/redacted-font"
   commit: "c86d607ca8531631aeff4d3aacb44de05a2ed523"
   config_yaml: "Redacted/sources/config.yaml"
   files {

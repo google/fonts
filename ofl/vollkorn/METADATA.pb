@@ -34,7 +34,7 @@ axes {
   max_value: 900.0
 }
 source {
-  repository_url: "https://github.com/FAlthausen/Vollkorn-Typeface"
+  repository_url: "https://github.com/googlefonts/Vollkorn-Typeface"
   files {
     source_file: "OFL.txt"
     dest_file: "OFL.txt"

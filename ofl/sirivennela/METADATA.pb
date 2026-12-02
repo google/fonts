@@ -16,7 +16,7 @@ subsets: "latin"
 subsets: "menu"
 subsets: "telugu"
 source {
-  repository_url: "https://github.com/appajid/Sirivennela"
+  repository_url: "https://github.com/googlefonts/Sirivennela"
   commit: "1e9e8dbbc7a3fd9e4c352aeb865a7328dae07eed"
   config_yaml: "sources/config.yaml"
   files {

@@ -153,7 +153,7 @@ subsets: "menu"
 subsets: "thai"
 subsets: "vietnamese"
 source {
-  repository_url: "https://github.com/cadsondemak/K2D"
+  repository_url: "https://github.com/googlefonts/K2D"
   commit: "5df785dc3b0d17e7b57eedb2f4139436dbeb6440"
 }
 primary_script: "Thai"

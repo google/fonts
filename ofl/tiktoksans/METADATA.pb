@@ -41,7 +41,7 @@ axes {
 }
 
 source {
-  repository_url: "https://github.com/TikTok/TikTokSans"
+  repository_url: "https://github.com/googlefonts/TikTokSans"
   files {
     source_file: "OFL.txt"
     dest_file: "OFL.txt"

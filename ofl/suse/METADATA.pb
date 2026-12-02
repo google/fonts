@@ -31,7 +31,7 @@ axes {
   max_value: 900.0
 }
 source {
-  repository_url: "https://github.com/SUSE/suse-font"
+  repository_url: "https://github.com/googlefonts/suse-font"
   commit: "7159afb2555b06d3a5c2f90e4d324e59e69c277d"
   archive_url: "https://github.com/SUSE/suse-font/releases/download/v2.001/suse-font-v2.001.zip"
   files {

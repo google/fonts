@@ -23,7 +23,7 @@ axes {
   max_value: 700.0
 }
 source {
-  repository_url: "https://github.com/BornaIz/markazitext"
+  repository_url: "https://github.com/googlefonts/markazitext"
   commit: "51bb67cce0bb3609f8318077ab0f74b93d365007"
   config_yaml: "sources/config.yaml"
 }

@@ -1,9 +1,33 @@
-# Micro 5 — Source Metadata Investigation
+# Micro 5
+
+**Model**: Claude Opus 5.5
+**Date**: 2026-12-02
+
+**Repo**: https://github.com/googlefonts/soft-type-micro
+**Commit**: a5a61b057a6804ea75840f2b9f31cfb339652e58
+**Upstream repo**: https://github.com/scfried/soft-type-micro
+**Upstream commit**: a5a61b057a6804ea75840f2b9f31cfb339652e58
+
+## Initial state
+
+The source block of METADATA.pb named the upstream repository, https://github.com/scfried/soft-type-micro, at `a5a61b057a68`.
+
+## Actions taken
+
+https://github.com/scfried/soft-type-micro was forked into https://github.com/googlefonts/soft-type-micro, the googlefonts repository for this family. The fork holds `a5a61b057a68` on its `main` branch. `repository_url` in METADATA.pb was changed to the fork; the commit, config and file mapping were left unchanged.
+
+## Final state
+
+The source is https://github.com/googlefonts/soft-type-micro at `a5a61b057a68`, the same commit as before. The project is developed upstream at https://github.com/scfried/soft-type-micro; that repository and commit are recorded here and in the commit message so that later upstream changes can be found and brought into the fork.
+
+## Previous investigation
+
+## Micro 5 — Source Metadata Investigation
 
 **Model**: Claude Opus 4.6
 **Date**: 2026-03-12
 
-## Repository
+### Repository
 
 - **URL**: https://github.com/scfried/soft-type-micro
 - **Pinned commit**: `a5a61b057a6804ea75840f2b9f31cfb339652e58`
@@ -12,7 +36,7 @@
 - **Branch**: `main`
 - **Latest commit at investigation time**: same as pinned (`a5a61b057a6804ea75840f2b9f31cfb339652e58` is HEAD)
 
-## Source Files
+### Source Files
 
 At the pinned commit, the repository contains:
 
@@ -33,7 +57,7 @@ At the pinned commit, the repository contains:
 - `Makefile` — orchestrates build, test (fontbakery), and proof targets
 - `.github/workflows/build.yaml` — GitHub Actions CI pipeline
 
-## Build System
+### Build System
 
 - **Build tool**: `gftools builder` (via `sources/build.sh` and Makefile)
 - **Build invocation** (`sources/build.sh`):
@@ -51,13 +75,13 @@ At the pinned commit, the repository contains:
   ```
 - **GitHub Actions** (`.github/workflows/build.yaml`): triggered on push and release; uses Python 3.10, installs gftools via pip, runs `make build`, runs fontbakery QA (`make test`, continue-on-error), deploys proof to GitHub Pages.
 
-## config.yaml Status
+### config.yaml Status
 
 - **Present in upstream repo**: Yes, at `sources/config.yaml`.
 - **METADATA.pb `config_yaml` field**: `config_yaml: "sources/config.yaml"` — correctly set.
 - The config targets only `Micro5.glyphs` (not the charted variant), which is appropriate since this is the Micro 5 family entry.
 
-## Notes
+### Notes
 
 - **Designer**: Sarah Cadigan-Fried. The Soft Type Collection is a knitter-focused pixel/charted typeface suite; Micro 5 is the smallest variant in the collection (capital height = 5 pixels/stitches).
 - Both Micro 5 and Micro 5 Charted are built from the same repository; their sources and configs are clearly separated.

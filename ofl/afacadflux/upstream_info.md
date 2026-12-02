@@ -1,12 +1,36 @@
 # Afacad Flux
 
+**Model**: Claude Opus 5.5
+**Date**: 2026-12-02
+
+**Repo**: https://github.com/googlefonts/Afacad
+**Commit**: b294b1f8610ff16a3846a255b1a6a2e6788a056e
+**Upstream repo**: https://github.com/Dicotype/Afacad
+**Upstream commit**: b294b1f8610ff16a3846a255b1a6a2e6788a056e
+
+## Initial state
+
+The source block of METADATA.pb named the upstream repository, https://github.com/Dicotype/Afacad, at `b294b1f8610f`.
+
+## Actions taken
+
+https://github.com/Dicotype/Afacad was forked into https://github.com/googlefonts/Afacad, the googlefonts repository for this family. The fork holds `b294b1f8610f` on its `main` branch. `repository_url` in METADATA.pb was changed to the fork; the commit, config and file mapping were left unchanged.
+
+## Final state
+
+The source is https://github.com/googlefonts/Afacad at `b294b1f8610f`, the same commit as before. The project is developed upstream at https://github.com/Dicotype/Afacad; that repository and commit are recorded here and in the commit message so that later upstream changes can be found and brought into the fork.
+
+## Previous investigation
+
+## Afacad Flux
+
 **Date investigated**: 2026-03-03
 **Model**: Claude Opus 4.6
 **Status**: needs_correction
 **Designer**: Kristian Möller, Dicotype
 **METADATA.pb path**: `ofl/afacadflux/METADATA.pb`
 
-## Source Data
+### Source Data
 | Field | Value |
 |-------|-------|
 | Repository URL | https://github.com/Dicotype/Afacad |
@@ -14,11 +38,11 @@
 | Config YAML | `sources/config_flux.yaml` |
 | Branch | `main` |
 
-## How the Repository URL Was Found
+### How the Repository URL Was Found
 
 The repository URL `https://github.com/Dicotype/Afacad` was present in METADATA.pb from the initial onboarding. It is also referenced in the font copyright string: "Copyright 2023 The Afacad Project Authors (https://github.com/Dicotype/Afacad)". The upstream repo is cached at `Dicotype/Afacad` and is valid.
 
-## How the Commit Hash Was Identified
+### How the Commit Hash Was Identified
 
 Three different commit hashes appear in the history of this family, which is a concern:
 
@@ -38,7 +62,7 @@ The binary font in google/fonts (sha256: `28aa3569...`) does NOT match the binar
 
 **Recommendation**: The commit hash should be reverted to `4655a472cef57467e1604ce80336ab87ea72facc` (the original onboarding value). Further investigation with a full (non-shallow) clone could determine whether `a3d77ce` or `4655a47` was the actual source commit, but `4655a47` was what the gftools-packager tool recorded in METADATA.pb.
 
-## How Config YAML Was Resolved
+### How Config YAML Was Resolved
 
 The upstream repo contains two config files in the `sources/` directory:
 - `sources/config.yaml` — for the Afacad (non-Flux) family, references `Afacad.glyphs` and `Afacad-Italic.glyphs`
@@ -50,7 +74,7 @@ The current value `sources/config_flux.yaml` is correct. The config builds from 
 
 No override `config.yaml` exists in the google/fonts family directory.
 
-## Conclusion
+### Conclusion
 
 **Confidence: HIGH** for repository URL and config_yaml.
 **Confidence: MEDIUM** for the commit hash correction.

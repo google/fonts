@@ -13,7 +13,7 @@ fonts {
   copyright: "Copyright (c) 2011, Cyreal (www.cyreal.org) with Reserved Font Name \'Adamina\'"
 }
 source {
-  repository_url: "https://github.com/cyrealtype/Adamina"
+  repository_url: "https://github.com/googlefonts/Adamina"
   commit: "719bd2a68700963ef0870bc707c77bc2b915dc7a"
 }
 subsets: "latin"

@@ -30,7 +30,7 @@ axes {
   max_value: 700.0
 }
 source {
-  repository_url: "https://github.com/ijvanl/Amarna"
+  repository_url: "https://github.com/googlefonts/Amarna"
   commit: "22819bafba78c7f3e4644b6f68683773180a5965"
   config_yaml: "sources/config.yaml"
   files {

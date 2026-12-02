@@ -37,7 +37,7 @@ axes {
   max_value: 900.0
 }
 source {
-  repository_url: "https://github.com/Etcetera-Type-Co/Anybody"
+  repository_url: "https://github.com/googlefonts/Anybody"
   commit: "fe7b55cf9d1563348ad95ac8e05f43b81a420c31"
   files {
     source_file: "OFL.txt"

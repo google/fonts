@@ -1,15 +1,39 @@
-# Investigation Report: Baskervville SC
+# Baskervville SC
+
+**Model**: Claude Opus 5.5
+**Date**: 2026-12-02
+
+**Repo**: https://github.com/googlefonts/ANRT-Baskervville
+**Commit**: 0629447774568fd957d98736487afb000be38b55
+**Upstream repo**: https://github.com/anrt-type/ANRT-Baskervville
+**Upstream commit**: 0629447774568fd957d98736487afb000be38b55
+
+## Initial state
+
+The source block of METADATA.pb named the upstream repository, https://github.com/anrt-type/ANRT-Baskervville, at `062944777456`.
+
+## Actions taken
+
+https://github.com/anrt-type/ANRT-Baskervville was forked into https://github.com/googlefonts/ANRT-Baskervville, the googlefonts repository for this family. The fork holds `062944777456` on its `master` branch. `repository_url` in METADATA.pb was changed to the fork; the commit, config and file mapping were left unchanged.
+
+## Final state
+
+The source is https://github.com/googlefonts/ANRT-Baskervville at `062944777456`, the same commit as before. The project is developed upstream at https://github.com/anrt-type/ANRT-Baskervville; that repository and commit are recorded here and in the commit message so that later upstream changes can be found and brought into the fork.
+
+## Previous investigation
+
+## Investigation Report: Baskervville SC
 
 - **Family name**: Baskervville SC
 - **Slug**: baskervvillesc
 - **Model**: Claude Opus 4.6
 - **Date**: 2026-03-03
 
-## Summary
+### Summary
 
 Baskervville SC is the Small Caps variant of the Baskervville family, both sharing the same upstream repository (anrt-type/ANRT-Baskervville). The source metadata in METADATA.pb was already complete and correct. The upstream config.yaml at `sources/config.yaml` includes `buildSmallCap: true`, which produces the SC variant. No override config.yaml was needed.
 
-## METADATA.pb (Initial State)
+### METADATA.pb (Initial State)
 
 The METADATA.pb at `ofl/baskervvillesc/METADATA.pb` already contained a complete source block:
 
@@ -30,14 +54,14 @@ source {
 }
 ```
 
-## Repository Verification
+### Repository Verification
 
 - **URL**: https://github.com/anrt-type/ANRT-Baskervville (verified accessible, HTTP 200)
 - **Cached at**: upstream_repos/fontc_crater_cache/anrt-type/ANRT-Baskervville
 - **Remote matches**: origin = https://github.com/anrt-type/ANRT-Baskervville
 - **Repo clean**: Yes, working tree clean (detached at 0629447)
 
-## Commit Verification
+### Commit Verification
 
 The referenced commit `0629447774568fd957d98736487afb000be38b55` was verified in the upstream repository:
 
@@ -50,7 +74,7 @@ The binary file `BaskervvilleSC[wght].ttf` at this upstream commit (SHA-256: `27
 
 A subsequent google/fonts commit (`72f3e5c39`, 2025-05-01, "update fonts with the right OFL url") rebuilt the binary to embed a corrected OFL URL, changing the checksum to `cd2ac64e...`. This is a google/fonts-side rebuild; the source commit reference remains correct.
 
-## Relationship with Regular Baskervville
+### Relationship with Regular Baskervville
 
 Both families share the same upstream repository and the same commit hash (`0629447`):
 
@@ -59,7 +83,7 @@ Both families share the same upstream repository and the same commit hash (`0629
 
 The single `sources/config.yaml` with `buildSmallCap: true` drives the generation of both the regular and SC variable fonts from the same `.glyphs` sources.
 
-## Onboarding History
+### Onboarding History
 
 1. **Initial onboarding** (2024-05-27): Baskervville SC was first added by Simon Cozens as Version 1.003 from upstream commit `11a43fe` (a merge PR from 2023-06-30 adding ubreve, capital Eszett, etc.). This was a static font (`BaskervvilleSC-Regular.ttf`).
 
@@ -67,7 +91,7 @@ The single `sources/config.yaml` with `buildSmallCap: true` drives the generatio
 
 3. **OFL URL fix** (2025-05-01): Emma Marichal rebuilt fonts with corrected OFL URL, modifying the binary but not the source reference.
 
-## Source Files at Referenced Commit
+### Source Files at Referenced Commit
 
 ```
 sources/Baskervville.glyphs        (56,086 lines)
@@ -75,7 +99,7 @@ sources/Baskervville-Italic.glyphs (44,260 lines)
 sources/config.yaml
 ```
 
-## config.yaml
+### config.yaml
 
 The upstream `sources/config.yaml` at commit `0629447` contained:
 
@@ -90,7 +114,7 @@ buildSmallCap: true
 
 This is a valid gftools-builder configuration. The `config_yaml: "sources/config.yaml"` field in METADATA.pb correctly points to this file. No override config.yaml was needed.
 
-## Newer Upstream Commits
+### Newer Upstream Commits
 
 Three commits existed after `0629447` on origin/master (fetched 2026-03-03):
 
@@ -100,7 +124,7 @@ Three commits existed after `0629447` on origin/master (fetched 2026-03-03):
 
 These are post-onboarding changes that would need separate review before incorporation.
 
-## Final State
+### Final State
 
 | Field | Value |
 |-------|-------|

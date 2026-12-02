@@ -16,7 +16,7 @@ subsets: "latin"
 subsets: "latin-ext"
 subsets: "menu"
 source {
-  repository_url: "https://github.com/tanukifont/Coral-Pixels"
+  repository_url: "https://github.com/googlefonts/Coral-Pixels"
   commit: "2817da74e36af89291ed233f6e2d799554eff991"
   config_yaml: "sources/config.yaml"
   files {

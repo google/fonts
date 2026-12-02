@@ -21,7 +21,7 @@ axes {
   max_value: 800.0
 }
 source {
-  repository_url: "https://github.com/redstonedesign/parkinsans"
+  repository_url: "https://github.com/googlefonts/parkinsans"
   commit: "9b5ec433f1944dfc0453ef3ce15f67a0649c13b0"
   files {
     source_file: "OFL.txt"

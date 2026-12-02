@@ -18,7 +18,7 @@ subsets: "math"
 subsets: "menu"
 subsets: "symbols"
 source {
-  repository_url: "https://github.com/Typedesigners/Anta-Regular"
+  repository_url: "https://github.com/googlefonts/Anta-Regular"
   commit: "7ef14d1901946d317cb3bc136a895ff6c74c246c"
   files {
     source_file: "OFL.txt"

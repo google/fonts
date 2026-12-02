@@ -41,7 +41,7 @@ registry_default_overrides {
   value: 11.0
 }
 source {
-  repository_url: "https://github.com/indestructible-type/Bodoni"
+  repository_url: "https://github.com/googlefonts/Bodoni"
   commit: "30ce6cdc354ef179a3b72ba0f0e71826e599348c"
   files {
     source_file: "OFL.txt"

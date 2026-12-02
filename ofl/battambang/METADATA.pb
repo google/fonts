@@ -52,7 +52,7 @@ subsets: "khmer"
 subsets: "latin"
 subsets: "menu"
 source {
-  repository_url: "https://github.com/danhhong/Battambang"
+  repository_url: "https://github.com/googlefonts/Battambang"
   commit: "b2350045aaa01ab6c4aa572d677432e25c338807"
   config_yaml: "Source/builder.yaml"
   files {

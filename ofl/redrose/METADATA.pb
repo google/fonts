@@ -22,7 +22,7 @@ axes {
   max_value: 700.0
 }
 source {
-  repository_url: "https://github.com/magictype/redrose"
+  repository_url: "https://github.com/googlefonts/redrose"
   commit: "d173625490893538463fa9746477f35c975ab0e9"
   files {
     source_file: "OFL.txt"

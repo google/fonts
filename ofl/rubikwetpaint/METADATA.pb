@@ -19,7 +19,7 @@ subsets: "latin"
 subsets: "latin-ext"
 subsets: "menu"
 source {
-  repository_url: "https://github.com/NaN-xyz/Rubik-Filtered"
+  repository_url: "https://github.com/googlefonts/Rubik-Filtered"
   commit: "4d7ed915105cea35a8aba9399480ad020bb74d08"
   config_yaml: "wetpaint/sources/wetpaint.yaml"
   files {

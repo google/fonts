@@ -21,7 +21,7 @@ axes {
   max_value: 800.0
 }
 source {
-  repository_url: "https://github.com/philatype/Sen/"
+  repository_url: "https://github.com/googlefonts/Sen"
   commit: "8a0a0d7648fb466ebbab3a00b0e07046b0814727"
   files {
     source_file: "OFL.txt"

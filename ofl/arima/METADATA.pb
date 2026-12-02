@@ -26,7 +26,7 @@ axes {
   max_value: 700.0
 }
 source {
-  repository_url: "https://github.com/NDISCOVER/Arima-Font"
+  repository_url: "https://github.com/googlefonts/Arima-Font"
   commit: "c5fd72960f129076fbf3759d6d777cedcbceb468"
   config_yaml: "sources/builder.yaml"
   files {

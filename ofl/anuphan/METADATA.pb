@@ -23,7 +23,7 @@ axes {
   max_value: 700.0
 }
 source {
-  repository_url: "https://github.com/cadsondemak/Anuphan"
+  repository_url: "https://github.com/googlefonts/Anuphan"
   commit: "a8ee8448324cc13fb69d585c4f6da4994f7652b0"
   files {
     source_file: "OFL.txt"

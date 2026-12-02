@@ -38,7 +38,7 @@ axes {
   max_value: 100.0
 }
 source {
-  repository_url: "https://github.com/jenskutilek/homecomputer-fonts"
+  repository_url: "https://github.com/googlefonts/homecomputer-fonts"
   commit: "3e0b1194c1d2cc6bc66178908470a428f34349cd"
   config_yaml: "Sixtyfour/sources/config.yaml"
   files {
@@ -61,7 +61,7 @@ source {
     source_file: "Sixtyfour/documentation/article-Convergence/sixtyfour-2.png"
     dest_file: "article/sixtyfour-2.png"
   }
-  branch: "master"
+  branch: "main"
 }
 stroke: "SANS_SERIF"
 classifications: "DISPLAY"

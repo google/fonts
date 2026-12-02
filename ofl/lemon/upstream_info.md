@@ -1,6 +1,30 @@
-# Investigation: Lemon
+# Lemon
 
-## Summary
+**Model**: Claude Opus 5.5
+**Date**: 2026-12-02
+
+**Repo**: https://github.com/googlefonts/lemon
+**Commit**: 88027507a29de7878336812a328d25245c106e9b
+**Upstream repo**: https://github.com/etunni/lemon
+**Upstream commit**: 88027507a29de7878336812a328d25245c106e9b
+
+## Initial state
+
+The source block of METADATA.pb named the upstream repository, https://github.com/etunni/lemon, at `88027507a29d`.
+
+## Actions taken
+
+https://github.com/etunni/lemon was forked into https://github.com/googlefonts/lemon, the googlefonts repository for this family. The fork holds `88027507a29d` on its `master` branch. `repository_url` in METADATA.pb was changed to the fork; the commit and file mapping were left unchanged.
+
+## Final state
+
+The source is https://github.com/googlefonts/lemon at `88027507a29d`, the same commit as before. The project is developed upstream at https://github.com/etunni/lemon; that repository and commit are recorded here and in the commit message so that later upstream changes can be found and brought into the fork.
+
+## Previous investigation
+
+## Investigation: Lemon
+
+### Summary
 
 | Field | Value |
 |-------|-------|
@@ -13,7 +37,7 @@
 | Status | missing_config |
 | Confidence | HIGH |
 
-## Source Data (METADATA.pb)
+### Source Data (METADATA.pb)
 
 ```
 source {
@@ -31,7 +55,7 @@ source {
 }
 ```
 
-## Investigation
+### Investigation
 
 The METADATA.pb has `repository_url` and `commit` hash. The commit `88027507a29de7878336812a328d25245c106e9b` was verified to exist in the upstream repo at `upstream_repos/fontc_crater_cache/etunni/lemon/`:
 
@@ -50,6 +74,6 @@ The upstream repo at `upstream_repos/fontc_crater_cache/etunni/lemon/` contains:
 
 The `sources/` directory has `Lemon.glyphs` but no `config.yaml`. While a Glyphs file is gftools-builder compatible, no `config.yaml` was found.
 
-## Conclusion
+### Conclusion
 
 Commit hash and repository URL are both present and verified. The upstream has a Glyphs source file but no `config.yaml`. An override `config.yaml` could be created for this family in google/fonts, pointing to `sources/Lemon.glyphs` in the upstream repo.

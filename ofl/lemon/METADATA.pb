@@ -16,7 +16,7 @@ subsets: "latin"
 subsets: "latin-ext"
 subsets: "menu"
 source {
-  repository_url: "https://github.com/etunni/lemon"
+  repository_url: "https://github.com/googlefonts/lemon"
   commit: "88027507a29de7878336812a328d25245c106e9b"
   files {
     source_file: "OFL.txt"

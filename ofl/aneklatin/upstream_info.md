@@ -1,12 +1,36 @@
 # Anek Latin
 
+**Model**: Claude Opus 5.5
+**Date**: 2026-12-02
+
+**Repo**: https://github.com/googlefonts/Anek
+**Commit**: 34074c6b406f4112e20c7ad10254a6e954d0324b
+**Upstream repo**: https://github.com/EkType/Anek
+**Upstream commit**: 34074c6b406f4112e20c7ad10254a6e954d0324b
+
+## Initial state
+
+The source block of METADATA.pb named the upstream repository, https://github.com/EkType/Anek, at `34074c6b406f`.
+
+## Actions taken
+
+https://github.com/EkType/Anek was forked into https://github.com/googlefonts/Anek, the googlefonts repository for this family. The fork holds `34074c6b406f` on its `main` branch. `repository_url` in METADATA.pb was changed to the fork; the commit, config and file mapping were left unchanged.
+
+## Final state
+
+The source is https://github.com/googlefonts/Anek at `34074c6b406f`, the same commit as before. The project is developed upstream at https://github.com/EkType/Anek; that repository and commit are recorded here and in the commit message so that later upstream changes can be found and brought into the fork.
+
+## Previous investigation
+
+## Anek Latin
+
 - **Date**: 2026-03-03
 - **Model**: Claude Opus 4.6
 - **Status**: COMPLETE
 - **Confidence**: HIGH
 - **Designer**: Ek Type
 
-## Source Data
+### Source Data
 
 | Field | Value |
 |-------|-------|
@@ -15,11 +39,11 @@
 | Config YAML | `sources/AnekLatin/builder.yaml` |
 | Branch | main |
 
-## Repository URL Verification
+### Repository URL Verification
 
 The repository URL `https://github.com/EkType/Anek` is confirmed valid. The cached clone at `EkType/Anek` has the matching remote origin. This is a multi-script Anek project by Ek Type containing sources for Anek Latin along with Bangla, Devanagari, Gujarati, Gurmukhi, Kannada, Malayalam, Odia, Tamil, and Telugu variants.
 
-## Commit Verification
+### Commit Verification
 
 The commit `34074c6b406f4112e20c7ad10254a6e954d0324b` is verified to exist in the upstream repository. It is a merge commit dated 2022-02-14 with the message "Merge pull request #3 from yanone/main — Anek 1.003, revised". This is the latest commit on the main branch (HEAD).
 
@@ -29,7 +53,7 @@ The commit `34074c6b406f4112e20c7ad10254a6e954d0324b` is verified to exist in th
 - The upstream commit (Feb 14, 2022) predates the google/fonts merge (Feb 18, 2022) by 4 days.
 - No additional upstream commits exist after this hash, confirming it is the correct and final onboarding commit.
 
-## Config Verification
+### Config Verification
 
 The builder config at `sources/AnekLatin/builder.yaml` exists at the referenced commit with the following content:
 
@@ -47,7 +71,7 @@ includeSourceFixes: true
 
 This is a valid gftools-builder configuration pointing to a `.designspace` source file. No override config.yaml exists in the google/fonts family directory; the upstream config is used directly.
 
-## google/fonts Commit History
+### google/fonts Commit History
 
 | Commit | Date | Description |
 |--------|------|-------------|
@@ -62,7 +86,7 @@ This is a valid gftools-builder configuration pointing to a `.designspace` sourc
 
 The font binary has not been updated since the initial onboarding.
 
-## Conclusion
+### Conclusion
 
 The source metadata for Anek Latin is **complete and correct**. All three fields (repository_url, commit, config_yaml) are present and verified:
 - The repository URL points to the correct upstream project.

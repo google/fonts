@@ -1,6 +1,30 @@
-# Cormorant - Investigation Report
+# Cormorant
 
-## Source Data
+**Model**: Claude Opus 5.5
+**Date**: 2026-12-02
+
+**Repo**: https://github.com/googlefonts/Cormorant
+**Commit**: cc1bfb51ce6568cb3abf9199ab718d543f6fa189
+**Upstream repo**: https://github.com/CatharsisFonts/Cormorant
+**Upstream commit**: cc1bfb51ce6568cb3abf9199ab718d543f6fa189
+
+## Initial state
+
+The source block of METADATA.pb named the upstream repository, https://github.com/CatharsisFonts/Cormorant, at `cc1bfb51ce65`.
+
+## Actions taken
+
+https://github.com/CatharsisFonts/Cormorant was forked into https://github.com/googlefonts/Cormorant, the googlefonts repository for this family. The fork holds `cc1bfb51ce65` on its `master` branch. `repository_url` in METADATA.pb was changed to the fork; the commit, config and file mapping were left unchanged.
+
+## Final state
+
+The source is https://github.com/googlefonts/Cormorant at `cc1bfb51ce65`, the same commit as before. The project is developed upstream at https://github.com/CatharsisFonts/Cormorant; that repository and commit are recorded here and in the commit message so that later upstream changes can be found and brought into the fork.
+
+## Previous investigation
+
+## Cormorant - Investigation Report
+
+### Source Data
 
 | Field | Value |
 |---|---|
@@ -14,7 +38,7 @@
 | **License** | OFL |
 | **Status** | Complete |
 
-## How URL Found
+### How URL Found
 
 The repository URL `https://github.com/CatharsisFonts/Cormorant` is documented in METADATA.pb and confirmed through multiple sources:
 
@@ -24,7 +48,7 @@ The repository URL `https://github.com/CatharsisFonts/Cormorant` is documented i
 
 This is a shared upstream repo used by all Cormorant variants (Cormorant, Cormorant Garamond, Cormorant Infant, Cormorant SC, Cormorant Unicase, Cormorant Upright).
 
-## How Commit Determined
+### How Commit Determined
 
 The commit `cc1bfb51ce6568cb3abf9199ab718d543f6fa189` is explicitly referenced in:
 
@@ -36,7 +60,7 @@ This commit is "Merge pull request #67 from m4rc1e/gf-mastering" in the upstream
 
 The Cormorant (base) family was added at v4.000 from cc1bfb5 and has not been updated to the newer commit. The newer commit (6d210fd) added separate per-family config files and variable font builds for Garamond and Infant.
 
-## Config YAML Status
+### Config YAML Status
 
 At commit `cc1bfb51`, the file `sources/build.yaml` exists and contains a valid gftools-builder config:
 ```yaml
@@ -57,7 +81,7 @@ Note: At the newer HEAD commit (`6d210fd`), the config was renamed to `sources/c
 
 No override config.yaml exists in the google/fonts family directory.
 
-## Verification
+### Verification
 
 - **Upstream repo cached**: Yes, at `upstream_repos/fontc_crater_cache/CatharsisFonts/Cormorant/`
 - **Commit exists**: Yes, verified with `git log`
@@ -65,10 +89,10 @@ No override config.yaml exists in the google/fonts family directory.
 - **Font files match**: METADATA.pb maps variable fonts `Cormorant[wght].ttf` and `Cormorant-Italic[wght].ttf` from `fonts/variable/`
 - **Repository accessible**: Yes
 
-## Confidence Level
+### Confidence Level
 
 **HIGH** - All data is explicitly documented in commit messages, PR body, and METADATA.pb. The commit hash is confirmed through multiple independent sources.
 
-## Open Questions
+### Open Questions
 
 None. This family is fully documented. Note that the base Cormorant is still at commit cc1bfb5 (v4.000) while Cormorant Garamond and Cormorant Infant have been updated to 6d210fd (v4.001).

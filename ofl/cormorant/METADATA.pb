@@ -33,7 +33,7 @@ axes {
   max_value: 700.0
 }
 source {
-  repository_url: "https://github.com/CatharsisFonts/Cormorant"
+  repository_url: "https://github.com/googlefonts/Cormorant"
   commit: "cc1bfb51ce6568cb3abf9199ab718d543f6fa189"
   config_yaml: "sources/build.yaml"
   files {

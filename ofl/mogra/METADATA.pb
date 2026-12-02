@@ -19,6 +19,6 @@ subsets: "menu"
 primary_script: "Gujr"
 
 source {
-  repository_url: "https://github.com/lipiraval/Mogra"
+  repository_url: "https://github.com/googlefonts/mogra"
   commit: "048039d237a99cd102ce254615cba9818c75c711"
 }

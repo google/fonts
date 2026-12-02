@@ -31,7 +31,7 @@ axes {
   max_value: 900.0
 }
 source {
-  repository_url: "https://github.com/octaviopardo/REM"
+  repository_url: "https://github.com/googlefonts/REM"
   commit: "b26d584ebdb3d8084355205d22c87e4e99658d56"
   files {
     source_file: "OFL.txt"

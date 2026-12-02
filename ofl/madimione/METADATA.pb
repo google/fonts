@@ -18,7 +18,7 @@ subsets: "math"
 subsets: "menu"
 subsets: "symbols"
 source {
-  repository_url: "https://github.com/TaVaTake/madimi"
+  repository_url: "https://github.com/googlefonts/madimi"
   commit: "b0fedf3bfa1ac17a00bdbcbf06e8fe2aecfa009e"
   files {
     source_file: "OFL.txt"

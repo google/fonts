@@ -18,7 +18,7 @@ subsets: "latin-ext"
 subsets: "menu"
 subsets: "vietnamese"
 source {
-  repository_url: "https://github.com/SorkinType/Denk-One"
+  repository_url: "https://github.com/googlefonts/Denk-One"
   commit: "95da30b8aa7bd5fb3045afb2fe054bf1b2e4e029"
   files {
     source_file: "OFL.txt"

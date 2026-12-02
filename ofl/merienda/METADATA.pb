@@ -22,7 +22,7 @@ axes {
   max_value: 900.0
 }
 source {
-  repository_url: "https://github.com/etunni/merienda"
+  repository_url: "https://github.com/googlefonts/merienda"
   commit: "15f2f36d29595fa3dd6cf068323ef44bc0713b56"
   files {
     source_file: "OFL.txt"

@@ -1,9 +1,33 @@
-# Merienda — Source Metadata Investigation
+# Merienda
+
+**Model**: Claude Opus 5.5
+**Date**: 2026-12-02
+
+**Repo**: https://github.com/googlefonts/merienda
+**Commit**: 15f2f36d29595fa3dd6cf068323ef44bc0713b56
+**Upstream repo**: https://github.com/etunni/merienda
+**Upstream commit**: 15f2f36d29595fa3dd6cf068323ef44bc0713b56
+
+## Initial state
+
+The source block of METADATA.pb named the upstream repository, https://github.com/etunni/merienda, at `15f2f36d2959`.
+
+## Actions taken
+
+https://github.com/etunni/merienda was forked into https://github.com/googlefonts/merienda, the googlefonts repository for this family. The fork holds `15f2f36d2959` on its `master` branch. `repository_url` in METADATA.pb was changed to the fork; the commit, config and file mapping were left unchanged.
+
+## Final state
+
+The source is https://github.com/googlefonts/merienda at `15f2f36d2959`, the same commit as before. The project is developed upstream at https://github.com/etunni/merienda; that repository and commit are recorded here and in the commit message so that later upstream changes can be found and brought into the fork.
+
+## Previous investigation
+
+## Merienda — Source Metadata Investigation
 
 **Model**: Claude Opus 4.6
 **Date**: 2026-03-12
 
-## Repository
+### Repository
 
 - **URL**: https://github.com/etunni/merienda
 - **Default branch**: `master`
@@ -14,7 +38,7 @@
 - **Repo created**: 2013-12-30
 - **Last updated**: 2024-05-22
 
-## Source Files
+### Source Files
 
 - **Primary source**: `sources/Merienda.glyphs` (Glyphs format, ~1.3 MB)
 - **Output fonts**:
@@ -26,14 +50,14 @@
 - **License**: `OFL.txt`
 - **Author info**: `AUTHOR.txt`
 
-## Build System
+### Build System
 
 - **Build tool**: `gftools builder` (via `sources/config.yaml`)
 - **Build file**: no `Makefile` found in repo root
 - **CI**: no `.github/workflows/` directory found in the etunni/merienda repo
 - **STAT table**: explicitly defined in `config.yaml` for `Merienda[wght].ttf` with named instances: Light (300), Regular (400, linkedValue: 700, flags: 2), Medium (500), SemiBold (600), Bold (700), ExtraBold (800), Black (900)
 
-## config.yaml Status
+### config.yaml Status
 
 - **Present**: yes — `sources/config.yaml`
 - **Correctly referenced in METADATA.pb**: yes — `config_yaml: "sources/config.yaml"`
@@ -44,7 +68,7 @@
   - Full STAT table definition with 7 named weight instances
 - **Note**: the config.yaml uses a non-standard indentation (4-space indent at top level) which may indicate it was originally nested inside a larger YAML document and extracted. It is syntactically valid.
 
-## Notes
+### Notes
 
 - Merienda is a Spanish word meaning "afternoon snack." The font was designed by Eduardo Rodríguez Tunni (edu@tipo.net.ar) as a slightly condensed, brush-influenced handwriting face suitable for headlines.
 - Supports `latin`, `latin-ext`, and `vietnamese` subsets; wght axis covers 300–900.

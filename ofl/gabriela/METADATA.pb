@@ -18,7 +18,7 @@ subsets: "latin"
 subsets: "latin-ext"
 subsets: "menu"
 source {
-  repository_url: "https://github.com/etunni/Gabriela"
+  repository_url: "https://github.com/googlefonts/Gabriela"
   commit: "961e4fb89c38cbe8ddcc3c9268c42d94c834d5da"
   files {
     source_file: "OFL.txt"

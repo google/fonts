@@ -19,7 +19,7 @@ subsets: "latin"
 subsets: "latin-ext"
 subsets: "menu"
 source {
-  repository_url: "https://github.com/NaN-xyz/Rubik-Filtered"
+  repository_url: "https://github.com/googlefonts/Rubik-Filtered"
   commit: "bc320bc8232696b7a88109217eee5ca1194aabbb"
   config_yaml: "storm/sources/storm.yaml"
   files {

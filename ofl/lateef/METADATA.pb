@@ -71,7 +71,7 @@ subsets: "latin"
 subsets: "latin-ext"
 subsets: "menu"
 source {
-  repository_url: "https://github.com/silnrsi/font-lateef"
+  repository_url: "https://github.com/googlefonts/font-lateef"
   commit: "d682ea7cc0305b592058255167c83d059aa640fa"
   archive_url: "https://github.com/silnrsi/font-lateef/releases/download/v4.400/Lateef-4.400.zip"
   files {

@@ -1,10 +1,34 @@
-# Marhey — Source Investigation
+# Marhey
+
+**Model**: Claude Opus 5.5
+**Date**: 2026-12-02
+
+**Repo**: https://github.com/googlefonts/Marhey
+**Commit**: 535eeb5a3f4dee825fdaf13d84075b212d969f8d
+**Upstream repo**: https://github.com/namelatype/Marhey
+**Upstream commit**: 535eeb5a3f4dee825fdaf13d84075b212d969f8d
+
+## Initial state
+
+The source block of METADATA.pb named the upstream repository, https://github.com/namelatype/Marhey, at `535eeb5a3f4d`.
+
+## Actions taken
+
+https://github.com/namelatype/Marhey was forked into https://github.com/googlefonts/Marhey, the googlefonts repository for this family. The fork holds `535eeb5a3f4d` on its `main` branch. `repository_url` in METADATA.pb was changed to the fork; the commit, config and file mapping were left unchanged.
+
+## Final state
+
+The source is https://github.com/googlefonts/Marhey at `535eeb5a3f4d`, the same commit as before. The project is developed upstream at https://github.com/namelatype/Marhey; that repository and commit are recorded here and in the commit message so that later upstream changes can be found and brought into the fork.
+
+## Previous investigation
+
+## Marhey — Source Investigation
 
 **Model**: Claude Opus 4.6
 **Date**: 2026-03-03
 **Status**: complete
 
-## METADATA.pb Source Block (current)
+### METADATA.pb Source Block (current)
 
 ```
 source {
@@ -29,7 +53,7 @@ source {
 
 The source block was largely populated during the upstream.yaml-to-METADATA.pb merge (commit `66f91f10f`, 2024-04-03). The `config_yaml` field was added later by the gfonts_agents project (commit `d9ad7cfd4`, 2025-09-18).
 
-## Repository Analysis
+### Repository Analysis
 
 - **Repository**: https://github.com/namelatype/Marhey
 - **Owner**: namelatype (Nur Syamsi / Bustanul Arifin)
@@ -52,11 +76,11 @@ The repository contains:
 
 The repository has not had any new commits since 2022-10-07. Commit `535eeb5` is both HEAD and `origin/main`.
 
-## Onboarding History
+### Onboarding History
 
 The font was onboarded to Google Fonts on **2022-10-07** via **PR #5374** ("Marhey: Version 1.000 added"), authored by **Yanone** (font engineer).
 
-### PR #5374 Timeline
+#### PR #5374 Timeline
 
 The PR body stated the font was taken from commit `e5686e3` in the upstream repo. However, this was the gftools-packager initial hash, and additional work occurred upstream before the PR was merged:
 
@@ -69,7 +93,7 @@ The PR body stated the font was taken from commit `e5686e3` in the upstream repo
 
 The PR was merged at 2022-10-07T15:04:50Z. The final upstream commit `535eeb5` was made on the same day (2022-10-07 20:07:11 +0700 = 13:07 UTC), slightly before the google/fonts PR merge.
 
-### Binary Verification
+#### Binary Verification
 
 The variable font binary in google/fonts (`Marhey[wght].ttf`, 198,704 bytes) was verified against the upstream repo:
 
@@ -81,7 +105,7 @@ The variable font binary in google/fonts (`Marhey[wght].ttf`, 198,704 bytes) was
 
 The SHA256 hash matches exactly at commit `535eeb5`, confirming this is the correct onboarding commit. The gftools-packager hash `e5686e3` was a starting point; Yanone made additional upstream fixes (rearranging weight instances, updating the STAT table, and regenerating binaries) before the google/fonts PR was merged.
 
-### google/fonts Commit History
+#### google/fonts Commit History
 
 | Commit | Date | Description |
 |--------|------|-------------|
@@ -90,7 +114,7 @@ The SHA256 hash matches exactly at commit `535eeb5`, confirming this is the corr
 | `66f91f10f` | 2024-04-03 | "Merge upstream.yaml into METADATA.pb [skip ci]" — Added source block |
 | `d9ad7cfd4` | 2025-09-18 | "sources info for Marhey" — Added config_yaml field |
 
-## Build Configuration
+### Build Configuration
 
 The upstream repo has `source/config.yaml` at the referenced commit:
 
@@ -123,7 +147,7 @@ The config references `Marhey.glyphs` (relative to the `source/` directory), whi
 
 No override config.yaml exists in the google/fonts family directory. The `config_yaml` field in METADATA.pb correctly points to `source/config.yaml` in the upstream repo.
 
-## Findings
+### Findings
 
 1. **Source block is complete and correct**. All fields are properly populated:
    - `repository_url` points to a valid, accessible repository
@@ -140,7 +164,7 @@ No override config.yaml exists in the google/fonts family directory. The `config
 
 5. **No corrections needed**. The existing source block is accurate and complete.
 
-## Recommended Source Block
+### Recommended Source Block
 
 The current source block is correct and complete. No changes needed:
 

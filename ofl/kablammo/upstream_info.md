@@ -1,6 +1,30 @@
-# Investigation: Kablammo
+# Kablammo
 
-## Summary
+**Model**: Claude Opus 5.5
+**Date**: 2026-12-02
+
+**Repo**: https://github.com/googlefonts/kablammo
+**Commit**: cccc120d23cbf65f7f263122407d980a24f65f27
+**Upstream repo**: https://github.com/Vectro-Type-Foundry/kablammo
+**Upstream commit**: cccc120d23cbf65f7f263122407d980a24f65f27
+
+## Initial state
+
+The source block of METADATA.pb named the upstream repository, https://github.com/Vectro-Type-Foundry/kablammo, at `cccc120d23cb`.
+
+## Actions taken
+
+https://github.com/Vectro-Type-Foundry/kablammo was forked into https://github.com/googlefonts/kablammo, the googlefonts repository for this family. The fork holds `cccc120d23cb` on its `main` branch. `repository_url` in METADATA.pb was changed to the fork; the commit, config and file mapping were left unchanged.
+
+## Final state
+
+The source is https://github.com/googlefonts/kablammo at `cccc120d23cb`, the same commit as before. The project is developed upstream at https://github.com/Vectro-Type-Foundry/kablammo; that repository and commit are recorded here and in the commit message so that later upstream changes can be found and brought into the fork.
+
+## Previous investigation
+
+## Investigation: Kablammo
+
+### Summary
 
 | Field | Value |
 |-------|-------|
@@ -13,7 +37,7 @@
 | Status | complete |
 | Confidence | HIGH |
 
-## Source Data (METADATA.pb)
+### Source Data (METADATA.pb)
 
 ```
 source {
@@ -36,7 +60,7 @@ source {
 }
 ```
 
-## Investigation
+### Investigation
 
 The METADATA.pb for Kablammo has a complete source block with `repository_url`, `commit`, `files`, `branch`, and `config_yaml`. The upstream repository is `https://github.com/Vectro-Type-Foundry/kablammo`, a variable font with a `MORF` axis.
 
@@ -58,6 +82,6 @@ The copyright string confirms the repository: "Copyright 2023 The Kablammo Proje
 
 Kablammo also has a minisite at `https://fonts.withgoogle.com/kablammo`.
 
-## Conclusion
+### Conclusion
 
 Kablammo is in a complete state. The METADATA.pb has `repository_url`, `commit`, and `config_yaml` (pointing to `sources/config.yml` in the upstream repo) all correctly set. The config file exists at the referenced commit. No action needed.

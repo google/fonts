@@ -26,7 +26,7 @@ axes {
   max_value: 60.0
 }
 source {
-  repository_url: "https://github.com/Vectro-Type-Foundry/kablammo"
+  repository_url: "https://github.com/googlefonts/kablammo"
   commit: "cccc120d23cbf65f7f263122407d980a24f65f27"
   files {
     source_file: "OFL.txt"

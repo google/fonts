@@ -24,7 +24,7 @@ axes {
   max_value: 800.0
 }
 source {
-  repository_url: "https://github.com/rosettatype/eczar"
+  repository_url: "https://github.com/googlefonts/eczar"
   commit: "f248ec9c0c5e3a9442d22824cc1cba6c713725d5"
   config_yaml: "sources/builder.yaml"
   files {

@@ -46,7 +46,7 @@ registry_default_overrides {
   value: 12.0
 }
 source {
-  repository_url: "https://github.com/etunni/Pathway-Variable-Font"
+  repository_url: "https://github.com/googlefonts/Pathway-Variable-Font"
   commit: "4fa691f3898690d1f485839743ace01c5e6410da"
   files {
     source_file: "OFL.txt"

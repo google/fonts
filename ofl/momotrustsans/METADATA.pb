@@ -22,7 +22,7 @@ axes {
   max_value: 800.0
 }
 source {
-  repository_url: "https://github.com/typeassociates/MomoTrustSans"
+  repository_url: "https://github.com/googlefonts/MomoTrustSans"
   commit: "35a9521152ca14fd2a4300902519a3c00706dd5b"
   config_yaml: "sources/config.yaml"
   files {

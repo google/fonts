@@ -18,7 +18,7 @@ subsets: "math"
 subsets: "menu"
 subsets: "symbols"
 source {
-  repository_url: "https://github.com/scfried/soft-type-micro"
+  repository_url: "https://github.com/googlefonts/soft-type-micro"
   commit: "a5a61b057a6804ea75840f2b9f31cfb339652e58"
   files {
     source_file: "OFL.txt"

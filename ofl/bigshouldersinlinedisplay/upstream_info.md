@@ -1,11 +1,35 @@
 # Big Shoulders Inline Display
 
+**Model**: Claude Opus 5.5
+**Date**: 2026-12-02
+
+**Repo**: https://github.com/googlefonts/big_shoulders
+**Commit**: 41153e6fe01d218e933919a1d08c8e45065bc8fe
+**Upstream repo**: https://github.com/xotypeco/big_shoulders
+**Upstream commit**: 41153e6fe01d218e933919a1d08c8e45065bc8fe
+
+## Initial state
+
+The source block of METADATA.pb named the upstream repository, https://github.com/xotypeco/big_shoulders, at `41153e6fe01d`.
+
+## Actions taken
+
+https://github.com/xotypeco/big_shoulders was forked into https://github.com/googlefonts/big_shoulders, the googlefonts repository for this family. The fork holds `41153e6fe01d` on its `master` branch. `repository_url` in METADATA.pb was changed to the fork; the commit and file mapping were left unchanged.
+
+## Final state
+
+The source is https://github.com/googlefonts/big_shoulders at `41153e6fe01d`, the same commit as before. The project is developed upstream at https://github.com/xotypeco/big_shoulders; that repository and commit are recorded here and in the commit message so that later upstream changes can be found and brought into the fork.
+
+## Previous investigation
+
+## Big Shoulders Inline Display
+
 **Date investigated**: 2026-02-26
 **Status**: needs_correction
 **Designer**: Patric King
 **METADATA.pb path**: `ofl/bigshouldersinlinedisplay/METADATA.pb`
 
-## Source Data
+### Source Data
 
 | Field | Value |
 |-------|-------|
@@ -15,11 +39,11 @@
 | Config YAML | (omitted - override config.yaml in google/fonts) |
 | Branch | `master` |
 
-## How the Repository URL Was Found
+### How the Repository URL Was Found
 
 The repository URL `https://github.com/xotypeco/big_shoulders` was already present in the METADATA.pb `source { repository_url }` field, originally set via the `f7455d788` commit ("Populate source.repository_url"). It matches the copyright string and is shared across all Big Shoulders variants.
 
-## How the Commit Hash Was Identified
+### How the Commit Hash Was Identified
 
 **The current METADATA.pb commit hash `41153e6` is incorrect.** Binary comparison proves the correct commit is `2f924dd1205484c5e0054b1f3955f434224ba72e`.
 
@@ -33,7 +57,7 @@ The font was updated to Version 2.000 via PR #3438 (by vv-monsalve, merged 2021-
 
 The incorrect commit `41153e6` was added to METADATA.pb by our own batch commit `4fd9e2392` ("Add source metadata to 125 METADATA.pb files"), which picked up the commit from the PR body (first packager run) rather than the squashed commit body (second/final packager run).
 
-## How Config YAML Was Resolved
+### How Config YAML Was Resolved
 
 An override `config.yaml` exists in the google/fonts family directory at `ofl/bigshouldersinlinedisplay/config.yaml`. Therefore, the `config_yaml` field is correctly omitted from the METADATA.pb source block. The override was added by Simon Cozens (commit `478e94ec1`, "Add config for parent bigshouldersinlinedisplay too") as part of PR #7786 for the Inline Display SC onboarding.
 
@@ -43,7 +67,7 @@ The override config defines a recipe that:
 3. Renames to "Big Shoulders Inline Display"
 4. Also builds the SC variant with `smcp -> ccmp` remapping
 
-## Verification
+### Verification
 
 - Commit `41153e6` exists in upstream repo: Yes, but is WRONG for this family
 - Commit `2f924dd` exists in upstream repo: Yes, and is CORRECT
@@ -54,16 +78,16 @@ The override config defines a recipe that:
 - Font binary at `2f924dd`: `Big-Shoulders-Inline/fonts/variable/display/BigShouldersInlineDisplay[wght].ttf` exists
 - Override config.yaml in google/fonts: Yes
 
-## Confidence
+### Confidence
 
 **High** (for the corrected commit): Binary blob hash comparison provides definitive proof that `2f924dd` is the correct upstream commit. The squashed commit body in google/fonts also references this commit as the final packager output. The METADATA.pb needs correction from `41153e6` to `2f924dd`.
 
-## Open Questions
+### Open Questions
 
 1. **METADATA.pb needs correction**: The commit hash should be updated from `41153e6fe01d218e933919a1d08c8e45065bc8fe` to `2f924dd1205484c5e0054b1f3955f434224ba72e`. This should be included in a PR to google/fonts. The tracking data in `gfonts_library_sources.json` also needs updating.
 
 
-## Correction (2026-05-28) — override config source path
+### Correction (2026-05-28) — override config source path
 
 **Model**: Claude Opus 4.8
 

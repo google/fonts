@@ -16,7 +16,7 @@ subsets: "latin"
 subsets: "latin-ext"
 subsets: "menu"
 source {
-  repository_url: "https://github.com/etunni/belleza"
+  repository_url: "https://github.com/googlefonts/belleza"
   commit: "af3974fe84e2cfd236455a14d2c708264b692167"
   files {
     source_file: "OFL.txt"

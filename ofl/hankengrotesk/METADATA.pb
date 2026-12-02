@@ -32,7 +32,7 @@ axes {
   max_value: 900.0
 }
 source {
-  repository_url: "https://github.com/marcologous/hanken-grotesk"
+  repository_url: "https://github.com/googlefonts/hanken-grotesk"
   commit: "1ab416e82130b2d3ddb7710abf7ceabf07156a13"
   files {
     source_file: "OFL.txt"

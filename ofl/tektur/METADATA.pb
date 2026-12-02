@@ -31,7 +31,7 @@ axes {
   max_value: 900.0
 }
 source {
-  repository_url: "https://github.com/hyvyys/Tektur"
+  repository_url: "https://github.com/googlefonts/Tektur"
   commit: "0313e9612ed814c7a480fa54c7b295452b966954"
   files {
     source_file: "OFL.txt"

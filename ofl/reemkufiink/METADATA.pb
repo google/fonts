@@ -18,7 +18,7 @@ subsets: "latin-ext"
 subsets: "menu"
 subsets: "vietnamese"
 source {
-  repository_url: "https://github.com/aliftype/reem-kufi"
+  repository_url: "https://github.com/googlefonts/reem-kufi"
   commit: "359f25e571c7d56d6ef48c844c2f641a7a124a4d"
   archive_url: "https://github.com/aliftype/reem-kufi/releases/download/v1.9/ReemKufi-1.9.zip"
   files {

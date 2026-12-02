@@ -30,7 +30,7 @@ axes {
   max_value: 900.0
 }
 source {
-  repository_url: "https://github.com/schibsted/schibsted-grotesk"
+  repository_url: "https://github.com/googlefonts/schibsted-grotesk"
   commit: "d485f61f105e1b3935f4d21dfb4d371359798603"
   files {
     source_file: "OFL.txt"

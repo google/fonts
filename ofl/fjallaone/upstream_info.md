@@ -1,6 +1,30 @@
-# Investigation Report: Fjalla One
+# Fjalla One
 
-## Summary
+**Model**: Claude Opus 5.5
+**Date**: 2026-12-02
+
+**Repo**: https://github.com/googlefonts/FjallaOne
+**Commit**: e5fcc44bb44b8a84debd0cc070bad1360cc91761
+**Upstream repo**: https://github.com/SorkinType/FjallaOne
+**Upstream commit**: e5fcc44bb44b8a84debd0cc070bad1360cc91761
+
+## Initial state
+
+The source block of METADATA.pb named the upstream repository, https://github.com/SorkinType/FjallaOne, at `e5fcc44bb44b`.
+
+## Actions taken
+
+https://github.com/SorkinType/FjallaOne was forked into https://github.com/googlefonts/FjallaOne, the googlefonts repository for this family. The fork holds `e5fcc44bb44b` on its `main` branch. `repository_url` in METADATA.pb was changed to the fork; the commit and file mapping were left unchanged.
+
+## Final state
+
+The source is https://github.com/googlefonts/FjallaOne at `e5fcc44bb44b`, the same commit as before. The project is developed upstream at https://github.com/SorkinType/FjallaOne; that repository and commit are recorded here and in the commit message so that later upstream changes can be found and brought into the fork.
+
+## Previous investigation
+
+## Investigation Report: Fjalla One
+
+### Summary
 
 | Field | Value |
 |-------|-------|
@@ -12,7 +36,7 @@
 | **Status** | complete |
 | **Confidence** | HIGH |
 
-## Upstream Repository
+### Upstream Repository
 
 | Field | Value |
 |-------|-------|
@@ -21,7 +45,7 @@
 | **Branch** | main |
 | **Config** | Override config.yaml in google/fonts |
 
-## Source Block (current METADATA.pb)
+### Source Block (current METADATA.pb)
 
 ```
 source {
@@ -39,9 +63,9 @@ source {
 }
 ```
 
-## Investigation Details
+### Investigation Details
 
-### Repository Verification
+#### Repository Verification
 
 The upstream repository at https://github.com/SorkinType/FjallaOne is valid and accessible. It is cached locally at `upstream_repos/fontc_crater_cache/SorkinType/FjallaOne/`.
 
@@ -50,7 +74,7 @@ The repository contains:
 - **Pre-built binaries**: `fonts/ttf/FjallaOne-Regular.ttf`, `fonts/otf/FjallaOne-Regular.otf`, `fonts/webfonts/FjallaOne-Regular.woff2`
 - **No config.yaml** at the referenced commit (was removed in commit `a3cf507`)
 
-### Commit Hash Verification
+#### Commit Hash Verification
 
 The commit `e5fcc44bb44b8a84debd0cc070bad1360cc91761` is a merge commit dated 2023-03-03 ("Merge pull request #1 from emmamarichal/main"). This commit was explicitly referenced in the google/fonts PR #5980 commit message:
 
@@ -62,7 +86,7 @@ The commit `e5fcc44bb44b8a84debd0cc070bad1360cc91761` is a merge commit dated 20
 
 The binary in google/fonts (`ofl/fjallaone/FjallaOne-Regular.ttf`) has the **identical MD5 and size**, confirming the commit hash is correct.
 
-### Google Fonts History
+#### Google Fonts History
 
 1. **Initial commit** (`90abd17b4`, 2015-03-07): Fjalla One was included in the initial import of the google/fonts repository.
 2. **Version 1.001 update** (`69b4c4ac3`): ttfautohinted and version incremented (via PR #1126).
@@ -70,7 +94,7 @@ The binary in google/fonts (`ofl/fjallaone/FjallaOne-Regular.ttf`) has the **ide
 4. **Override config.yaml** (`3b645f8db`, 2025-03-10): Auto-generated override config.yaml added to google/fonts.
 5. **Source info** (`79a8f4ea6` / `b70efca9b`, 2025-11-10): Source metadata enrichment commits.
 
-### Config.yaml Status
+#### Config.yaml Status
 
 The upstream repository originally had a `config.yaml` at `sources/config.yaml` (added in commit `51a4cb8`), but it was **removed** in commit `a3cf507` ("removed useless config.yaml + added caret for ligatures"). The original config was:
 
@@ -94,7 +118,7 @@ sources:
 
 This override correctly references the Glyphs source file at the upstream repo root-relative path. Since the override exists locally, the `config_yaml` field is correctly omitted from the METADATA.pb `source {}` block.
 
-### Post-Reference Upstream Changes
+#### Post-Reference Upstream Changes
 
 Three commits exist after the referenced commit `e5fcc44`:
 
@@ -106,6 +130,6 @@ Three commits exist after the referenced commit `e5fcc44`:
 
 These changes modify `sources/FjallaOne.glyphs` (5,143 insertions, 4,349 deletions) and would need a separate review and QA process before being incorporated into Google Fonts.
 
-## Conclusion
+### Conclusion
 
 Fjalla One has a **complete** source block in METADATA.pb with a verified repository URL, correct commit hash (binary-verified), and a working override config.yaml in google/fonts. No changes needed.

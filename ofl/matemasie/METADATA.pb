@@ -16,7 +16,7 @@ subsets: "latin"
 subsets: "latin-ext"
 subsets: "menu"
 source {
-  repository_url: "https://github.com/YADAMSS/Matemasie-Font"
+  repository_url: "https://github.com/googlefonts/Matemasie-Font"
   commit: "a6dbde5f9eb448066e8c751ee4c5b4146a7fbc99"
   files {
     source_file: "OFL.txt"

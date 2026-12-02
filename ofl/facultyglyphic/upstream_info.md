@@ -1,6 +1,30 @@
-# Investigation Report: Faculty Glyphic
+# Faculty Glyphic
 
-## Summary
+**Model**: Claude Opus 5.5
+**Date**: 2026-12-02
+
+**Repo**: https://github.com/googlefonts/FacultyGlyphic
+**Commit**: 0f609bebfae8490a140feebfd3faacf3dfa87d62
+**Upstream repo**: https://github.com/DylanYoungKoto/FacultyGlyphic
+**Upstream commit**: 0f609bebfae8490a140feebfd3faacf3dfa87d62
+
+## Initial state
+
+The source block of METADATA.pb named the upstream repository, https://github.com/DylanYoungKoto/FacultyGlyphic, at `0f609bebfae8`.
+
+## Actions taken
+
+https://github.com/DylanYoungKoto/FacultyGlyphic was forked into https://github.com/googlefonts/FacultyGlyphic, the googlefonts repository for this family. The fork holds `0f609bebfae8` on its `main` branch. `repository_url` in METADATA.pb was changed to the fork; the commit, config and file mapping were left unchanged.
+
+## Final state
+
+The source is https://github.com/googlefonts/FacultyGlyphic at `0f609bebfae8`, the same commit as before. The project is developed upstream at https://github.com/DylanYoungKoto/FacultyGlyphic; that repository and commit are recorded here and in the commit message so that later upstream changes can be found and brought into the fork.
+
+## Previous investigation
+
+## Investigation Report: Faculty Glyphic
+
+### Summary
 
 | Field | Value |
 |---|---|
@@ -14,7 +38,7 @@
 | **Status** | complete |
 | **Confidence** | HIGH |
 
-## METADATA.pb Source Block (current)
+### METADATA.pb Source Block (current)
 
 ```
 source {
@@ -33,9 +57,9 @@ source {
 }
 ```
 
-## Investigation Details
+### Investigation Details
 
-### Upstream Repository
+#### Upstream Repository
 
 - **URL**: https://github.com/DylanYoungKoto/FacultyGlyphic
 - **Owner**: DylanYoungKoto (Dylan Young)
@@ -44,7 +68,7 @@ source {
 - **Default branch**: main
 - **Status**: Active, accessible
 
-### Repository Structure (at commit `0f609be`)
+#### Repository Structure (at commit `0f609be`)
 
 ```
 AUTHORS.txt
@@ -70,7 +94,7 @@ sources/
     order.plist
 ```
 
-### config.yaml Contents
+#### config.yaml Contents
 
 ```yaml
     sources:
@@ -81,7 +105,7 @@ sources/
 
 The config.yaml is present in the upstream repo at `sources/config.yaml`, as referenced in METADATA.pb.
 
-### Commit History in google/fonts
+#### Commit History in google/fonts
 
 1. **`007f15f3`** (2024-10-17) by Emma Marichal: "Faculty Glyphic: Version 1.003; ttfautohint (v1.8.4.7-5d5b) added"
    - Initial onboarding, merged via PR #8344 on 2024-10-18
@@ -100,7 +124,7 @@ The config.yaml is present in the upstream repo at `sources/config.yaml`, as ref
 5. **`19cdcec5`** (2025-03-31) by Felipe Sanches: "[Batch 1/4] port info from fontc_crater targets list"
    - Updated commit hash from `217893d` to `0f609be` and added `config_yaml: "sources/config.yaml"`
 
-### Commit Hash Analysis
+#### Commit Hash Analysis
 
 The current METADATA.pb references commit `0f609be` ("Update README.md", 2024-10-29), which is the latest commit on the upstream main branch. This commit only modified `README.md` -- no source files or config.yaml were changed. The font sources are identical between:
 
@@ -109,18 +133,18 @@ The current METADATA.pb references commit `0f609be` ("Update README.md", 2024-10
 
 The difference is a single README.md edit. Using the HEAD commit is acceptable since the binary font files and build sources are unchanged.
 
-### Binary File Verification
+#### Binary File Verification
 
 The TTF file in google/fonts matches the upstream repo exactly:
 - **SHA-256**: `27010aebf4430da073b75b8877bc3d3e35bd24d2e4f9403d34418abe94c3d31f`
 - Both `ofl/facultyglyphic/FacultyGlyphic-Regular.ttf` and `fonts/ttf/FacultyGlyphic-Regular.ttf` in upstream produce identical hashes.
 
-### Upstream Repository Notes
+#### Upstream Repository Notes
 
 - The local clone at `upstream_repos/fontc_crater_cache/DylanYoungKoto/FacultyGlyphic` is a **shallow clone** (depth 1), which is why only the HEAD commit (`0f609be`) is visible locally. The full history (30+ commits) is available via the GitHub API.
 - The upstream repo was created by Dylan Young on 2024-08-09. Emma Marichal (emmamarichal) contributed fixes and handled the Google Fonts onboarding via PRs #1, #2, and #4 to the upstream repo.
 - The font is a single-weight Regular, sourced from a `.glyphspackage` file.
 
-## Conclusion
+### Conclusion
 
 The source metadata for Faculty Glyphic is **complete and correct**. The repository URL, commit hash, branch, and config_yaml path are all valid and verified. The binary font file in google/fonts matches the upstream repo. No changes are needed.

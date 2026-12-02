@@ -16,7 +16,7 @@ subsets: "latin"
 subsets: "latin-ext"
 subsets: "menu"
 source {
-  repository_url: "https://github.com/AlistairMcCready/Special-Gothic"
+  repository_url: "https://github.com/googlefonts/Special-Gothic"
   commit: "805adb65b7262a7abf1c37877ff657111bfcf864"
   files {
     source_file: "OFL.txt"

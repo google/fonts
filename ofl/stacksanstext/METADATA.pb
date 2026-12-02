@@ -21,7 +21,7 @@ axes {
   max_value: 700.0
 }
 source {
-  repository_url: "https://github.com/DylanYoungKoto/Stack-Sans"
+  repository_url: "https://github.com/googlefonts/Stack-Sans"
   commit: "4b62a2ddf8c2ff3bb1c31bfe97c8fa3aab26a0cd"
   config_yaml: "sources/config-text.yaml"
   files {

@@ -17,7 +17,7 @@ subsets: "latin"
 subsets: "latin-ext"
 subsets: "menu"
 source {
-  repository_url: "https://github.com/JAMO-TYPEFACE/Gasoek"
+  repository_url: "https://github.com/googlefonts/Gasoek"
   commit: "f6b875c95ad933c5f937c2494ae2337f5aef2694"
   files {
     source_file: "OFL.txt"

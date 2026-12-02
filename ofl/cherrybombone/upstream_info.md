@@ -1,6 +1,30 @@
-# Cherry Bomb One - Investigation Report
+# Cherry Bomb One
 
-## Source Data
+**Model**: Claude Opus 5.5
+**Date**: 2026-12-02
+
+**Repo**: https://github.com/googlefonts/CherryBomb
+**Commit**: 9171b63b087c39b1d769287287f38582a57911eb
+**Upstream repo**: https://github.com/satsuyako/CherryBomb
+**Upstream commit**: 9171b63b087c39b1d769287287f38582a57911eb
+
+## Initial state
+
+The source block of METADATA.pb named the upstream repository, https://github.com/satsuyako/CherryBomb, at `9171b63b087c`.
+
+## Actions taken
+
+https://github.com/satsuyako/CherryBomb was forked into https://github.com/googlefonts/CherryBomb, the googlefonts repository for this family. The fork holds `9171b63b087c` on its `ver3.00` branch. `repository_url` in METADATA.pb was changed to the fork; the commit and file mapping were left unchanged.
+
+## Final state
+
+The source is https://github.com/googlefonts/CherryBomb at `9171b63b087c`, the same commit as before. The project is developed upstream at https://github.com/satsuyako/CherryBomb; that repository and commit are recorded here and in the commit message so that later upstream changes can be found and brought into the fork.
+
+## Previous investigation
+
+## Cherry Bomb One - Investigation Report
+
+### Source Data
 
 | Field | Value |
 |---|---|
@@ -15,7 +39,7 @@
 | **Config YAML** | Override in google/fonts |
 | **Status** | complete |
 
-## How URL Found
+### How URL Found
 
 The repository URL `https://github.com/satsuyako/CherryBomb` is documented in the METADATA.pb source block and confirmed by multiple PRs:
 
@@ -24,7 +48,7 @@ The repository URL `https://github.com/satsuyako/CherryBomb` is documented in th
 
 The copyright notice also references this URL: "Copyright 2019 The Cherry Bomb Project Authors (https://github.com/satsuyako/CherryBomb)"
 
-## How Commit Determined
+### How Commit Determined
 
 The commit hash `9171b63b087c39b1d769287287f38582a57911eb` is explicitly documented in:
 1. The METADATA.pb source block
@@ -38,12 +62,12 @@ This commit is a merge commit on the `ver3.00` branch: "Merge pull request #12 f
 
 These post-onboarding commits would need separate review before incorporation.
 
-### Onboarding History
+#### Onboarding History
 
 1. **v4.000** (PR #2881, 2021-01-18): Initial onboarding from commit `9f7cce81aa78b3b13eceb86ec6282f23651350a2`
 2. **v4.100** (PR #2983, 2021-02-11): Update from commit `9171b63b087c39b1d769287287f38582a57911eb` (current recorded commit)
 
-## Config YAML Status
+### Config YAML Status
 
 **Override config.yaml exists in google/fonts.** The file at `google/fonts/ofl/cherrybombone/config.yaml` contains:
 
@@ -59,7 +83,7 @@ Since an override config.yaml exists in the google/fonts family directory, the `
 
 The source file `sources/CherryBomb.glyphs` exists in the upstream repo at the recorded commit.
 
-## Verification
+### Verification
 
 - **Repository URL**: Verified - cloned at `upstream_repos/fontc_crater_cache/satsuyako/CherryBomb/`, remote matches
 - **Commit hash**: Verified - exists in repo on `ver3.00` branch, confirmed by PR #2983 and commit message
@@ -68,10 +92,10 @@ The source file `sources/CherryBomb.glyphs` exists in the upstream repo at the r
 - **Source files**: Verified - `sources/CherryBomb.glyphs` exists in upstream
 - **METADATA.pb source block**: Complete with repository_url, commit, branch, and file mappings (config_yaml correctly omitted due to override)
 
-## Confidence Level
+### Confidence Level
 
 **HIGH** across all fields. Everything is explicitly documented in PRs, commit messages, and METADATA.pb. The override config.yaml correctly addresses the lack of a config file in the upstream repo.
 
-## Open Questions
+### Open Questions
 
 - None. This family is fully documented and verified. Note that 3 commits exist after the recorded onboarding commit on the `ver3.00` branch, which would need review before any future update.

@@ -36,7 +36,7 @@ axes {
   max_value: 900.0
 }
 source {
-  repository_url: "https://github.com/Omnibus-Type/Saira"
+  repository_url: "https://github.com/googlefonts/Saira"
   commit: "1916f2a575479b626238d9842126e63aa208eebf"
   config_yaml: "Saira/sources/config.yaml"
   files {

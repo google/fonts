@@ -117,7 +117,7 @@ subsets: "menu"
 subsets: "thai"
 subsets: "vietnamese"
 source {
-  repository_url: "https://github.com/cadsondemak/Bai-Jamjuree"
+  repository_url: "https://github.com/googlefonts/Bai-Jamjuree"
   commit: "e35cafdf694905d1ac0f27afc587c0e972be1260"
 }
 primary_script: "Thai"

@@ -1,15 +1,39 @@
-# Investigation Report: Grandstander
+# Grandstander
+
+**Model**: Claude Opus 5.5
+**Date**: 2026-12-02
+
+**Repo**: https://github.com/googlefonts/Grandstander
+**Commit**: 33c288495d8ac7bc0b29a9f35801de1df7e6d010
+**Upstream repo**: https://github.com/Etcetera-Type-Co/Grandstander
+**Upstream commit**: 33c288495d8ac7bc0b29a9f35801de1df7e6d010
+
+## Initial state
+
+The source block of METADATA.pb named the upstream repository, https://github.com/Etcetera-Type-Co/Grandstander, at `33c288495d8a`.
+
+## Actions taken
+
+https://github.com/Etcetera-Type-Co/Grandstander was forked into https://github.com/googlefonts/Grandstander, the googlefonts repository for this family. The fork holds `33c288495d8a` on its `master` branch. `repository_url` in METADATA.pb was changed to the fork; the commit and file mapping were left unchanged.
+
+## Final state
+
+The source is https://github.com/googlefonts/Grandstander at `33c288495d8a`, the same commit as before. The project is developed upstream at https://github.com/Etcetera-Type-Co/Grandstander; that repository and commit are recorded here and in the commit message so that later upstream changes can be found and brought into the fork.
+
+## Previous investigation
+
+## Investigation Report: Grandstander
 
 **Model**: Claude Opus 4.7 (1M context)
 **Date**: 2026-04-24
 
-## Summary
+### Summary
 
 Grandstander is a variable display/handwriting font (weight axis 100-900, normal + italic) designed by Tyler Finck and ETC (Etcetera Type Company), added to Google Fonts on 2020-07-24. The upstream repository is `Etcetera-Type-Co/Grandstander`.
 
 The family was flagged by fontc_crater's `failed_repos.json` with reason "no config file was found": the `config_yaml: "Sources/config.yaml"` field in METADATA.pb pointed to a file that does not exist at the pinned onboarding commit `33c28849` (the upstream `Sources/config.yaml` was committed later, at HEAD `0bf9e31` in 2023). Because CLAUDE.md requires preserving the onboarding commit hash rather than bumping to a later rev, the override path was taken: a local `config.yaml` was added in `ofl/grandstander/` and the now-redundant `config_yaml` field was removed from METADATA.pb. `google-fonts-sources` auto-detects the override, so crater will pick it up on the next `targets.json` regeneration.
 
-## Key Findings
+### Key Findings
 
 | Field              | Value                                              |
 |--------------------|----------------------------------------------------|
@@ -23,9 +47,9 @@ The family was flagged by fontc_crater's `failed_repos.json` with reason "no con
 | Status             | complete                                           |
 | Confidence         | HIGH                                               |
 
-## Investigation Details
+### Investigation Details
 
-### METADATA.pb Analysis
+#### METADATA.pb Analysis
 
 The current METADATA.pb source block:
 ```
@@ -36,7 +60,7 @@ source {
 }
 ```
 
-### Git History in google/fonts
+#### Git History in google/fonts
 
 Key commits for this family:
 
@@ -57,7 +81,7 @@ Key commits for this family:
 
 5. `7190093b1` (2025-05-22) - Fixed config_yaml capitalization to `Sources/config.yaml`
 
-### Upstream Repository
+#### Upstream Repository
 
 Cached at `fontc_crater_cache/Etcetera-Type-Co/Grandstander/` (shallow clone, depth 1).
 
@@ -75,7 +99,7 @@ Source structure:
 
 Config.yaml (at HEAD) specifies two sources, axis order [wght, ital], and builds static, variable, TTF, OTF, and webfont outputs with full STAT table configuration.
 
-### Commit Hash Discrepancy
+#### Commit Hash Discrepancy
 
 This is a clear case of commit mismatch:
 
@@ -97,17 +121,17 @@ This is a clear case of commit mismatch:
 
 The correct onboarding commit is `33c288495d8ac7bc0b29a9f35801de1df7e6d010` as stated in the original PR #2575 commit message.
 
-### Config.yaml at Onboarding Time
+#### Config.yaml at Onboarding Time
 
 Direct inspection of the upstream repo at `33c28849` (via `raw.githubusercontent.com`) confirms that **no `Sources/config.yaml` existed at the onboarding commit**. The directory at that rev contains `Grandstander.glyphs`, `Grandstander-Italic.glyphs`, a `build.sh` shell script (which drives `fontmake` directly, without a gftools-builder config), a `.DS_Store`, and a `legacy-2axes/` subfolder with an older two-axis build. The upstream `Sources/config.yaml` was introduced later, at or before `0bf9e31d` (2023). This is why crater's `failed_repos.json` reports the family as "no config file was found" when `config_yaml: "Sources/config.yaml"` is declared in METADATA.pb against this rev.
 
-## Historical Correction (Feb 2026, PR #10356)
+### Historical Correction (Feb 2026, PR #10356)
 
 Commit `994ed196` replaced the incorrect METADATA.pb `commit` field (`0bf9e31`, 2023 HEAD) with the correct onboarding commit (`33c28849`, 2020-07-27). The font binaries in google/fonts were built from `33c28849` and had never been updated, so the recorded commit now matches the shipped binaries.
 
 However, that change retained `config_yaml: "Sources/config.yaml"`, a path that does not exist at `33c28849` — the upstream `Sources/config.yaml` was added later, in 2023. Setting a config_yaml that cannot be resolved at the pinned rev blocks fontc_crater, which reports the family in `failed_repos.json`.
 
-## Action Taken
+### Action Taken
 
 Applied the override path per CLAUDE.md's "Override config.yaml (STRICT)" policy:
 
@@ -129,12 +153,12 @@ source {
 }
 ```
 
-## Why Not Bump to HEAD (`0bf9e31d`)
+### Why Not Bump to HEAD (`0bf9e31d`)
 
 Alternative considered and rejected: change the commit to `0bf9e31d` (2023 upstream HEAD, where `Sources/config.yaml` exists natively — no override needed, picks up upstream's sharp stylistic alternates and expanded character set).
 
 The binaries currently shipped in `ofl/grandstander/` (≈183 KB and ≈185 KB) were built from `33c28849`; upstream's own binaries at `0bf9e31d` are ~8 KB larger per file because of the added content. Bumping the commit without also re-onboarding the binaries would leave the recorded commit out of sync with what is actually shipped, defeating the commit-hash field's purpose. A proper version bump — regenerate binaries via gftools-packager at `0bf9e31d`, QA, designer sign-off — is a separate PR.
 
-## Confidence
+### Confidence
 
 **HIGH** — The onboarding commit is preserved and matches the shipped binaries. The override's sources point only at files that exist at that commit. STAT values were taken from upstream's later config but verified against the actual instance lineup in the 2020 `.glyphs` files (9 weights, identical names and `interpolationWeight` values in both the roman and italic files), so the STAT is consistent with what gftools-builder will produce from those sources. Upstream improvements after 2020 (stylistic alternates, expanded character set) remain un-onboarded and would require a separate version-bump PR.

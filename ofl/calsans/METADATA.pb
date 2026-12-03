@@ -7,7 +7,7 @@ fonts {
   name: "Cal Sans"
   style: "normal"
   weight: 400
-  filename: "CalSans[GEOM,SHRP,YTAS,opsz,wght].ttf"
+  filename: "CalSans[GEOM,SHRP,opsz,wght].ttf"
   post_script_name: "CalSans-Regular"
   full_name: "Cal Sans Regular"
   copyright: "Copyright 2021 The Cal Sans Project Authors (https://github.com/calcom/sans)"
@@ -16,7 +16,7 @@ fonts {
   name: "Cal Sans"
   style: "italic"
   weight: 400
-  filename: "CalSans-Italic[GEOM,SHRP,YTAS,opsz,wght].ttf"
+  filename: "CalSans-Italic[GEOM,SHRP,opsz,wght].ttf"
   post_script_name: "CalSans-Italic"
   full_name: "Cal Sans Italic"
   copyright: "Copyright 2021 The Cal Sans Project Authors (https://github.com/calcom/sans)"
@@ -67,11 +67,11 @@ source {
   }
   files {
     source_file: "fonts/calsans-google-fonts/variable/CalSans[GEOM,SHRP,YTAS,opsz,wght].ttf"
-    dest_file: "CalSans[GEOM,SHRP,YTAS,opsz,wght].ttf"
+    dest_file: "CalSans[GEOM,SHRP,opsz,wght].ttf"
   }
   files {
     source_file: "fonts/calsans-google-fonts/variable/CalSans-Italic[GEOM,SHRP,YTAS,opsz,wght].ttf"
-    dest_file: "CalSans-Italic[GEOM,SHRP,YTAS,opsz,wght].ttf"
+    dest_file: "CalSans-Italic[GEOM,SHRP,opsz,wght].ttf"
   }
   branch: "main"
 }

@@ -1,6 +1,30 @@
-# Investigation: Julee
+# Julee
 
-## Summary
+**Model**: Claude Opus 5.5
+**Date**: 2026-12-02
+
+**Repo**: https://github.com/googlefonts/julee
+**Commit**: 9a2efe6783e9ea590cee62c8aec51670a3dec51d
+**Upstream repo**: https://github.com/etunni/julee
+**Upstream commit**: 9a2efe6783e9ea590cee62c8aec51670a3dec51d
+
+## Initial state
+
+The source block of METADATA.pb named the upstream repository, https://github.com/etunni/julee, at `9a2efe6783e9`.
+
+## Actions taken
+
+https://github.com/etunni/julee was forked into https://github.com/googlefonts/julee, the googlefonts repository for this family. The fork holds `9a2efe6783e9` on its `master` branch. `repository_url` in METADATA.pb was changed to the fork; the commit and file mapping were left unchanged.
+
+## Final state
+
+The source is https://github.com/googlefonts/julee at `9a2efe6783e9`, the same commit as before. The project is developed upstream at https://github.com/etunni/julee; that repository and commit are recorded here and in the commit message so that later upstream changes can be found and brought into the fork.
+
+## Previous investigation
+
+## Investigation: Julee
+
+### Summary
 
 | Field | Value |
 |-------|-------|
@@ -13,7 +37,7 @@
 | Status | complete |
 | Confidence | HIGH |
 
-## Source Data (METADATA.pb)
+### Source Data (METADATA.pb)
 
 ```
 source {
@@ -31,7 +55,7 @@ source {
 }
 ```
 
-## Investigation
+### Investigation
 
 The METADATA.pb for Julee has a complete source block with `repository_url` and `commit` hash. The upstream repository is `https://github.com/etunni/julee`, maintained by Julián Tunni.
 
@@ -55,6 +79,6 @@ This override correctly references `sources/Julee.glyphs` which exists at the re
 
 Recent git history for the julee repo shows the last commit is `9a2efe6` ("Update CONTRIBUTORS.txt"), confirming no further changes were made upstream after the recorded commit.
 
-## Conclusion
+### Conclusion
 
 Julee is in a complete state. The METADATA.pb has `repository_url` and `commit`, and a valid override `config.yaml` exists in google/fonts referencing the correct source file (`sources/Julee.glyphs`) at the referenced commit. No action needed.

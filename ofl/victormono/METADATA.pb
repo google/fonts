@@ -35,7 +35,7 @@ axes {
   max_value: 700.0
 }
 source {
-  repository_url: "https://github.com/rubjo/victor-mono-font"
+  repository_url: "https://github.com/googlefonts/victor-mono-font"
   commit: "8c00076e5afe53f3707db3ec0865b93f6d464b04"
   archive_url: "https://github.com/rubjo/victor-mono-font/releases/download/v1.561/victor-mono-font-fonts.zip"
   files {

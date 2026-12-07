@@ -1,10 +1,34 @@
-# Mate SC — Source Investigation
+# Mate SC
+
+**Model**: Claude Opus 5.5
+**Date**: 2026-12-02
+
+**Repo**: https://github.com/googlefonts/mate
+**Commit**: 2ea8febc952610379af663b1651411493d34beea
+**Upstream repo**: https://github.com/etunni/mate
+**Upstream commit**: 2ea8febc952610379af663b1651411493d34beea
+
+## Initial state
+
+The source block of METADATA.pb named the upstream repository, https://github.com/etunni/mate, at `2ea8febc9526`.
+
+## Actions taken
+
+https://github.com/etunni/mate was forked into https://github.com/googlefonts/mate, the googlefonts repository for this family. The fork holds `2ea8febc9526` on its `master` branch. `repository_url` in METADATA.pb was changed to the fork; the commit, config and file mapping were left unchanged.
+
+## Final state
+
+The source is https://github.com/googlefonts/mate at `2ea8febc9526`, the same commit as before. The project is developed upstream at https://github.com/etunni/mate; that repository and commit are recorded here and in the commit message so that later upstream changes can be found and brought into the fork.
+
+## Previous investigation
+
+## Mate SC — Source Investigation
 
 **Model**: Claude Opus 4.6
 **Date**: 2026-03-03
 **Status**: complete
 
-## METADATA.pb Source Block (current)
+### METADATA.pb Source Block (current)
 
 ```
 source {
@@ -25,7 +49,7 @@ source {
 
 The source block was already fully populated. The `repository_url` and `commit` fields were added by the gftools-packager commit (dbbe08276, 2023-02-24). The `config_yaml` field was added later by commit 53995c52a (2025-03-25). The `branch` field was removed in that same commit but subsequently restored by commit f19b6da7d.
 
-## Repository Analysis
+### Repository Analysis
 
 - **Repository**: https://github.com/etunni/mate
 - **Owner**: Eduardo Rodriguez Tunni (etunni)
@@ -35,7 +59,7 @@ The source block was already fully populated. The `repository_url` and `commit` 
 
 The repository was set up by merging PR #1, submitted by Emma Marichal, which added the complete Mate family sources (Mate, Mate Italic, and Mate SC) along with compiled font files, config files, and documentation.
 
-### Source files
+#### Source files
 
 - `sources/MateSC.glyphs` — Glyphs source for Mate SC (familyName: "Mate SC", dated 2023-02-22)
 - `sources/Mate.glyphs` — Glyphs source for Mate Regular
@@ -43,13 +67,13 @@ The repository was set up by merging PR #1, submitted by Emma Marichal, which ad
 - `sources/matesc.yaml` — gftools-builder config for Mate SC
 - `sources/mate.yaml` — gftools-builder config for Mate (Regular + Italic)
 
-### Compiled fonts in upstream
+#### Compiled fonts in upstream
 
 - `fonts/matesc/ttf/MateSC-Regular.ttf` — Pre-compiled TTF
 - `fonts/matesc/otf/MateSC-Regular.otf`
 - `fonts/matesc/webfonts/MateSC-Regular.woff2`
 
-## Onboarding History
+### Onboarding History
 
 1. **Initial onboarding** (2015-03-07): Mate SC was first added to Google Fonts in the initial commit (90abd17b4). No upstream repo existed at that time.
 
@@ -61,7 +85,7 @@ The repository was set up by merging PR #1, submitted by Emma Marichal, which ad
 
 4. **Binary verification**: The `MateSC-Regular.ttf` in google/fonts has an identical SHA-256 hash (`7aa5db42e899619bf2ecac412fc5668a3ea5d5cdc0af05cf95656c10fdfb50a0`) to the file at `fonts/matesc/ttf/MateSC-Regular.ttf` in the upstream repo at the referenced commit. This confirms the commit hash is correct.
 
-## Build Configuration
+### Build Configuration
 
 The upstream repo contains `sources/matesc.yaml` at the referenced commit:
 
@@ -75,7 +99,7 @@ This is a valid gftools-builder configuration. The source path (`MateSC.glyphs`)
 
 The `config_yaml` field in METADATA.pb correctly points to `sources/matesc.yaml`.
 
-## Findings
+### Findings
 
 - **Source block is complete and correct.** All fields (repository_url, commit, config_yaml, files, branch) are populated with accurate values.
 - **Commit hash verified.** The upstream repo has only one commit, which is exactly the one referenced in METADATA.pb. The binary font file in google/fonts matches the one in the upstream repo byte-for-byte.
@@ -84,7 +108,7 @@ The `config_yaml` field in METADATA.pb correctly points to `sources/matesc.yaml`
 
 Note: Mate SC shares the upstream repository (etunni/mate) with the "Mate" family, which has its own separate config at `sources/mate.yaml`.
 
-## Recommended Source Block
+### Recommended Source Block
 
 The current source block is correct. No changes are needed.
 

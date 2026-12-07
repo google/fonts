@@ -31,7 +31,7 @@ axes {
   max_value: 700.0
 }
 source {
-  repository_url: "https://github.com/sovichet/kantumruy-pro"
+  repository_url: "https://github.com/googlefonts/kantumruy-pro"
   commit: "dfca20df61b64efa148539a0103e52189aca78bc"
   files {
     source_file: "OFL.txt"

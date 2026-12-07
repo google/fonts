@@ -55,7 +55,7 @@ subsets: "latin-ext"
 subsets: "menu"
 subsets: "vietnamese"
 source {
-  repository_url: "https://github.com/CatharsisFonts/Cormorant"
+  repository_url: "https://github.com/googlefonts/Cormorant"
   commit: "cc1bfb51ce6568cb3abf9199ab718d543f6fa189"
   config_yaml: "sources/build.yaml"
   files {

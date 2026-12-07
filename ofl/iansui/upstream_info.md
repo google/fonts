@@ -1,10 +1,34 @@
-# Investigation Report: Iansui
+# Iansui
 
-## Summary
+**Model**: Claude Opus 5.5
+**Date**: 2026-12-02
+
+**Repo**: https://github.com/googlefonts/iansui
+**Commit**: a66e7fe5bc492b358d8dc916f359157133a1d23c
+**Upstream repo**: https://github.com/ButTaiwan/iansui
+**Upstream commit**: a66e7fe5bc492b358d8dc916f359157133a1d23c
+
+## Initial state
+
+The source block of METADATA.pb named the upstream repository, https://github.com/ButTaiwan/iansui, at `a66e7fe5bc49`.
+
+## Actions taken
+
+https://github.com/ButTaiwan/iansui was forked into https://github.com/googlefonts/iansui, the googlefonts repository for this family. The fork holds `a66e7fe5bc49` on its `main` branch. `repository_url` in METADATA.pb was changed to the fork; the commit, config and file mapping were left unchanged.
+
+## Final state
+
+The source is https://github.com/googlefonts/iansui at `a66e7fe5bc49`, the same commit as before. The project is developed upstream at https://github.com/ButTaiwan/iansui; that repository and commit are recorded here and in the commit message so that later upstream changes can be found and brought into the fork.
+
+## Previous investigation
+
+## Investigation Report: Iansui
+
+### Summary
 
 Iansui is a Traditional Chinese handwriting font designed by But Ko. It was originally added to Google Fonts on 2024-11-25 at version 1.003, and has been updated multiple times since. The METADATA.pb has a complete source block with repository URL, commit hash, and config_yaml path. The current source block references commit `a66e7fe5b` (v1.011), which is a more recent version than the original onboarding commit.
 
-## Key Findings
+### Key Findings
 
 | Field | Value | Status |
 |-------|-------|--------|
@@ -16,9 +40,9 @@ Iansui is a Traditional Chinese handwriting font designed by But Ko. It was orig
 | **Status** | **complete** | -- |
 | **Confidence** | HIGH | -- |
 
-## Investigation Details
+### Investigation Details
 
-### METADATA.pb Analysis
+#### METADATA.pb Analysis
 
 The METADATA.pb at `ofl/iansui/METADATA.pb` contains a complete source block:
 
@@ -30,7 +54,7 @@ source {
 }
 ```
 
-### Git History in google/fonts
+#### Git History in google/fonts
 
 The font has a rich history in google/fonts:
 
@@ -45,7 +69,7 @@ The font has a rich history in google/fonts:
 9. `8df4a8215`, `ef006da2c`, `c2ab770a6` - METADATA.pb updates (localized name changes).
 10. `d4e9f646b` (2025-05-14) - "removed localised family names" - Most recent change.
 
-### Upstream Repository Verification
+#### Upstream Repository Verification
 
 The upstream repository at https://github.com/ButTaiwan/iansui is cached at `upstream_repos/fontc_crater_cache/ButTaiwan/iansui/`.
 
@@ -58,7 +82,7 @@ The upstream repository at https://github.com/ButTaiwan/iansui is cached at `ups
 
 The current commit `a66e7fe5b` represents the v1.011 release, which aligns with the font updates pushed to google/fonts in early 2025.
 
-### Config Verification
+#### Config Verification
 
 The config file at `sources/config.yaml` exists at the referenced commit `a66e7fe5b`:
 
@@ -83,7 +107,7 @@ buildWebfont: False
 removeOutlineOverlaps: False
 ```
 
-### Source Files
+#### Source Files
 
 The current sources directory contains:
 - `Iansui-build.glyphspackage` - Build-ready source
@@ -92,7 +116,7 @@ The current sources directory contains:
 - `gen-iansui-build.py` - Build generation script
 - `build-1757988489158208617.ninja` - Ninja build file
 
-## Conclusion
+### Conclusion
 
 **Status: complete**
 

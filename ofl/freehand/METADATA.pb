@@ -16,7 +16,7 @@ subsets: "khmer"
 subsets: "latin"
 subsets: "menu"
 source {
-  repository_url: "https://github.com/danhhong/Freehand"
+  repository_url: "https://github.com/googlefonts/Freehand"
   commit: "43c90b514cfa24587b118a4819d975459e1d7d6d"
   config_yaml: "Source/builder.yaml"
   files {

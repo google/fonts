@@ -16,7 +16,7 @@ subsets: "menu"
 subsets: "latin"
 subsets: "telugu"
 source {
-  repository_url: "https://github.com/appajid/dhurjati"
+  repository_url: "https://github.com/googlefonts/dhurjati"
   commit: "a318ca871e126878f22e1e235ea9c3563b2344fc"
 }
 primary_script: "Telu"

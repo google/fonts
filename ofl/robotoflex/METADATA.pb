@@ -7,7 +7,7 @@ fonts {
   name: "Roboto Flex"
   style: "normal"
   weight: 400
-  filename: "RobotoFlex[GRAD,XOPQ,XTRA,YOPQ,YTAS,YTDE,YTFI,YTLC,YTUC,opsz,slnt,wdth,wght].ttf"
+  filename: "RobotoFlex[GRAD,opsz,slnt,wdth,wght].ttf"
   post_script_name: "RobotoFlex-Regular"
   full_name: "Roboto Flex Regular"
   copyright: "Copyright 2017 The Roboto Flex Project Authors (https://github.com/googlefonts/roboto-flex)"
@@ -118,7 +118,7 @@ source {
   archive_url: "https://github.com/googlefonts/roboto-flex/releases/download/3.200/roboto-flex-fonts.zip"
   files {
     source_file: "roboto-flex-fonts/fonts/variable/RobotoFlex[GRAD,XOPQ,XTRA,YOPQ,YTAS,YTDE,YTFI,YTLC,YTUC,opsz,slnt,wdth,wght].ttf"
-    dest_file: "RobotoFlex[GRAD,XOPQ,XTRA,YOPQ,YTAS,YTDE,YTFI,YTLC,YTUC,opsz,slnt,wdth,wght].ttf"
+    dest_file: "RobotoFlex[GRAD,opsz,slnt,wdth,wght].ttf"
   }
   branch: "main"
   config_yaml: "sources/config.yaml"

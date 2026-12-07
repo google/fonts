@@ -1,10 +1,34 @@
-# LXGW Marker Gothic — Source Investigation
+# LXGW Marker Gothic
+
+**Model**: Claude Opus 5.5
+**Date**: 2026-12-02
+
+**Repo**: https://github.com/googlefonts/LxgwMarkerGothic
+**Commit**: fe8357007423a983e696d2d3ff545ac9bb1bb89e
+**Upstream repo**: https://github.com/aaronbell/LxgwMarkerGothic
+**Upstream commit**: fe8357007423a983e696d2d3ff545ac9bb1bb89e
+
+## Initial state
+
+The source block of METADATA.pb named the upstream repository, https://github.com/aaronbell/LxgwMarkerGothic, at `fe8357007423`.
+
+## Actions taken
+
+https://github.com/aaronbell/LxgwMarkerGothic was forked into https://github.com/googlefonts/LxgwMarkerGothic, the googlefonts repository for this family. The fork holds `fe8357007423` on its `main` branch. `repository_url` in METADATA.pb was changed to the fork; the commit and file mapping were left unchanged.
+
+## Final state
+
+The source is https://github.com/googlefonts/LxgwMarkerGothic at `fe8357007423`, the same commit as before. The project is developed upstream at https://github.com/aaronbell/LxgwMarkerGothic; that repository and commit are recorded here and in the commit message so that later upstream changes can be found and brought into the fork.
+
+## Previous investigation
+
+## LXGW Marker Gothic — Source Investigation
 
 **Model**: Claude Opus 4.6
 **Date**: 2026-03-03
 **Status**: complete
 
-## METADATA.pb Source Block (current)
+### METADATA.pb Source Block (current)
 
 ```
 source {
@@ -23,7 +47,7 @@ source {
 }
 ```
 
-## Repository Analysis
+### Repository Analysis
 
 The METADATA.pb points to `https://github.com/aaronbell/LxgwMarkerGothic`, which is a **fork** of the original repository `https://github.com/lxgw/LxgwMarkerGothic`. The original repository by LXGW contains the primary open-source Chinese font derived from Tanugo.
 
@@ -50,7 +74,7 @@ Note: The source path `temp/LXGWMarkerGothic-Regular.ufo` is relative to the `so
 
 The repository is based on the Google Fonts project template (uses the standard Makefile, customize.py, and GitHub Actions workflow).
 
-## Onboarding History
+### Onboarding History
 
 The font was onboarded through a series of commits in google/fonts:
 
@@ -64,7 +88,7 @@ The font was onboarded through a series of commits in google/fonts:
 
 The onboarding PR was **#9429**, authored by Aaron Bell (aaronbell), merged on 2025-05-22 by Emma Marichal (emmamarichal). The PR body described the GF-specific adaptations made (softhyphen unicode cleared, GPOS data removed from legacy marks, metadata updated, vertical metrics adjusted per GF issue #8911, GASP table set to full blur, vhea table adjusted).
 
-## Build Configuration
+### Build Configuration
 
 The upstream repository at the referenced commit (`fe83570`) contains a valid `sources/config.yaml` for gftools-builder. The build process is:
 
@@ -74,7 +98,7 @@ The upstream repository at the referenced commit (`fe83570`) contains a valid `s
 
 The `config_yaml: "sources/config.yaml"` field in METADATA.pb is correct. No override config.yaml exists in the google/fonts family directory.
 
-## Findings
+### Findings
 
 **Binary verification**: The SHA-256 hash of `fonts/gf/LXGWMarkerGothic-Regular.ttf` in the upstream repo at the referenced commit matches exactly with the binary in google/fonts (`e6a55cfd5f18dc393f92670a164397a69242cb4eabe1d3feb5dc22fc4947a8ba`). This confirms the commit hash is correct.
 
@@ -88,7 +112,7 @@ The `config_yaml: "sources/config.yaml"` field in METADATA.pb is correct. No ove
 
 **No issues found**: The source block is complete and accurate. All fields (repository_url, commit, config_yaml, files, branch) are correctly set.
 
-## Recommended Source Block
+### Recommended Source Block
 
 The current source block is correct and complete. No changes are needed:
 
@@ -111,7 +135,7 @@ source {
 
 **Confidence**: HIGH — Binary hash match confirmed, commit hash verified (only commit in the fork), config path corrected in google/fonts history and now accurate.
 
-## Correction (2026-06-02) — override config builds from the committed `.ufoz`
+### Correction (2026-06-02) — override config builds from the committed `.ufoz`
 
 **Model**: Claude Opus 4.8
 

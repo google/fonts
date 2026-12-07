@@ -22,7 +22,7 @@ axes {
   max_value: 800.0
 }
 source {
-  repository_url: "https://github.com/mooniak/gemunu-libre-font"
+  repository_url: "https://github.com/googlefonts/gemunu-libre-font"
   commit: "8a8867dd893adb9e82baef9d85ccbc3764a55b0c"
   config_yaml: "sources/builder.yaml"
   files {

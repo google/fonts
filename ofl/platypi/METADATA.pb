@@ -31,7 +31,7 @@ axes {
   max_value: 800.0
 }
 source {
-  repository_url: "https://github.com/d-sargent/platypi"
+  repository_url: "https://github.com/googlefonts/platypi"
   commit: "c204c7ba647cd05f55a68be6973340fa47aa67d1"
   files {
     source_file: "OFL.txt"

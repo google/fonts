@@ -22,7 +22,7 @@ axes {
   max_value: 900.0
 }
 source {
-  repository_url: "https://github.com/thegraphicant/Matangi"
+  repository_url: "https://github.com/googlefonts/Matangi"
   commit: "a806f5ac9093cab670d0ce25a2cf5639bcc000ca"
   files {
     source_file: "OFL.txt"

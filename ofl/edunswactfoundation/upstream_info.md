@@ -1,6 +1,30 @@
-# Investigation Report: Edu NSW ACT Foundation
+# Edu NSW ACT Foundation
 
-## Summary
+**Model**: Claude Opus 5.5
+**Date**: 2026-12-02
+
+**Repo**: https://github.com/googlefonts/AU-School-Handwriting-Fonts
+**Commit**: 0dbdee65c92d10e24e5d634719054f4f96b69133
+**Upstream repo**: https://github.com/MezMerrit/AU-School-Handwriting-Fonts
+**Upstream commit**: 0dbdee65c92d10e24e5d634719054f4f96b69133
+
+## Initial state
+
+The source block of METADATA.pb named the upstream repository, https://github.com/MezMerrit/AU-School-Handwriting-Fonts, at `0dbdee65c92d`.
+
+## Actions taken
+
+https://github.com/MezMerrit/AU-School-Handwriting-Fonts was forked into https://github.com/googlefonts/AU-School-Handwriting-Fonts, the googlefonts repository for this family. The fork holds `0dbdee65c92d` on its `main` branch. `repository_url` in METADATA.pb was changed to the fork; the commit, config and file mapping were left unchanged.
+
+## Final state
+
+The source is https://github.com/googlefonts/AU-School-Handwriting-Fonts at `0dbdee65c92d`, the same commit as before. The project is developed upstream at https://github.com/MezMerrit/AU-School-Handwriting-Fonts; that repository and commit are recorded here and in the commit message so that later upstream changes can be found and brought into the fork.
+
+## Previous investigation
+
+## Investigation Report: Edu NSW ACT Foundation
+
+### Summary
 
 | Field | Value |
 |-------|-------|
@@ -14,7 +38,7 @@
 | **Status** | needs_correction |
 | **Confidence** | HIGH |
 
-## Source Block Status
+### Source Block Status
 
 The METADATA.pb already contains a `source {}` block, but it has an **incorrect `config_yaml` path**. The current value is:
 
@@ -38,7 +62,7 @@ buildOTF: False
 familyName: Edu NSW ACT Foundation
 ```
 
-## Upstream Repository
+### Upstream Repository
 
 - **Repository**: https://github.com/MezMerrit/AU-School-Handwriting-Fonts
 - **Cached at**: `MezMerrit/AU-School-Handwriting-Fonts`
@@ -51,7 +75,7 @@ This is a monorepo containing all five Australian school handwriting font famili
 - `TAS-School-Fonts/` -- Edu TAS Beginner
 - `VIC-WA-NT-School-fonts/` -- Edu VIC WA NT Beginner
 
-## Source Files
+### Source Files
 
 At commit `0dbdee6`, the NSW ACT Foundation directory contains:
 - `NSW-ACT-School-Fonts/sources/EduNSWACTFoundation.glyphs` -- Glyphs source file
@@ -61,11 +85,11 @@ At commit `0dbdee6`, the NSW ACT Foundation directory contains:
 
 Source format: **.glyphs** (Glyphs app format), variable font with `wght` axis (400-700).
 
-## Commit Verification
+### Commit Verification
 
 The commit hash `0dbdee65c92d10e24e5d634719054f4f96b69133` ("Corrected vertical metrics", 2022-06-23) is **correct** for the current binary.
 
-### Version History in google/fonts
+#### Version History in google/fonts
 
 1. **v1.001** -- PR #4761 (`6237c1316`, 2022-06-15): Initial onboarding from upstream commit `055799b` ("Update emails")
 2. **v1.002** -- PR #4823 (`506584e13`, 2022-06-22): Bulk update of all 5 families from upstream commit `8a71f27` ("Merge branch 'main'")
@@ -73,7 +97,7 @@ The commit hash `0dbdee65c92d10e24e5d634719054f4f96b69133` ("Corrected vertical 
 
 The v1.003 update was packaged by Rosalie Wagner using gftools-packager. All five families were updated together in a single PR, all referencing the same upstream commit `0dbdee6`.
 
-### Post-onboarding Upstream Changes
+#### Post-onboarding Upstream Changes
 
 After commit `0dbdee6`, the upstream repo has only had:
 - README updates
@@ -82,11 +106,11 @@ After commit `0dbdee6`, the upstream repo has only had:
 
 No source font files (`.glyphs`) were modified after the referenced commit.
 
-## Issues Found
+### Issues Found
 
 1. **WRONG config_yaml path**: The METADATA.pb `config_yaml` field points to `VIC-WA-NT-School-fonts/sources/config.yaml` instead of `NSW-ACT-School-Fonts/sources/config.yaml`. This was introduced by a "sources info" commit (`b9c8d846`, 2025-09-18) that incorrectly set the config path. The commit hash was correct, but the config_yaml path was wrong.
 
-## Recommended Fix
+### Recommended Fix
 
 Change the `config_yaml` field in the METADATA.pb source block from:
 ```

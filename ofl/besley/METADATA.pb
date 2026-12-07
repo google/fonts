@@ -30,7 +30,7 @@ axes {
   max_value: 900.0
 }
 source {
-  repository_url: "https://github.com/indestructible-type/Besley"
+  repository_url: "https://github.com/googlefonts/Besley"
   commit: "eb8b1b7f62f9f328e4be345d3e5928fefba3c38e"
   config_yaml: "sources/config.yaml"
   files {

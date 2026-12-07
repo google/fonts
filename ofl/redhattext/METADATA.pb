@@ -30,7 +30,7 @@ axes {
   max_value: 700.0
 }
 source {
-  repository_url: "https://github.com/RedHatOfficial/RedHatFont"
+  repository_url: "https://github.com/googlefonts/RedHatFont"
   commit: "32287097803f6c58136b60bc7a4a594a7fcbd689"
   config_yaml: "source/Proportional/RedHatText/config.yaml"
   files {

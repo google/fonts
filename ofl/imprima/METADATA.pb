@@ -16,7 +16,7 @@ subsets: "latin"
 subsets: "latin-ext"
 subsets: "menu"
 source {
-  repository_url: "https://github.com/etunni/imprima"
+  repository_url: "https://github.com/googlefonts/imprima"
   commit: "efec6ee25d2ba461487c391b62ae26817614741a"
   files {
     source_file: "OFL.txt"

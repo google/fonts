@@ -17,7 +17,7 @@ subsets: "latin-ext"
 subsets: "menu"
 subsets: "vietnamese"
 source {
-  repository_url: "https://github.com/SorkinType/Voltaire"
+  repository_url: "https://github.com/googlefonts/Voltaire"
   commit: "3587d918a1a19e01a9b8f9dbcb504ffc12d04dbe"
   files {
     source_file: "OFL.txt"

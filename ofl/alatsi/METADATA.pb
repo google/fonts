@@ -18,7 +18,7 @@ subsets: "latin-ext"
 subsets: "menu"
 subsets: "vietnamese"
 source {
-  repository_url: "https://github.com/SorkinType/Alatsi/"
+  repository_url: "https://github.com/googlefonts/Alatsi"
   commit: "92b5663a41d41e2912ec46cb4e523303e33f9723"
   config_yaml: "sources/config.yaml"
   files {

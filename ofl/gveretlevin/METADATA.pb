@@ -16,7 +16,7 @@ subsets: "hebrew"
 subsets: "latin"
 subsets: "menu"
 source {
-  repository_url: "https://github.com/AlefAlefAlef/gveret-levin"
+  repository_url: "https://github.com/googlefonts/gveret-levin"
   commit: "b383a9c00863837b1b88b4d0365f43a304007dae"
   config_yaml: "sources/config.yaml"
   files {

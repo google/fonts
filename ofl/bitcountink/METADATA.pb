@@ -71,7 +71,7 @@ axes {
   max_value: 900.0
 }
 source {
-  repository_url: "https://github.com/petrvanblokland/TYPETR-Bitcount"
+  repository_url: "https://github.com/googlefonts/TYPETR-Bitcount"
   commit: "89e7994f73b7f5ced80e7cf493d40be9e66ff82f"
   files {
     source_file: "OFL.txt"

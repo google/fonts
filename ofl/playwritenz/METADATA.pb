@@ -19,7 +19,7 @@ axes {
   max_value: 400.0
 }
 source {
-  repository_url: "https://github.com/TypeTogether/Playwrite"
+  repository_url: "https://github.com/googlefonts/Playwrite"
   commit: "fbc8d9790feeba3a5d0c0b4ccdcf246d3c41526e"
   files {
     source_file: "OFL.txt"

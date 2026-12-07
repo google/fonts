@@ -26,7 +26,7 @@ subsets: "latin"
 subsets: "latin-ext"
 subsets: "menu"
 source {
-  repository_url: "https://github.com/TiroTypeworks/Indigo"
+  repository_url: "https://github.com/googlefonts/Indigo"
   commit: "98b5d3a01c534b7029af04a59d31e0d7d90be15a"
   files {
     source_file: "fonts/OFL.txt"

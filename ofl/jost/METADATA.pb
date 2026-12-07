@@ -31,7 +31,7 @@ axes {
   max_value: 900.0
 }
 source {
-  repository_url: "https://github.com/indestructible-type/Jost"
+  repository_url: "https://github.com/googlefonts/Jost"
   commit: "35f141c970538f1ed0f235789c19156b3ce2a762"
   files {
     source_file: "fonts/variable/Jost[wght].ttf"

@@ -30,7 +30,7 @@ axes {
   max_value: 900.0
 }
 source {
-  repository_url: "https://github.com/erikdkennedy/figtree"
+  repository_url: "https://github.com/googlefonts/figtree"
   commit: "032dfa7fe219ef3a02890d6d3add84eacc9aebfe"
   files {
     source_file: "OFL.txt"

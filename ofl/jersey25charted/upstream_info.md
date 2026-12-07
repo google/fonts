@@ -1,6 +1,30 @@
-# Investigation: Jersey 25 Charted
+# Jersey 25 Charted
 
-## Summary
+**Model**: Claude Opus 5.5
+**Date**: 2026-12-02
+
+**Repo**: https://github.com/googlefonts/soft-type-jersey
+**Commit**: afc20d521110d3ba6d6614d226896c74d62f8f2f
+**Upstream repo**: https://github.com/scfried/soft-type-jersey
+**Upstream commit**: afc20d521110d3ba6d6614d226896c74d62f8f2f
+
+## Initial state
+
+The source block of METADATA.pb named the upstream repository, https://github.com/scfried/soft-type-jersey, at `afc20d521110`.
+
+## Actions taken
+
+https://github.com/scfried/soft-type-jersey was forked into https://github.com/googlefonts/soft-type-jersey, the googlefonts repository for this family. The fork holds `afc20d521110` on its `main` branch. `repository_url` in METADATA.pb was changed to the fork; the commit, config and file mapping were left unchanged.
+
+## Final state
+
+The source is https://github.com/googlefonts/soft-type-jersey at `afc20d521110`, the same commit as before. The project is developed upstream at https://github.com/scfried/soft-type-jersey; that repository and commit are recorded here and in the commit message so that later upstream changes can be found and brought into the fork.
+
+## Previous investigation
+
+## Investigation: Jersey 25 Charted
+
+### Summary
 
 | Field | Value |
 |-------|-------|
@@ -13,7 +37,7 @@
 | Status | complete |
 | Confidence | HIGH |
 
-## Source Data (METADATA.pb)
+### Source Data (METADATA.pb)
 
 ```
 source {
@@ -36,7 +60,7 @@ source {
 }
 ```
 
-## Investigation
+### Investigation
 
 The METADATA.pb already contains a complete source block with repository URL, commit hash, and config_yaml path. Note that this family uses a different commit hash (`afc20d521110d3ba6d6614d226896c74d62f8f2f`) from the other Jersey families which all share `d8446c4c9c2ba14cf408c295be35213c006e19ff`.
 
@@ -53,6 +77,6 @@ The revert commit `cba254412` changed the METADATA.pb commit from `d8446c4c9c2ba
 
 The upstream repository `scfried/soft-type-jersey` is cached at `upstream_repos/fontc_crater_cache/scfried/soft-type-jersey`. An alternate clone `soft-type-jersey_afc20d5211` also exists, which has `afc20d521110d3ba6d6614d226896c74d62f8f2f` as its HEAD ("Merge pull request #5 from emmamarichal/main", dated 2024-04-10). The main clone only has the HEAD commit `d8446c4c9c2ba14cf408c295be35213c006e19ff` (shallow clone), but the alternate clone confirms `afc20d5` predates `d8446c4`. The file `sources/config-jersey25charted.yaml` exists in the upstream repo.
 
-## Conclusion
+### Conclusion
 
 No action needed. The source block in METADATA.pb is complete and accurate. Jersey 25 Charted correctly uses commit `afc20d521110d3ba6d6614d226896c74d62f8f2f` (which is an older commit than `d8446c4` used by the other Jersey families), reflecting the actual binary that was onboarded — confirmed by the revert history in google/fonts.

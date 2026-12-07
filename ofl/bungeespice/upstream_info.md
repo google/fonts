@@ -1,6 +1,30 @@
-# Investigation Report: Bungee Spice
+# Bungee Spice
 
-## Source Data
+**Model**: Claude Opus 5.5
+**Date**: 2026-12-02
+
+**Repo**: https://github.com/googlefonts/Bungee
+**Commit**: eb03cf69adab5094f6b84e95357789cdf3bfeb99
+**Upstream repo**: https://github.com/djrrb/Bungee
+**Upstream commit**: eb03cf69adab5094f6b84e95357789cdf3bfeb99
+
+## Initial state
+
+The source block of METADATA.pb named the upstream repository, https://github.com/djrrb/Bungee, at `eb03cf69adab`.
+
+## Actions taken
+
+https://github.com/djrrb/Bungee was forked into https://github.com/googlefonts/Bungee, the googlefonts repository for this family. The fork holds `eb03cf69adab` on its `master` branch. `repository_url` in METADATA.pb was changed to the fork; the commit and file mapping were left unchanged.
+
+## Final state
+
+The source is https://github.com/googlefonts/Bungee at `eb03cf69adab`, the same commit as before. The project is developed upstream at https://github.com/djrrb/Bungee; that repository and commit are recorded here and in the commit message so that later upstream changes can be found and brought into the fork.
+
+## Previous investigation
+
+## Investigation Report: Bungee Spice
+
+### Source Data
 
 | Field | Value |
 |-------|-------|
@@ -14,11 +38,11 @@
 | License | OFL |
 | Status | complete |
 
-## How URL Found
+### How URL Found
 
 The repository URL `https://github.com/djrrb/Bungee` is recorded in METADATA.pb. It was added by Viviana Monsalve on 2024-05-30 (`a7a9198fd` "Bungee Spice github repo url added") during the v2.000 update cycle. All Bungee variants share this upstream repository.
 
-## How Commit Determined
+### How Commit Determined
 
 The commit `eb03cf69adab5094f6b84e95357789cdf3bfeb99` is explicitly stated in the google/fonts commit message:
 
@@ -32,7 +56,7 @@ This commit was authored by Viviana Monsalve on 2024-05-30.
 
 **Cross-verification**: The commit `eb03cf69` corresponds exactly to the upstream `v2.000` release tag. The METADATA.pb also references `archive_url: "https://github.com/djrrb/Bungee/releases/download/v2.000/Bungee-fonts.zip"`. This is the same commit hash used for Bungee Inline, Bungee Outline, and Bungee Shade.
 
-### History
+#### History
 
 Bungee Spice has a more complex history than the other "basic" Bungee variants:
 
@@ -44,7 +68,7 @@ Bungee Spice has a more complex history than the other "basic" Bungee variants:
   - `87ecc71a0` - Re-run maximum_color to fix colored .notdef glyph issue (PR #5171)
 - **v2.000** (2024-05-30): Updated by Viviana Monsalve (`17bae36eb`) from upstream commit `eb03cf69`
 
-## Config YAML Status
+### Config YAML Status
 
 **No config.yaml in upstream repo** at any commit. The Bungee project uses a custom build pipeline. For the color fonts (Bungee Spice), the build process is particularly complex: assembly scripts create a COLRv1 font, then `maximum_color` adds SVG tables.
 
@@ -61,7 +85,7 @@ This override points to `sources/2-build/Bungee_Color/Bungee_Color-Regular.ufo` 
 
 **Important caveat**: The override config may not fully reproduce the original binary, because Bungee Spice is a COLRv1 color font that requires additional post-processing with `maximum_color` to add SVG tables. A standard gftools-builder invocation from the UFO source alone would not produce an equivalent font.
 
-## Verification
+### Verification
 
 - **Repository URL**: Valid, accessible GitHub repository
 - **Commit hash exists**: Confirmed `eb03cf69` exists in the upstream repo
@@ -70,10 +94,10 @@ This override points to `sources/2-build/Bungee_Color/Bungee_Color-Regular.ufo` 
 - **Override config**: References existing source path at the recorded commit
 - **Binary source**: METADATA.pb uses `archive_url` pointing to v2.000 release zip; the binary was taken from `Bungee_Color/BungeeSpice-Regular.ttf` within the archive
 
-## Confidence Level
+### Confidence Level
 
 **HIGH** - The commit hash is explicitly stated in the google/fonts commit message and aligns exactly with the upstream v2.000 release tag. The override config.yaml points to valid sources, though full reproduction of the color font binary may require additional tooling beyond gftools-builder.
 
-## Open Questions
+### Open Questions
 
 1. **Color font reproduction**: Can gftools-builder produce a fully equivalent Bungee Spice binary from the UFO source alone, or does it require the `maximum_color` post-processing step? The override config may produce a font without the SVG table that the current binary includes.

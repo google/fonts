@@ -19,7 +19,7 @@ subsets: "latin-ext"
 subsets: "menu"
 subsets: "vietnamese"
 source {
-  repository_url: "https://github.com/alexeiva/badscript"
+  repository_url: "https://github.com/googlefonts/badscript"
   commit: "dca2962433a2b5817f1e716d6731a743440fbd79"
   files {
     source_file: "fonts/ttf/BadScript-Regular.ttf"

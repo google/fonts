@@ -23,7 +23,7 @@ axes {
   max_value: 800.0
 }
 source {
-  repository_url: "https://github.com/TypeTogether/Playpen-Sans"
+  repository_url: "https://github.com/googlefonts/Playpen-Sans"
   commit: "7a0794f02170021c04930280b39ab405599f5fb2"
   files {
     source_file: "OFL.txt"

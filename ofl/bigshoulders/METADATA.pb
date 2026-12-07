@@ -27,7 +27,7 @@ axes {
   max_value: 900.0
 }
 source {
-  repository_url: "https://github.com/xotypeco/big_shoulders"
+  repository_url: "https://github.com/googlefonts/big_shoulders"
   commit: "8ba99c9e347396d828b263b8b818269cb99eb27c"
   config_yaml: "Big-Shoulders/sources/config.yml"
   files {

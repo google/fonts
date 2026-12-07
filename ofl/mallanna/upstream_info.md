@@ -1,10 +1,34 @@
-# Mallanna — Source Investigation
+# Mallanna
+
+**Model**: Claude Opus 5.5
+**Date**: 2026-12-02
+
+**Repo**: https://github.com/googlefonts/mallanna
+**Commit**: 52b5b8b53bd89d84ecc8a0da7b809ea241c8eb74
+**Upstream repo**: https://github.com/appajid/mallanna
+**Upstream commit**: 52b5b8b53bd89d84ecc8a0da7b809ea241c8eb74
+
+## Initial state
+
+The source block of METADATA.pb named the upstream repository, https://github.com/appajid/mallanna, at `52b5b8b53bd8`.
+
+## Actions taken
+
+https://github.com/appajid/mallanna was forked into https://github.com/googlefonts/mallanna, the googlefonts repository for this family. The fork holds `52b5b8b53bd8` on its `master` branch. `repository_url` in METADATA.pb was changed to the fork; the commit and file mapping were left unchanged.
+
+## Final state
+
+The source is https://github.com/googlefonts/mallanna at `52b5b8b53bd8`, the same commit as before. The project is developed upstream at https://github.com/appajid/mallanna; that repository and commit are recorded here and in the commit message so that later upstream changes can be found and brought into the fork.
+
+## Previous investigation
+
+## Mallanna — Source Investigation
 
 **Model**: Claude Opus 4.6
 **Date**: 2026-03-03
 **Status**: complete
 
-## METADATA.pb Source Block (current)
+### METADATA.pb Source Block (current)
 
 ```
 source {
@@ -15,7 +39,7 @@ source {
 
 An override `config.yaml` exists in the google/fonts family directory, so the `config_yaml` field is correctly omitted from the source block.
 
-## Repository Analysis
+### Repository Analysis
 
 **Repository**: https://github.com/appajid/mallanna
 **Default branch**: master
@@ -37,7 +61,7 @@ The UFO source at HEAD (52b5b8b) contains approximately 1,253 glyph files, prima
 
 **No config.yaml exists in the upstream repository.**
 
-### Font details from fontinfo.plist
+#### Font details from fontinfo.plist
 - Family name: Mallanna
 - Designer: Purushoth Kumar Guthula
 - Manufacturer: Andhrapradesh Society for Knowledge Networks
@@ -45,7 +69,7 @@ The UFO source at HEAD (52b5b8b) contains approximately 1,253 glyph files, prima
 - Units per em: 1000
 - Style: Regular, weight 400
 
-## Onboarding History
+### Onboarding History
 
 The font was added to google/fonts in the initial mass commit:
 
@@ -59,7 +83,7 @@ The source block was added in two stages:
 
 The commit message for `a33dcc2d` references the original onboarding commit: `https://github.com/google/fonts/commit/90abd17b4f97671435798b6147b698aa9087612f`.
 
-## Build Configuration
+### Build Configuration
 
 **Upstream config.yaml**: None — the upstream repository has no config.yaml file.
 
@@ -72,7 +96,7 @@ sources:
 
 This override config points to `Mallanna.ufo`, which exists in the upstream repository at the referenced commit (52b5b8b). The config correctly specifies `buildVariable: false` since this is a single-weight, non-variable font.
 
-## Findings
+### Findings
 
 1. **Repository URL is correct**: The METADATA.pb `repository_url` matches the upstream repo at `https://github.com/appajid/mallanna`, which is also referenced in the DESCRIPTION.en_us.html file.
 
@@ -86,7 +110,7 @@ This override config points to `Mallanna.ufo`, which exists in the upstream repo
 
 6. **No further changes needed**: The source block is complete with repository_url, commit hash, and an appropriate override config.yaml. The `config_yaml` field is correctly omitted since google-fonts-sources auto-detects the local override.
 
-## Recommended Source Block
+### Recommended Source Block
 
 The current source block is already correct and complete:
 

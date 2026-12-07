@@ -1,6 +1,30 @@
-# Investigation: Instrument Sans
+# Instrument Sans
 
-## Summary
+**Model**: Claude Opus 5.5
+**Date**: 2026-12-02
+
+**Repo**: https://github.com/googlefonts/instrument-sans
+**Commit**: 7fa22308a3d0c94ee2b3cd537a1196b65db34a3e
+**Upstream repo**: https://github.com/Instrument/instrument-sans
+**Upstream commit**: 7fa22308a3d0c94ee2b3cd537a1196b65db34a3e
+
+## Initial state
+
+The source block of METADATA.pb named the upstream repository, https://github.com/Instrument/instrument-sans, at `7fa22308a3d0`.
+
+## Actions taken
+
+https://github.com/Instrument/instrument-sans was forked into https://github.com/googlefonts/instrument-sans, the googlefonts repository for this family. The fork holds `7fa22308a3d0` on its `master` branch. `repository_url` in METADATA.pb was changed to the fork; the commit, config and file mapping were left unchanged.
+
+## Final state
+
+The source is https://github.com/googlefonts/instrument-sans at `7fa22308a3d0`, the same commit as before. The project is developed upstream at https://github.com/Instrument/instrument-sans; that repository and commit are recorded here and in the commit message so that later upstream changes can be found and brought into the fork.
+
+## Previous investigation
+
+## Investigation: Instrument Sans
+
+### Summary
 
 | Field | Value |
 |-------|-------|
@@ -13,7 +37,7 @@
 | Status | complete |
 | Confidence | MEDIUM |
 
-## Source Data (METADATA.pb)
+### Source Data (METADATA.pb)
 
 ```
 source {
@@ -36,7 +60,7 @@ source {
 }
 ```
 
-## Investigation
+### Investigation
 
 The font was initially added to google/fonts in commit `2fc9491da` ("Instrument Sans: Version 1.000;gftools[0.9.28] added"). The original onboarding commit body stated:
 
@@ -54,6 +78,6 @@ The current METADATA.pb commit `7fa22308` is the only commit in the repo and is 
 
 Note: Confidence is MEDIUM because the original onboarding commit (`4a27996`) no longer exists in the repo. The current commit hash (`7fa22308`) was set by the batch update from fontc_crater targets, which corresponds to the only available state of the repository.
 
-## Conclusion
+### Conclusion
 
 The source block is complete. The `repository_url`, `commit`, and `config_yaml` are all set. The commit hash was updated by Felipe Sanches in the fontc_crater batch update to match the only available commit in the repository. No further changes are strictly needed, though the discrepancy between the original onboarding commit (now gone) and the current commit should be noted.

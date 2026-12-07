@@ -15,7 +15,7 @@ fonts {
 subsets: "latin"
 subsets: "menu"
 source {
-  repository_url: "https://github.com/cyrealtype/Aubrey"
+  repository_url: "https://github.com/googlefonts/Aubrey"
   commit: "1946b0d99c0fec87702a59afc8b5b941a32e0171"
   config_yaml: "sources/builder.yaml"
   files {

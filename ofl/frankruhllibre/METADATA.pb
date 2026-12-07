@@ -22,7 +22,7 @@ axes {
   max_value: 900.0
 }
 source {
-  repository_url: "https://github.com/fontef/frankruhllibre"
+  repository_url: "https://github.com/googlefonts/frankruhllibre"
   commit: "2372d1998e51dc011f86554c0d23f1ccf44afddf"
   files {
     source_file: "OFL.txt"

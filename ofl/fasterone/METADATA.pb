@@ -16,7 +16,7 @@ subsets: "latin"
 subsets: "latin-ext"
 subsets: "menu"
 source {
-  repository_url: "https://github.com/etunni/faster"
+  repository_url: "https://github.com/googlefonts/faster"
   commit: "c1eb445af08bcc5ce66380f65e56d9d3135cca3c"
   files {
     source_file: "OFL.txt"

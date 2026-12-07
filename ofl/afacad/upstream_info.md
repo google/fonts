@@ -1,11 +1,35 @@
 # Afacad
 
+**Model**: Claude Opus 5.5
+**Date**: 2026-12-02
+
+**Repo**: https://github.com/googlefonts/Afacad
+**Commit**: b294b1f8610ff16a3846a255b1a6a2e6788a056e
+**Upstream repo**: https://github.com/Dicotype/Afacad
+**Upstream commit**: b294b1f8610ff16a3846a255b1a6a2e6788a056e
+
+## Initial state
+
+The source block of METADATA.pb named the upstream repository, https://github.com/Dicotype/Afacad, at `b294b1f8610f`.
+
+## Actions taken
+
+https://github.com/Dicotype/Afacad was forked into https://github.com/googlefonts/Afacad, the googlefonts repository for this family. The fork holds `b294b1f8610f` on its `main` branch. `repository_url` in METADATA.pb was changed to the fork; the commit, config and file mapping were left unchanged.
+
+## Final state
+
+The source is https://github.com/googlefonts/Afacad at `b294b1f8610f`, the same commit as before. The project is developed upstream at https://github.com/Dicotype/Afacad; that repository and commit are recorded here and in the commit message so that later upstream changes can be found and brought into the fork.
+
+## Previous investigation
+
+## Afacad
+
 **Date investigated**: 2026-02-26
 **Status**: complete
 **Designer**: Kristian Moller, Dicotype
 **METADATA.pb path**: `ofl/afacad/METADATA.pb`
 
-## Source Data
+### Source Data
 
 | Field | Value |
 |-------|-------|
@@ -14,13 +38,13 @@
 | Config YAML | `sources/config.yaml` |
 | Branch | `main` |
 
-## How the Repository URL Was Found
+### How the Repository URL Was Found
 
 The repository URL was already present in METADATA.pb in the `source { repository_url }` field: `https://github.com/Dicotype/Afacad`. This is consistent with the copyright notice in the font files: "Copyright 2023 The Afacad Project Authors (https://github.com/Dicotype/Afacad)".
 
 The `Dicotype` GitHub organization is the official home of typefaces designed by Kristian Moller / Dicotype.
 
-## How the Commit Hash Was Identified
+### How the Commit Hash Was Identified
 
 The commit hash situation is complex, involving **three different referenced commits**:
 
@@ -34,7 +58,7 @@ The commit hash situation is complex, involving **three different referenced com
 
 The commit `b294b1f8` currently in METADATA.pb is the only commit that exists in the repo, but it dates to **2024-10-03** -- nearly a year after the font was added to google/fonts (2023-10-20). This commit cannot be the one used for the original onboarding.
 
-## How Config YAML Was Resolved
+### How Config YAML Was Resolved
 
 The `sources/config.yaml` file exists in the upstream repository at the current commit (`b294b1f8`). Its contents include:
 
@@ -53,14 +77,14 @@ The repo also contains `sources/config_flux.yaml` for the related Afacad Flux fa
 
 Note: Since the repo was force-pushed, we cannot verify that this config.yaml existed at the time of the original onboarding. However, the fontc_crater targets list references this path, and the config is valid for gftools-builder.
 
-## Verification
+### Verification
 
 - Commit exists in upstream repo: Yes (but it is the ONLY commit -- repo was force-pushed)
 - Commit date: 2024-10-03 10:40:24 +0200
 - Commit message: "Update README.md"
 - Source files at commit: `sources/Afacad.glyphs`, `sources/Afacad-Italic.glyphs`, `sources/config.yaml`, `sources/AfacadFlux.glyphs`, `sources/config_flux.yaml`, plus instance UFO JSON files
 
-## Confidence
+### Confidence
 
 **Medium**: The repository URL is confirmed correct (matches copyright notice and PR references). The config.yaml path is valid and the file exists. However, the commit hash situation is problematic:
 
@@ -70,7 +94,7 @@ Note: Since the repo was force-pushed, we cannot verify that this config.yaml ex
 
 The practical impact is limited since the config.yaml and source files are present at the current (and only) commit, but the commit hash does not represent the original onboarding state.
 
-## Open Questions
+### Open Questions
 
 1. The original onboarding commit `d7e973f5d3f17f54662ed9a18b130dcbf7a0e709` was lost due to a force-push of the Dicotype/Afacad repository. Should the commit field be updated to the current HEAD, or should this be flagged as needing investigation with the designer?
 2. Has the source content changed materially between the original onboarding and the current single commit? Without the original history, this cannot be verified from git alone.

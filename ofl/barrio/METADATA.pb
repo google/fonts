@@ -16,6 +16,6 @@ subsets: "latin"
 subsets: "latin-ext"
 subsets: "menu"
 source {
-  repository_url: "https://github.com/Omnibus-Type/Barrio"
+  repository_url: "https://github.com/googlefonts/Barrio"
   commit: "4cb00e50284f63512cce98d382b495955bde4e72"
 }

@@ -71,7 +71,7 @@ subsets: "devanagari"
 subsets: "latin"
 subsets: "latin-ext"
 source {
-  repository_url: "https://github.com/typeoff/martel"
+  repository_url: "https://github.com/googlefonts/martel"
   commit: "76c161e71bc7c8c9304b4b6c468e9dd2ddc34661"
 }
 primary_script: "Deva"

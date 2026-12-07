@@ -30,7 +30,7 @@ axes {
   max_value: 900.0
 }
 source {
-  repository_url: "https://github.com/coreyhu/Urbanist"
+  repository_url: "https://github.com/googlefonts/Urbanist"
   commit: "549716453f76335ccc5a9e537cbe0da03d6fed34"
   files {
     source_file: "OFL.txt"
@@ -44,7 +44,7 @@ source {
     source_file: "fonts/variable/Urbanist-Italic[wght].ttf"
     dest_file: "Urbanist-Italic[wght].ttf"
   }
-  branch: "master"
+  branch: "main"
   config_yaml: "sources/config.yaml"
 }
 stroke: "SANS_SERIF"

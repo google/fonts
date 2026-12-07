@@ -1,6 +1,30 @@
-# Investigation: Cactus Classical Serif
+# Cactus Classical Serif
 
-## Summary
+**Model**: Claude Opus 5.5
+**Date**: 2026-12-02
+
+**Repo**: https://github.com/googlefonts/CactusSerif
+**Commit**: a267f9f32087eb9e6a9203c734cb952a64bc05be
+**Upstream repo**: https://github.com/MoonlitOwen/CactusSerif
+**Upstream commit**: a267f9f32087eb9e6a9203c734cb952a64bc05be
+
+## Initial state
+
+The source block of METADATA.pb named the upstream repository, https://github.com/MoonlitOwen/CactusSerif, at `a267f9f32087`.
+
+## Actions taken
+
+https://github.com/MoonlitOwen/CactusSerif was forked into https://github.com/googlefonts/CactusSerif, the googlefonts repository for this family. The fork holds `a267f9f32087` on its `main` branch. `repository_url` in METADATA.pb was changed to the fork; the commit, config and file mapping were left unchanged.
+
+## Final state
+
+The source is https://github.com/googlefonts/CactusSerif at `a267f9f32087`, the same commit as before. The project is developed upstream at https://github.com/MoonlitOwen/CactusSerif; that repository and commit are recorded here and in the commit message so that later upstream changes can be found and brought into the fork.
+
+## Previous investigation
+
+## Investigation: Cactus Classical Serif
+
+### Summary
 
 | Field | Value |
 |-------|-------|
@@ -13,7 +37,7 @@
 | Status | complete |
 | Confidence | HIGH |
 
-## Source Data (METADATA.pb)
+### Source Data (METADATA.pb)
 
 ```
 source {
@@ -23,7 +47,7 @@ source {
 }
 ```
 
-## Investigation
+### Investigation
 
 The repository URL changed over the life of this font:
 - **Original (v1.000)**: `https://github.com/aaronbell/CactusSerif` — used for initial onboarding in commit `344f7a69b` (2024-05-14) by Aaron Bell.
@@ -48,12 +72,12 @@ version: 1.005
 
 This is a static font built from a UFO source. The `config_yaml` field in METADATA.pb correctly points to `source/config.yaml` in the upstream repository.
 
-## Conclusion
+### Conclusion
 
 All source metadata is complete and verified. The repository URL (corrected from aaronbell to MoonlitOwen), commit hash, and config_yaml path are all in place. Status is `complete`. The migration from aaronbell to MoonlitOwen is clearly documented in PR #9545.
 
 
-## Source-metadata correction (2026-06-02) — override config from the committed .ufoz (KNOWN-INCOMPLETE)
+### Source-metadata correction (2026-06-02) — override config from the committed .ufoz (KNOWN-INCOMPLETE)
 
 **Model**: Claude Opus 4.8
 
@@ -64,7 +88,7 @@ An override `config.yaml` was added in this family directory that declares the c
 Dependencies:
 - **fontmake** already reads `.ufoz`. The fontc / fontc_crater path additionally needs **[googlefonts/fontc#2028](https://github.com/googlefonts/fontc/pull/2028)** (ufo2fontir reads `.ufoz`) and **[googlefonts/gftools#1192](https://github.com/googlefonts/gftools/pull/1192)** (gftools.builder recognises `.ufoz`).
 
-### ⚠ Still-unaddressed issue: the Font Creator post-processing is not applied
+#### ⚠ Still-unaddressed issue: the Font Creator post-processing is not applied
 
 The committed `.ufoz` is a **raw Font Creator 15 export**. The upstream build does not build it directly — it first runs `source/fcp_ufo_process.py` on the extracted UFO, which:
 - strips a UTF-8 BOM from the UFO's XML files,

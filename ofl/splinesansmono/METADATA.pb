@@ -31,7 +31,7 @@ axes {
   max_value: 700.0
 }
 source {
-  repository_url: "https://github.com/SorkinType/SplineSansMono"
+  repository_url: "https://github.com/googlefonts/SplineSansMono"
   commit: "b167db03b7d7ae754bf7071c13415e7aeee7d073"
   files {
     source_file: "OFL.txt"

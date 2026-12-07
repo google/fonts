@@ -26,7 +26,7 @@ axes {
   max_value: 700.0
 }
 source {
-  repository_url: "https://github.com/yanone/kaffeesatz"
+  repository_url: "https://github.com/googlefonts/kaffeesatz"
   commit: "104c0ced99e8390bf5b138c5ca6065c0f5fcc333"
   files {
     source_file: "OFL.txt"

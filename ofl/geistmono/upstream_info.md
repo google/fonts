@@ -1,10 +1,34 @@
-# Investigation Report: Geist Mono
+# Geist Mono
 
-## Summary
+**Model**: Claude Opus 5.5
+**Date**: 2026-12-02
+
+**Repo**: https://github.com/googlefonts/geist-font
+**Commit**: 77f0563c03009d6c15c6342183fa53b352255b22
+**Upstream repo**: https://github.com/vercel/geist-font
+**Upstream commit**: 77f0563c03009d6c15c6342183fa53b352255b22
+
+## Initial state
+
+The source block of METADATA.pb named the upstream repository, https://github.com/vercel/geist-font, at `77f0563c0300`.
+
+## Actions taken
+
+https://github.com/vercel/geist-font was forked into https://github.com/googlefonts/geist-font, the googlefonts repository for this family. The fork holds `77f0563c0300` on its `main` branch. `repository_url` in METADATA.pb was changed to the fork; the commit, config and file mapping were left unchanged.
+
+## Final state
+
+The source is https://github.com/googlefonts/geist-font at `77f0563c0300`, the same commit as before. The project is developed upstream at https://github.com/vercel/geist-font; that repository and commit are recorded here and in the commit message so that later upstream changes can be found and brought into the fork.
+
+## Previous investigation
+
+## Investigation Report: Geist Mono
+
+### Summary
 
 Geist Mono is a monospace variable font by Vercel, the companion to Geist sans-serif. It shares the same upstream repository (`vercel/geist-font`) and was onboarded at the same commit as Geist. The METADATA.pb already has a complete source block with all required fields. This family is fully documented.
 
-## Key Findings
+### Key Findings
 
 | Field             | Value                                                              |
 |-------------------|--------------------------------------------------------------------|
@@ -21,9 +45,9 @@ Geist Mono is a monospace variable font by Vercel, the companion to Geist sans-s
 | Status            | complete                                                          |
 | Confidence        | HIGH                                                              |
 
-## Investigation Details
+### Investigation Details
 
-### 1. METADATA.pb Analysis
+#### 1. METADATA.pb Analysis
 
 The current METADATA.pb has a complete source block:
 
@@ -43,7 +67,7 @@ source {
 
 All fields are populated. The `config_yaml` field was added in commit `cbe1f7ee5` (2025-04-03) by Felipe Sanches, alongside the same addition for Geist.
 
-### 2. Git History in google/fonts
+#### 2. Git History in google/fonts
 
 The onboarding history:
 
@@ -59,7 +83,7 @@ The onboarding history:
 3. **Commit `cbe1f7ee5`** (2025-04-03, Felipe Sanches): "sources for Geist & Geist Mono"
    - Added `config_yaml` field to METADATA.pb source block
 
-### 3. Upstream Repository (Shared with Geist)
+#### 3. Upstream Repository (Shared with Geist)
 
 Geist Mono shares the upstream repository https://github.com/vercel/geist-font with the Geist sans-serif family. Both were onboarded from the same commit `b193ef74` (2024-10-23), which is a merge commit "Merge pull request #141 from vercel/139-fixes".
 
@@ -67,13 +91,13 @@ The repository contains separate source files and config files for each family:
 - Geist: `sources/Geist.glyphspackage` + `sources/config-Geist.yaml`
 - Geist Mono: `sources/GeistMono.glyphspackage` + `sources/config-GeistMono.yaml`
 
-### 4. Source Files at Referenced Commit
+#### 4. Source Files at Referenced Commit
 
 At commit `b193ef74`, the Geist Mono sources consist of:
 - `sources/GeistMono.glyphspackage` (Glyphs 3 package format)
 - `sources/config-GeistMono.yaml` (gftools-builder config)
 
-### 5. Config YAML
+#### 5. Config YAML
 
 The `sources/config-GeistMono.yaml` at the referenced commit configures:
 - Source: `GeistMono.glyphspackage`
@@ -82,11 +106,11 @@ The `sources/config-GeistMono.yaml` at the referenced commit configures:
 - Autohint OTF: true
 - STAT table with weight axis (100-900) and italic axis
 
-### 6. Repository Cache
+#### 6. Repository Cache
 
 The upstream repo is cached at `upstream_repos/fontc_crater_cache/vercel/geist-font/` (shared with Geist).
 
-### 7. Relationship to Geist
+#### 7. Relationship to Geist
 
 Both Geist and Geist Mono:
 - Share the same upstream repository (`vercel/geist-font`)
@@ -96,11 +120,11 @@ Both Geist and Geist Mono:
 - Were merged via adjacent PRs (#8246 for Geist, #8264 for Geist Mono)
 - Had their `config_yaml` fields added in the same commit (`cbe1f7ee5`)
 
-## Conclusion
+### Conclusion
 
 Geist Mono has a fully complete source block in METADATA.pb. The repository URL, commit hash, config.yaml path, archive URL, and file mappings are all correct and verified. No changes are needed.
 
-### Current METADATA.pb Source Block (already correct)
+#### Current METADATA.pb Source Block (already correct)
 
 ```
 source {
@@ -116,9 +140,9 @@ source {
 }
 ```
 
-### Status: complete
+#### Status: complete
 
-## Recent upstream/main activity (post-investigation)
+### Recent upstream/main activity (post-investigation)
 
 - **2026-04-02 (upstream)** — skullface, upstream commit [`a6d260e6c`](https://github.com/vercel/geist-font/commit/a6d260e6c) ("Merge pull request #216 from emmamarichal/main — Update Geist and Geist Mono"). Same merge that produced Geist v1.800 also produced Geist Mono v1.700.
 - **2026-04-03** — Emma Marichal, commit [`474230b86`](https://github.com/google/fonts/commit/474230b86) ("Geist Mono: Version 1.700 added"): onboarded the upstream update via gftools-packager. Updates to METADATA.pb included:
@@ -132,7 +156,7 @@ The shipping `GeistMono[wght].ttf` (171968 bytes, md5 `6ff2091c2ccaba22f57e26df8
 
 The Key Findings table at the top of this document has been updated to reflect the new commit.
 
-## Confidence (post-update)
+### Confidence (post-update)
 
 **High**: Md5 verification of the shipping `GeistMono[wght].ttf` against upstream `a6d260e6c:fonts/GeistMono/variable/GeistMono[wght].ttf` was byte-identical. The recorded source-block fields are correct and current.
-### Confidence: HIGH
+#### Confidence: HIGH

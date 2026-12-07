@@ -16,7 +16,7 @@ subsets: "arabic"
 subsets: "latin"
 subsets: "menu"
 source {
-  repository_url: "https://github.com/aliftype/amiri"
+  repository_url: "https://github.com/googlefonts/amiri"
   commit: "480bb746e99ea700bb0d6b4dbf96302d58192103"
   archive_url: "https://github.com/aliftype/amiri/releases/download/1.003/Amiri-1.003.zip"
   files {

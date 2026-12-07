@@ -1,6 +1,30 @@
-# Investigation: Koh Santepheap
+# Koh Santepheap
 
-## Summary
+**Model**: Claude Opus 5.5
+**Date**: 2026-12-02
+
+**Repo**: https://github.com/googlefonts/KohSantepheap
+**Commit**: 316be9428c2fa32b872cb298e2439d2293dc006f
+**Upstream repo**: https://github.com/danhhong/KohSantepheap
+**Upstream commit**: 316be9428c2fa32b872cb298e2439d2293dc006f
+
+## Initial state
+
+The source block of METADATA.pb named the upstream repository, https://github.com/danhhong/KohSantepheap, at `316be9428c2f`.
+
+## Actions taken
+
+https://github.com/danhhong/KohSantepheap was forked into https://github.com/googlefonts/KohSantepheap, the googlefonts repository for this family. The fork holds `316be9428c2f` on its `master` branch. `repository_url` in METADATA.pb was changed to the fork; the commit, config and file mapping were left unchanged.
+
+## Final state
+
+The source is https://github.com/googlefonts/KohSantepheap at `316be9428c2f`, the same commit as before. The project is developed upstream at https://github.com/danhhong/KohSantepheap; that repository and commit are recorded here and in the commit message so that later upstream changes can be found and brought into the fork.
+
+## Previous investigation
+
+## Investigation: Koh Santepheap
+
+### Summary
 
 | Field | Value |
 |-------|-------|
@@ -13,7 +37,7 @@
 | Status | complete |
 | Confidence | HIGH |
 
-## Source Data (METADATA.pb)
+### Source Data (METADATA.pb)
 
 ```
 source {
@@ -35,7 +59,7 @@ stroke: "SANS_SERIF"
 classifications: "DISPLAY"
 ```
 
-## Investigation
+### Investigation
 
 The METADATA.pb contains `repository_url`, `commit`, and `config_yaml` fields. The upstream repository `danhhong/KohSantepheap` is cached at `upstream_repos/fontc_crater_cache/danhhong/KohSantepheap`.
 
@@ -52,6 +76,6 @@ The latest commit in the upstream cache is `316be94` ("Merge pull request #4 fro
 
 The source block is fully populated with all required fields. Note: this font uses `builder.yaml` rather than the conventional `config.yaml` filename, but the format is the same gftools-builder configuration format.
 
-## Conclusion
+### Conclusion
 
 Status is complete. No changes needed. The METADATA.pb source block is fully populated with repository URL, commit hash, and config_yaml path (Source/builder.yaml).

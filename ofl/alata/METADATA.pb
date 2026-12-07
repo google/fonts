@@ -17,7 +17,7 @@ subsets: "latin-ext"
 subsets: "menu"
 subsets: "vietnamese"
 source {
-  repository_url: "https://github.com/SorkinType/Alata"
+  repository_url: "https://github.com/googlefonts/Alata"
   commit: "3b051d2a6181deba154717cfd6be409effe32ffa"
   files {
     source_file: "fonts/ttf/Alata-Regular.ttf"

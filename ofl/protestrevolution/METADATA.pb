@@ -19,7 +19,7 @@ subsets: "menu"
 subsets: "symbols"
 subsets: "vietnamese"
 source {
-  repository_url: "https://github.com/octaviopardo/Protest"
+  repository_url: "https://github.com/googlefonts/Protest"
   commit: "094e74050a0547c8decd760b4f926321a5e72c6e"
   config_yaml: "sources/config-Revolution.yaml"
   files {

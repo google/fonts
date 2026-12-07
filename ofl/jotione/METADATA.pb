@@ -16,7 +16,7 @@ subsets: "latin"
 subsets: "latin-ext"
 subsets: "menu"
 source {
-  repository_url: "https://github.com/etunni/joti"
+  repository_url: "https://github.com/googlefonts/joti"
   commit: "7feedf8bad69029e82ae281c7a100fb639d946e1"
   files {
     source_file: "OFL.txt"

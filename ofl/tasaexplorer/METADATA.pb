@@ -21,7 +21,7 @@ axes {
   max_value: 800.0
 }
 source {
-  repository_url: "https://github.com/localremotetw/TASA-Typeface-Collection"
+  repository_url: "https://github.com/googlefonts/TASA-Typeface-Collection"
   commit: "4c5acaf21a4cd84f9c49c9907d83a25d2350f635"
   archive_url: "https://github.com/localremotetw/TASA-Typeface-Collection/releases/download/v2.011/TASA-Typeface-Collection-v2.011.zip"
   config_yaml: "sources/config-TASAExplorer.yaml"

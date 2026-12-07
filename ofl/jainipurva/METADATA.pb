@@ -17,7 +17,7 @@ subsets: "latin"
 subsets: "latin-ext"
 subsets: "menu"
 source {
-  repository_url: "https://github.com/EkType/Jaini"
+  repository_url: "https://github.com/googlefonts/Jaini"
   commit: "4d2bcf9760fccb42eb95a079a17c430907059f58"
   config_yaml: "Source/jaini-purva.yaml"
   files {

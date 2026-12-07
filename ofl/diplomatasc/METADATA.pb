@@ -16,7 +16,7 @@ subsets: "latin"
 subsets: "latin-ext"
 subsets: "menu"
 source {
-  repository_url: "https://github.com/etunni/diplomata"
+  repository_url: "https://github.com/googlefonts/diplomata"
   commit: "32dc35e6b420631acc10808e1f92f74e3048e81d"
   config_yaml: "sources/diplomatasc.yaml"
   files {

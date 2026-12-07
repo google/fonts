@@ -1,10 +1,34 @@
-# LXGW WenKai TC — Source Investigation
+# LXGW WenKai TC
+
+**Model**: Claude Opus 5.5
+**Date**: 2026-12-02
+
+**Repo**: https://github.com/googlefonts/LxgwWenkaiTC
+**Commit**: a5cf76f5bd1f26cdf74ca1b22b9f6fe17b8d5bc5
+**Upstream repo**: https://github.com/aaronbell/LxgwWenkaiTC
+**Upstream commit**: a5cf76f5bd1f26cdf74ca1b22b9f6fe17b8d5bc5
+
+## Initial state
+
+The source block of METADATA.pb named the upstream repository, https://github.com/aaronbell/LxgwWenkaiTC, at `a5cf76f5bd1f`.
+
+## Actions taken
+
+https://github.com/aaronbell/LxgwWenkaiTC was forked into https://github.com/googlefonts/LxgwWenkaiTC, the googlefonts repository for this family. The fork holds `a5cf76f5bd1f` on its `main` branch. `repository_url` in METADATA.pb was changed to the fork; the commit, config and file mapping were left unchanged.
+
+## Final state
+
+The source is https://github.com/googlefonts/LxgwWenkaiTC at `a5cf76f5bd1f`, the same commit as before. The project is developed upstream at https://github.com/aaronbell/LxgwWenkaiTC; that repository and commit are recorded here and in the commit message so that later upstream changes can be found and brought into the fork.
+
+## Previous investigation
+
+## LXGW WenKai TC — Source Investigation
 
 **Model**: Claude Opus 4.6
 **Date**: 2026-03-03
 **Status**: needs_correction
 
-## METADATA.pb Source Block (current)
+### METADATA.pb Source Block (current)
 
 ```
 source {
@@ -30,7 +54,7 @@ source {
 }
 ```
 
-## Repository Analysis
+### Repository Analysis
 
 The `repository_url` in METADATA.pb points to `https://github.com/aaronbell/LxgwWenkaiTC`, which is Aaron Bell's **fork** of the original upstream repository `https://github.com/lxgw/LxgwWenkaiTC`.
 
@@ -41,7 +65,7 @@ The fork was created by Aaron Bell specifically for the Google Fonts onboarding 
 
 The cached repo at `upstream_repos/fontc_crater_cache/aaronbell/LxgwWenkaiTC` has HEAD detached at commit `a5cf76f5`, matching the referenced commit.
 
-### Repository Structure (at commit a5cf76f5)
+#### Repository Structure (at commit a5cf76f5)
 
 ```
 sources/
@@ -74,7 +98,7 @@ fonts/TTF/
 Makefile
 ```
 
-### Build Process
+#### Build Process
 
 The Makefile reveals a multi-step build process:
 1. `extract` — runs `sources/scripts/extract.py` (likely extracts compressed UFO sources)
@@ -100,7 +124,7 @@ autohintTTF: False
 
 Note: The `project.yaml` builds both the TC and Mono TC families together.
 
-## Onboarding History
+### Onboarding History
 
 The font was onboarded on 2024-05-16 via PR #7690 by Aaron Bell (`aaronbell`).
 
@@ -120,7 +144,7 @@ The font files were taken as **pre-built binaries** from `fonts/TTF/` in the ups
 **Subsequent changes to METADATA.pb**:
 - `53995c52a` (2025-03-25): Added `config_yaml: "sources/project.yaml"` field, removed `branch: "main"` field
 
-## Build Configuration
+### Build Configuration
 
 The upstream repo at `aaronbell/LxgwWenkaiTC` has a `sources/project.yaml` that serves as the gftools-builder config. The current METADATA.pb correctly references `config_yaml: "sources/project.yaml"`.
 
@@ -128,9 +152,9 @@ However, the build process is non-trivial: the Makefile shows that `gftools buil
 
 No override `config.yaml` exists in the google/fonts family directory.
 
-## Findings
+### Findings
 
-### Issue 1: Repository URL Points to Fork, Not Original Upstream
+#### Issue 1: Repository URL Points to Fork, Not Original Upstream
 
 The `repository_url` points to `aaronbell/LxgwWenkaiTC`, which is a fork of the original `lxgw/LxgwWenkaiTC`. The copyright string in the fonts themselves references the original: `https://github.com/lxgw/LxgwWenkaiTC`.
 
@@ -138,11 +162,11 @@ Aaron Bell created the fork specifically for onboarding — he added the gftools
 
 **Assessment**: The `repository_url` pointing to the fork is **intentional and correct for build purposes**, since the fork contains the build infrastructure. The original `lxgw/LxgwWenkaiTC` repo does not have a `sources/project.yaml` or the gftools-builder setup. However, ideally the `repository_url` should point to the canonical upstream repo, with the build infrastructure contributed there.
 
-### Issue 2: Complex Build Pipeline
+#### Issue 2: Complex Build Pipeline
 
 The `config_yaml` field references `sources/project.yaml`, but the actual build requires running custom scripts (extract, merge) before `gftools builder`. A standalone `gftools builder sources/project.yaml` invocation may not produce correct results without the prerequisite steps. This could be an issue for automated rebuild systems like fontc_crater.
 
-### Issue 3: Newer Commits in Fork
+#### Issue 3: Newer Commits in Fork
 
 The fork at `aaronbell/LxgwWenkaiTC` has commits after `a5cf76f5` (up to 2024-12-12), including:
 - Updated feature code and bumped version string
@@ -151,11 +175,11 @@ The fork at `aaronbell/LxgwWenkaiTC` has commits after `a5cf76f5` (up to 2024-12
 
 These newer commits have not been incorporated into google/fonts.
 
-### Summary
+#### Summary
 
 The commit hash `a5cf76f5` is **verified correct** — it matches the onboarding PR, the commit message, the binary file sizes, and the PR author's explicit reference. The source block data is largely accurate but the repository_url pointing to a fork rather than the canonical upstream is a potential concern.
 
-## Recommended Source Block
+### Recommended Source Block
 
 The current source block is acceptable as-is, since the fork contains the necessary build infrastructure. However, if a correction is desired:
 

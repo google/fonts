@@ -16,7 +16,7 @@ subsets: "latin"
 subsets: "latin-ext"
 subsets: "menu"
 source {
-  repository_url: "https://github.com/DylanYoungKoto/FacultyGlyphic"
+  repository_url: "https://github.com/googlefonts/FacultyGlyphic"
   commit: "0f609bebfae8490a140feebfd3faacf3dfa87d62"
   files {
     source_file: "OFL.txt"

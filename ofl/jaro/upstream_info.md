@@ -1,6 +1,30 @@
-# Investigation: Jaro
+# Jaro
 
-## Summary
+**Model**: Claude Opus 5.5
+**Date**: 2026-12-02
+
+**Repo**: https://github.com/googlefonts/Jaro
+**Commit**: 51096c4f8e9e0076709d509b905741470beb972d
+**Upstream repo**: https://github.com/agyeiarcher/Jaro
+**Upstream commit**: 51096c4f8e9e0076709d509b905741470beb972d
+
+## Initial state
+
+The source block of METADATA.pb named the upstream repository, https://github.com/agyeiarcher/Jaro, at `51096c4f8e9e`.
+
+## Actions taken
+
+https://github.com/agyeiarcher/Jaro was forked into https://github.com/googlefonts/Jaro, the googlefonts repository for this family. The fork holds `51096c4f8e9e` on its `main` branch. `repository_url` in METADATA.pb was changed to the fork; the commit, config and file mapping were left unchanged.
+
+## Final state
+
+The source is https://github.com/googlefonts/Jaro at `51096c4f8e9e`, the same commit as before. The project is developed upstream at https://github.com/agyeiarcher/Jaro; that repository and commit are recorded here and in the commit message so that later upstream changes can be found and brought into the fork.
+
+## Previous investigation
+
+## Investigation: Jaro
+
+### Summary
 
 | Field | Value |
 |-------|-------|
@@ -13,7 +37,7 @@
 | Status | complete |
 | Confidence | HIGH |
 
-## Source Data (METADATA.pb)
+### Source Data (METADATA.pb)
 
 ```
 source {
@@ -32,7 +56,7 @@ source {
 }
 ```
 
-## Investigation
+### Investigation
 
 The METADATA.pb already contains a complete source block with repository URL, commit hash, and config_yaml path.
 
@@ -47,6 +71,6 @@ The upstream repository `agyeiarcher/Jaro` is cached at `upstream_repos/fontc_cr
 
 The METADATA.pb lists designers as "Agyei Archer, Céline Hurka, Mirko Velimirović" (updated from the initial "Celine Hurka" spelling by commit `0c4315f94`).
 
-## Conclusion
+### Conclusion
 
 No action needed. The source block in METADATA.pb is complete and accurate with repository URL, commit hash (`51096c4f8e9e0076709d509b905741470beb972d`), and config_yaml (`sources/config.yaml`). All data is confirmed against the upstream repository and google/fonts commit history.

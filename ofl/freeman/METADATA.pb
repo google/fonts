@@ -17,7 +17,7 @@ subsets: "latin-ext"
 subsets: "menu"
 subsets: "vietnamese"
 source {
-  repository_url: "https://github.com/rfuenzalida/Freeman"
+  repository_url: "https://github.com/googlefonts/Freeman"
   commit: "5ced8a95f5b0e0c3dcea3b033398ba93a56fb687"
   archive_url: "https://github.com/rfuenzalida/Freeman/releases/download/v1.000/Freeman-v1.000.zip"
   files {

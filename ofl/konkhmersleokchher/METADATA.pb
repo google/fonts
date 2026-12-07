@@ -17,7 +17,7 @@ subsets: "latin"
 subsets: "latin-ext"
 subsets: "menu"
 source {
-  repository_url: "https://github.com/suonmaysophanith7/KonKhmer_SleokChher"
+  repository_url: "https://github.com/googlefonts/KonKhmer_SleokChher"
   commit: "1289371ce1f5f4f9223f023f607d83c98fc03625"
   files {
     source_file: "OFL.txt"

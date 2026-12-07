@@ -1,4 +1,28 @@
-# Investigation Report: Bitcount Grid Single
+# Bitcount Grid Single
+
+**Model**: Claude Opus 5.5
+**Date**: 2026-12-02
+
+**Repo**: https://github.com/googlefonts/TYPETR-Bitcount
+**Commit**: af0818eaeb3b0839806ea19134fc18f317cdcf5a
+**Upstream repo**: https://github.com/petrvanblokland/TYPETR-Bitcount
+**Upstream commit**: af0818eaeb3b0839806ea19134fc18f317cdcf5a
+
+## Initial state
+
+The source block of METADATA.pb named the upstream repository, https://github.com/petrvanblokland/TYPETR-Bitcount, at `af0818eaeb3b`.
+
+## Actions taken
+
+https://github.com/petrvanblokland/TYPETR-Bitcount was forked into https://github.com/googlefonts/TYPETR-Bitcount, the googlefonts repository for this family. The fork holds `af0818eaeb3b` on its `main` branch. `repository_url` in METADATA.pb was changed to the fork; the commit and file mapping were left unchanged.
+
+## Final state
+
+The source is https://github.com/googlefonts/TYPETR-Bitcount at `af0818eaeb3b`, the same commit as before. The project is developed upstream at https://github.com/petrvanblokland/TYPETR-Bitcount; that repository and commit are recorded here and in the commit message so that later upstream changes can be found and brought into the fork.
+
+## Previous investigation
+
+## Investigation Report: Bitcount Grid Single
 
 **Family Name:** Bitcount Grid Single
 **Slug:** bitcountgridsingle
@@ -12,7 +36,7 @@
 
 ---
 
-## Source Block (Current METADATA.pb)
+### Source Block (Current METADATA.pb)
 
 ```
 source {
@@ -32,13 +56,13 @@ source {
 
 No `config_yaml` field is set in the source block. An override `config.yaml` exists in the google/fonts family directory.
 
-## Repository
+### Repository
 
 - **URL:** https://github.com/petrvanblokland/TYPETR-Bitcount
 - **Cached at:** upstream_repos/fontc_crater_cache/petrvanblokland/TYPETR-Bitcount
 - **Remote verified:** Yes, matches `https://github.com/petrvanblokland/TYPETR-Bitcount`
 
-## Commit Verification
+### Commit Verification
 
 - **Referenced commit:** `af0818eaeb3b0839806ea19134fc18f317cdcf5a`
 - **Commit date:** 2025-01-13
@@ -47,7 +71,7 @@ No `config_yaml` field is set in the source block. An override `config.yaml` exi
 
 The referenced commit modified `fixAnchors.py` (a helper script), not font sources directly. The preceding commit `e81fcb91c` (2025-01-06, "Rebuild fonts") was the last commit that rebuilt the font binaries before this one.
 
-### Binary File Verification
+#### Binary File Verification
 
 The SHA-256 hash of `BitcountGridSingle[CRSV,ELSH,ELXP,slnt,wght].ttf` matched exactly between the google/fonts directory and the upstream repo at the referenced commit:
 
@@ -56,7 +80,7 @@ The SHA-256 hash of `BitcountGridSingle[CRSV,ELSH,ELXP,slnt,wght].ttf` matched e
 
 This confirms the binary file was taken directly from the upstream repo at the referenced commit without modification.
 
-## Onboarding History
+### Onboarding History
 
 - **Onboarding commit in google/fonts:** `7f41474fc` (2025-01-17, "Bitcount Grid Single: Version 1.0 added")
 - **Author:** Yanone (post@yanone.de)
@@ -66,7 +90,7 @@ This confirms the binary file was taken directly from the upstream repo at the r
 
 The onboarding was performed by Yanone using gftools-packager, taking the pre-built binary directly from the upstream repository. The commit message explicitly referenced the upstream repo and commit hash.
 
-## Source Files
+### Source Files
 
 The upstream repo contains gftools-builder compatible sources:
 
@@ -74,7 +98,7 @@ The upstream repo contains gftools-builder compatible sources:
 - **UFO sources:** 15 UFO directories under `sources/ufo/`, including `Bitcount_Grid_Single.ufo` and `Bitcount_Grid_Single-Italic.ufo`
 - **Upstream config.yaml:** `sources/config.yaml` -- existed at the referenced commit but only contains `familyName: Bitcount` (the base family name, not the specific sub-family)
 
-## Override config.yaml
+### Override config.yaml
 
 An override `config.yaml` exists in the google/fonts family directory at `ofl/bitcountgridsingle/config.yaml`, added in commit `f6c68379a` (2026-02-16, "Add override config.yaml for 50 font families").
 
@@ -91,7 +115,7 @@ This override is necessary because the upstream `sources/config.yaml` uses `fami
 
 Since the override config.yaml exists in the google/fonts family directory, the `config_yaml` field is correctly omitted from the METADATA.pb source block (google-fonts-sources auto-detects local overrides).
 
-## Additional Upstream Activity
+### Additional Upstream Activity
 
 Significant upstream development occurred after the referenced commit:
 - 2025-01-18: SampleSlider updates
@@ -103,7 +127,7 @@ Significant upstream development occurred after the referenced commit:
 
 These later changes have not been incorporated into google/fonts and would require a separate review process.
 
-## Summary
+### Summary
 
 | Field | Value |
 |-------|-------|

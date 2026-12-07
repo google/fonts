@@ -1,6 +1,30 @@
-# Investigation: Langar
+# Langar
 
-## Summary
+**Model**: Claude Opus 5.5
+**Date**: 2026-12-02
+
+**Repo**: https://github.com/googlefonts/Langar
+**Commit**: 82c844e60ab055cef1169f7825bc119ea3bd5090
+**Upstream repo**: https://github.com/typeland/Langar
+**Upstream commit**: 82c844e60ab055cef1169f7825bc119ea3bd5090
+
+## Initial state
+
+The source block of METADATA.pb named the upstream repository, https://github.com/typeland/Langar, at `82c844e60ab0`.
+
+## Actions taken
+
+https://github.com/typeland/Langar was forked into https://github.com/googlefonts/Langar, the googlefonts repository for this family. The fork holds `82c844e60ab0` on its `master` branch. `repository_url` in METADATA.pb was changed to the fork; the commit and file mapping were left unchanged.
+
+## Final state
+
+The source is https://github.com/googlefonts/Langar at `82c844e60ab0`, the same commit as before. The project is developed upstream at https://github.com/typeland/Langar; that repository and commit are recorded here and in the commit message so that later upstream changes can be found and brought into the fork.
+
+## Previous investigation
+
+## Investigation: Langar
+
+### Summary
 
 | Field | Value |
 |-------|-------|
@@ -13,7 +37,7 @@
 | Status | missing_config |
 | Confidence | HIGH |
 
-## Source Data (METADATA.pb)
+### Source Data (METADATA.pb)
 
 ```
 source {
@@ -35,7 +59,7 @@ source {
 }
 ```
 
-## Investigation
+### Investigation
 
 The METADATA.pb has both `repository_url` and `commit` hash, with explicit file mappings. The commit `82c844e60ab055cef1169f7825bc119ea3bd5090` was verified to exist in the upstream repo at `upstream_repos/fontc_crater_cache/typeland/Langar/`:
 
@@ -52,6 +76,6 @@ The google/fonts history shows:
 
 The file mappings reference `Fonts/TTF/Langar-Regular.ttf`, suggesting the upstream repo distributes prebuilt TTF files rather than using gftools-builder sources. No `config.yaml` was found in the upstream repo.
 
-## Conclusion
+### Conclusion
 
 Commit hash and repository URL are both present and verified. The upstream repo provides prebuilt TTF binaries, and no `config.yaml` is present. The explicit file mapping in METADATA.pb suggests this was onboarded using gftools-packager in file-copy mode rather than a build pipeline.

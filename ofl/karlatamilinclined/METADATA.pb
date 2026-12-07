@@ -21,6 +21,7 @@ fonts {
   full_name: "Karla Tamil Inclined Bold"
   copyright: "Copyright (c) 2011-2012, Jonathan Pinhorn (jonpinhorn.typedesign@gmail.com), with Reserved Font Names \'Karla\'"
 }
+subsets: "menu"
 subsets: "tamil"
 primary_script: "Taml"
 source {

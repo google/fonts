@@ -16,7 +16,7 @@ subsets: "japanese"
 subsets: "latin"
 subsets: "menu"
 source {
-  repository_url: "https://github.com/shibuyafont/shizuru-font"
+  repository_url: "https://github.com/googlefonts/shizuru-font"
   files {
     source_file: "fonts/ttf/ShizuruFont-Regular.ttf"
     dest_file: "Shizuru-Regular.ttf"

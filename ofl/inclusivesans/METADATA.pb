@@ -31,7 +31,7 @@ axes {
   max_value: 700.0
 }
 source {
-  repository_url: "https://github.com/LivKing/Inclusive-Sans"
+  repository_url: "https://github.com/googlefonts/Inclusive-Sans"
   commit: "38b8ed1dd67bd25ef4180140492810cf050ef501"
   files {
     source_file: "OFL.txt"

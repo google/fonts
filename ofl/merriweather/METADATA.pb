@@ -47,7 +47,7 @@ registry_default_overrides {
   value: 18.0
 }
 source {
-  repository_url: "https://github.com/EbenSorkin/Merriweather4"
+  repository_url: "https://github.com/googlefonts/Merriweather4"
   commit: "e586023aa0fe1dba9a7d4ec80fa8b9e546cb7ecf"
   archive_url: "https://github.com/EbenSorkin/Merriweather4/releases/download/4.008/Merriweather4-4.008.zip"
   files {

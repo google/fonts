@@ -19,7 +19,7 @@ subsets: "latin"
 subsets: "latin-ext"
 subsets: "menu"
 source {
-  repository_url: "https://github.com/NaN-xyz/Rubik-Filtered"
+  repository_url: "https://github.com/googlefonts/Rubik-Filtered"
   commit: "70c5affdb044fecf4eb4988c320b8bfa8e8005c6"
   config_yaml: "glitch/sources/glitch.yaml"
   files {

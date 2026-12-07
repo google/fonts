@@ -22,7 +22,7 @@ axes {
   max_value: 700.0
 }
 source {
-  repository_url: "https://github.com/eifetx/Pixelify-Sans"
+  repository_url: "https://github.com/googlefonts/Pixelify-Sans"
   commit: "39df74aba80df8157546034b878e8be1eb565ced"
   files {
     source_file: "OFL.txt"

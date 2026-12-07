@@ -1,12 +1,36 @@
 # Amita
 
+**Model**: Claude Opus 5.5
+**Date**: 2026-12-02
+
+**Repo**: https://github.com/googlefonts/Amita
+**Commit**: bc05021c474e3b5fbe7c97f037df6331f9fb2b53
+**Upstream repo**: https://github.com/etunni/Amita
+**Upstream commit**: bc05021c474e3b5fbe7c97f037df6331f9fb2b53
+
+## Initial state
+
+The source block of METADATA.pb named the upstream repository, https://github.com/etunni/Amita, at `bc05021c474e`.
+
+## Actions taken
+
+https://github.com/etunni/Amita was forked into https://github.com/googlefonts/Amita, the googlefonts repository for this family. The fork holds `bc05021c474e` on its `master` branch. `repository_url` in METADATA.pb was changed to the fork; the commit and file mapping were left unchanged.
+
+## Final state
+
+The source is https://github.com/googlefonts/Amita at `bc05021c474e`, the same commit as before. The project is developed upstream at https://github.com/etunni/Amita; that repository and commit are recorded here and in the commit message so that later upstream changes can be found and brought into the fork.
+
+## Previous investigation
+
+## Amita
+
 **Status**: `complete`
 **Date**: 2026-02-25
 **Designer**: Eduardo Tunni, Brian Bonislawsky
 **License**: OFL
 **METADATA.pb**: `ofl/amita/METADATA.pb`
 
-## Data
+### Data
 
 | Field | Value |
 |-------|-------|
@@ -14,40 +38,40 @@
 | Commit | `bc05021c474e3b5fbe7c97f037df6331f9fb2b53` |
 | Config YAML | `sources/config.yaml` |
 
-## Methodology
+### Methodology
 
-### Repository URL
+#### Repository URL
 Pre-existing in METADATA.pb `source { repository_url }` field.
 
-### Commit Hash
+#### Commit Hash
 Pre-existing in METADATA.pb `source { commit }` field.
 - Commit date: 2023-02-01 13:08:50 -0300
 - Commit message: "Merge pull request #7 from emmamarichal/master"
 
-### Config YAML
+#### Config YAML
 Found `sources/config.yaml` in upstream repository at the recorded commit hash.
 
-## Evidence
+### Evidence
 
-### METADATA.pb source block
+#### METADATA.pb source block
 - `repository_url`: `https://github.com/etunni/Amita`
 - `commit`: `92680c07f01285a23744cda1190690c5c7f3f73c`
 - `config_yaml`: `sources/config.yaml`
 
-### google/fonts history
+#### google/fonts history
 - Last font modification: `c7beb6552615`
 - Date: 2017-08-07 21:45:27 +0100
 - Subject: "hotfix-amita: v1.004 added (#762)"
 
-### Upstream repo cache
+#### Upstream repo cache
 - Cached at: `etunni/Amita`
 - Commit `92680c07f012` verified ✓
 
-## Confidence
+### Confidence
 
 **High**: URL pre-existing in METADATA.pb; commit pre-existing in METADATA.pb
 
-## Source pin corrected (checked 2026-11-11)
+### Source pin corrected (checked 2026-11-11)
 
 **Model**: Claude Opus 5.5
 

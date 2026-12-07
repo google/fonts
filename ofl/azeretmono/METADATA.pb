@@ -30,7 +30,7 @@ axes {
   max_value: 900.0
 }
 source {
-  repository_url: "https://github.com/displaay/Azeret"
+  repository_url: "https://github.com/googlefonts/Azeret"
   commit: "3d45a6c3e094f08bfc70551b525bd2037cac51ba"
   files {
     source_file: "fonts/variable/AzeretMono[wght].ttf"

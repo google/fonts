@@ -17,7 +17,7 @@ subsets: "latin"
 subsets: "latin-ext"
 subsets: "menu"
 source {
-  repository_url: "https://github.com/JAMO-TYPEFACE/Orbit"
+  repository_url: "https://github.com/googlefonts/Orbit"
   commit: "95122395c6d1fda07aebdf36f566a75678bc3bdd"
   files {
     source_file: "OFL.txt"

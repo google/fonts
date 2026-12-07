@@ -1,6 +1,30 @@
-# Investigation: League Gothic
+# League Gothic
 
-## Summary
+**Model**: Claude Opus 5.5
+**Date**: 2026-12-02
+
+**Repo**: https://github.com/googlefonts/league-gothic
+**Commit**: f1d4a1c8c1db3c4a32cc13763c5fbb1776b5d478
+**Upstream repo**: https://github.com/sursly/league-gothic
+**Upstream commit**: f1d4a1c8c1db3c4a32cc13763c5fbb1776b5d478
+
+## Initial state
+
+The source block of METADATA.pb named the upstream repository, https://github.com/sursly/league-gothic, at `f1d4a1c8c1db`.
+
+## Actions taken
+
+https://github.com/sursly/league-gothic was forked into https://github.com/googlefonts/league-gothic, the googlefonts repository for this family. The fork holds `f1d4a1c8c1db` on its `master` branch. `repository_url` in METADATA.pb was changed to the fork; the commit, config and file mapping were left unchanged.
+
+## Final state
+
+The source is https://github.com/googlefonts/league-gothic at `f1d4a1c8c1db`, the same commit as before. The project is developed upstream at https://github.com/sursly/league-gothic; that repository and commit are recorded here and in the commit message so that later upstream changes can be found and brought into the fork.
+
+## Previous investigation
+
+## Investigation: League Gothic
+
+### Summary
 
 | Field | Value |
 |-------|-------|
@@ -13,7 +37,7 @@
 | Status | complete |
 | Confidence | HIGH |
 
-## Source Data (METADATA.pb)
+### Source Data (METADATA.pb)
 
 ```
 source {
@@ -32,7 +56,7 @@ source {
 }
 ```
 
-## Investigation
+### Investigation
 
 The METADATA.pb has `repository_url`, `commit` hash, and `config_yaml` all populated. The commit `f1d4a1c8c1db3c4a32cc13763c5fbb1776b5d478` was verified to exist in the upstream repo at `upstream_repos/fontc_crater_cache/sursly/league-gothic/`:
 
@@ -51,6 +75,6 @@ The google/fonts history shows:
 
 All fields are present and verified.
 
-## Conclusion
+### Conclusion
 
 All source metadata fields are complete and verified. No action needed.

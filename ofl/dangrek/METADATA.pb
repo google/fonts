@@ -16,7 +16,7 @@ subsets: "khmer"
 subsets: "latin"
 subsets: "menu"
 source {
-  repository_url: "https://github.com/danhhong/Dangrek"
+  repository_url: "https://github.com/googlefonts/Dangrek"
   commit: "a8da8cf02ec7e96f45716b0052a027007bb042c2"
   config_yaml: "Source/builder.yaml"
   files {

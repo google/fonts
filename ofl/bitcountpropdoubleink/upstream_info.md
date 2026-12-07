@@ -1,6 +1,30 @@
-# Investigation: Bitcount Prop Double Ink
+# Bitcount Prop Double Ink
 
-## Summary
+**Model**: Claude Opus 5.5
+**Date**: 2026-12-02
+
+**Repo**: https://github.com/googlefonts/TYPETR-Bitcount
+**Commit**: 89e7994f73b7f5ced80e7cf493d40be9e66ff82f
+**Upstream repo**: https://github.com/petrvanblokland/TYPETR-Bitcount
+**Upstream commit**: 89e7994f73b7f5ced80e7cf493d40be9e66ff82f
+
+## Initial state
+
+The source block of METADATA.pb named the upstream repository, https://github.com/petrvanblokland/TYPETR-Bitcount, at `89e7994f73b7`.
+
+## Actions taken
+
+https://github.com/petrvanblokland/TYPETR-Bitcount was forked into https://github.com/googlefonts/TYPETR-Bitcount, the googlefonts repository for this family. The fork holds `89e7994f73b7` on its `main` branch. `repository_url` in METADATA.pb was changed to the fork; the commit and file mapping were left unchanged.
+
+## Final state
+
+The source is https://github.com/googlefonts/TYPETR-Bitcount at `89e7994f73b7`, the same commit as before. The project is developed upstream at https://github.com/petrvanblokland/TYPETR-Bitcount; that repository and commit are recorded here and in the commit message so that later upstream changes can be found and brought into the fork.
+
+## Previous investigation
+
+## Investigation: Bitcount Prop Double Ink
+
+### Summary
 
 | Field | Value |
 |-------|-------|
@@ -13,7 +37,7 @@
 | Status | complete |
 | Confidence | HIGH |
 
-## Source Data (METADATA.pb)
+### Source Data (METADATA.pb)
 
 ```
 source {
@@ -31,7 +55,7 @@ source {
 }
 ```
 
-## Investigation
+### Investigation
 
 The METADATA.pb contains a source block with repository URL and commit hash. No `config_yaml` is set in METADATA.pb.
 
@@ -50,11 +74,11 @@ buildOTF: false
 
 Per policy, since an override `config.yaml` exists in the google/fonts directory, the `config_yaml` field is correctly omitted from METADATA.pb.
 
-## Conclusion
+### Conclusion
 
 The METADATA.pb source block is complete. The commit `89e7994f73b7f5ced80e7cf493d40be9e66ff82f` is confirmed as the onboarding commit. An override `config.yaml` is present in the google/fonts family directory. No action needed.
 
-## Recent upstream/main activity (post-investigation)
+### Recent upstream/main activity (post-investigation)
 
 - **2025-09-05** — Emma Marichal, commit [`beed7dadc`](https://github.com/google/fonts/commit/beed7dadc) ("Bitcount Prop Double Ink: Version 1.001 added"): initial v1.001 onboarding via gftools-packager. Source block references `petrvanblokland/TYPETR-Bitcount@89e7994f73b7f5ced80e7cf493d40be9e66ff82f` (shared with the Bitcount sibling families).
 - **2025-09-05** — Emma Marichal, commit [`a223b37be`](https://github.com/google/fonts/commit/a223b37be) ("update OFL link"): same-day OFL.txt URL fix.

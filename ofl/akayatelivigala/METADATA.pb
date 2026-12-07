@@ -17,7 +17,7 @@ subsets: "latin-ext"
 subsets: "menu"
 subsets: "telugu"
 source {
-  repository_url: "https://github.com/vaishnavimurthy/Akaya-Telivigala"
+  repository_url: "https://github.com/googlefonts/Akaya-Telivigala"
   commit: "93b31e45b69178ecfdb48981a5aa8a8b33bb0340"
   files {
     source_file: "OFL.txt"

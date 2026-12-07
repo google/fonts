@@ -16,7 +16,7 @@ subsets: "latin"
 subsets: "latin-ext"
 subsets: "menu"
 source {
-  repository_url: "https://github.com/Omnibus-Type/Bahiana"
+  repository_url: "https://github.com/googlefonts/Bahiana"
   commit: "43505501149a661266ef6c7603fe0d6ddd58984e"
 }
 stroke: "SANS_SERIF"

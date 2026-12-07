@@ -63,7 +63,7 @@ subsets: "menu"
 subsets: "thai"
 subsets: "vietnamese"
 source {
-  repository_url: "https://github.com/cadsondemak/maitree"
+  repository_url: "https://github.com/googlefonts/maitree"
   commit: "e530c1fb68e167a5e990b8125e62231cbedfe4be"
 }
 primary_script: "Thai"

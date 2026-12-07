@@ -1,11 +1,35 @@
 # Flow Block
 
+**Model**: Claude Opus 5.5
+**Date**: 2026-12-02
+
+**Repo**: https://github.com/googlefonts/flow-typeface
+**Commit**: 44f3478408936f5240cbc4fb3f7b4ed19d22822e
+**Upstream repo**: https://github.com/HYPD/flow-typeface
+**Upstream commit**: 44f3478408936f5240cbc4fb3f7b4ed19d22822e
+
+## Initial state
+
+The source block of METADATA.pb named the upstream repository, https://github.com/HYPD/flow-typeface, at `44f347840893`.
+
+## Actions taken
+
+https://github.com/HYPD/flow-typeface was forked into https://github.com/googlefonts/flow-typeface, the googlefonts repository for this family. The fork holds `44f347840893` on its `main` branch. `repository_url` in METADATA.pb was changed to the fork; the commit, config and file mapping were left unchanged.
+
+## Final state
+
+The source is https://github.com/googlefonts/flow-typeface at `44f347840893`, the same commit as before. The project is developed upstream at https://github.com/HYPD/flow-typeface; that repository and commit are recorded here and in the commit message so that later upstream changes can be found and brought into the fork.
+
+## Previous investigation
+
+## Flow Block
+
 **Date investigated**: 2026-02-27
 **Status**: complete
 **Designer**: Dan Ross
 **METADATA.pb path**: `ofl/flowblock/METADATA.pb`
 
-## Source Data
+### Source Data
 
 | Field | Value |
 |-------|-------|
@@ -14,14 +38,14 @@
 | Config YAML | `Block/sources/config.yaml` |
 | Branch | `main` |
 
-## How the Repository URL Was Found
+### How the Repository URL Was Found
 
 The repository URL `https://github.com/HYPD/flow-typeface` was already present in the METADATA.pb `source { repository_url }` field. It is confirmed by:
 - The copyright string in the font files: "Copyright 2020 The Flow Project Authors (https://github.com/HYPD/flow-typeface)"
 - The gftools-packager commit message in google/fonts PR #3957, which explicitly references this URL
 - The DESCRIPTION.en_us.html file, which links to `github.com/HYPD/flow-typeface`
 
-## How the Commit Hash Was Identified
+### How the Commit Hash Was Identified
 
 The commit hash `44f3478408936f5240cbc4fb3f7b4ed19d22822e` was identified from the gftools-packager onboarding commit in google/fonts. The onboarding commit `4eafa0895` (PR #3957, 2021-10-22, by Rosalie Wagner) states: "Flow Block Version 1.101; ttfautohint (v1.8.3) taken from the upstream repo https://github.com/HYPD/flow-typeface at commit https://github.com/HYPD/flow-typeface/commit/44f3478408936f5240cbc4fb3f7b4ed19d22822e."
 
@@ -31,7 +55,7 @@ This commit (`44f3478`) is the HEAD of the upstream repository's main branch. It
 
 The METADATA.pb already contained this commit hash, having been set by a prior enrichment commit (`6d43afe79`, 2025-09-18).
 
-## Build Configuration
+### Build Configuration
 
 The upstream repository contains a valid `config.yaml` at `Block/sources/config.yaml`:
 ```yaml
@@ -44,7 +68,7 @@ This is a gftools-builder configuration that builds from `FlowBlock.glyphs` as a
 
 The METADATA.pb correctly references this config path in the `config_yaml` field.
 
-## Relationship to Other Flow Families
+### Relationship to Other Flow Families
 
 Flow Block shares the `HYPD/flow-typeface` repository with Flow Circular and Flow Rounded. The repository is organized with separate directories for each variant:
 - `Block/` - Flow Block sources and fonts
@@ -53,12 +77,12 @@ Flow Block shares the `HYPD/flow-typeface` repository with Flow Circular and Flo
 
 All three families were onboarded simultaneously in google/fonts PR #3957 on 2021-10-22, all from the same upstream commit `44f3478`.
 
-## Timeline
+### Timeline
 
 - **2021-10-21**: Upstream commit `44f3478` (merge of PR #1 from RosaWagner, "Ready for GF")
 - **2021-10-22**: All three Flow families onboarded to google/fonts by Rosalie Wagner in PR #3957 (commit `4eafa0895`)
 - **2025-09-18**: Commit hash added to METADATA.pb source block (commit `6d43afe79`)
 
-## Issues Found
+### Issues Found
 
 None. The METADATA.pb on upstream/main has the correct repository URL, commit hash, config_yaml path, and branch. The source block is complete with file mappings. No further action needed.

@@ -30,7 +30,7 @@ axes {
   max_value: 700.0
 }
 source {
-  repository_url: "https://github.com/anrt-type/ANRT-Baskervville"
+  repository_url: "https://github.com/googlefonts/ANRT-Baskervville"
   commit: "0629447774568fd957d98736487afb000be38b55"
   files {
     source_file: "OFL.txt"

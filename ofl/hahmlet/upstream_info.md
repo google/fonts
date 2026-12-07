@@ -1,10 +1,34 @@
-# Investigation Report: Hahmlet
+# Hahmlet
 
-## Summary
+**Model**: Claude Opus 5.5
+**Date**: 2026-12-02
+
+**Repo**: https://github.com/googlefonts/hahmlet
+**Commit**: 106541144954a9b7037b8d3837097ba660312655
+**Upstream repo**: https://github.com/hyper-type/hahmlet
+**Upstream commit**: 106541144954a9b7037b8d3837097ba660312655
+
+## Initial state
+
+The source block of METADATA.pb named the upstream repository, https://github.com/hyper-type/hahmlet, at `106541144954`.
+
+## Actions taken
+
+https://github.com/hyper-type/hahmlet was forked into https://github.com/googlefonts/hahmlet, the googlefonts repository for this family. The fork holds `106541144954` on its `master` branch. `repository_url` in METADATA.pb was changed to the fork; the commit, config and file mapping were left unchanged.
+
+## Final state
+
+The source is https://github.com/googlefonts/hahmlet at `106541144954`, the same commit as before. The project is developed upstream at https://github.com/hyper-type/hahmlet; that repository and commit are recorded here and in the commit message so that later upstream changes can be found and brought into the fork.
+
+## Previous investigation
+
+## Investigation Report: Hahmlet
+
+### Summary
 
 Hahmlet is a Korean serif variable font (weight axis: 100-900) designed by Hypertype. It was first added to Google Fonts in May 2021 (v1.001) via gftools-packager and updated to v1.002 in September 2021. The upstream repository at `hyper-type/hahmlet` contains a `.glyphs` source file and a `config.yaml` for gftools-builder. The METADATA.pb already has a complete source block with repository URL, commit hash, and config_yaml path -- all verified as correct.
 
-## Key Findings
+### Key Findings
 
 | Field             | Value |
 |-------------------|-------|
@@ -16,9 +40,9 @@ Hahmlet is a Korean serif variable font (weight axis: 100-900) designed by Hyper
 | **Status**        | complete |
 | **Confidence**    | HIGH |
 
-## Investigation Details
+### Investigation Details
 
-### METADATA.pb Review
+#### METADATA.pb Review
 
 The current METADATA.pb in `ofl/hahmlet/` contains a complete source block:
 
@@ -45,7 +69,7 @@ source {
 
 This is a well-populated source block with all required fields: `repository_url`, `commit`, and `config_yaml`.
 
-### Google Fonts Repository History
+#### Google Fonts Repository History
 
 | Commit | Date | Description |
 |--------|------|-------------|
@@ -60,7 +84,7 @@ This is a well-populated source block with all required fields: `repository_url`
 
 **Commit `9d738e639`** (2025-04-03): Added the `commit` and `config_yaml` fields to METADATA.pb, referencing the v1.002 commit hash from PR #3759.
 
-### Upstream Repository Analysis
+#### Upstream Repository Analysis
 
 The repository at `https://github.com/hyper-type/hahmlet` is the original source repository maintained by the Hypertype team.
 
@@ -91,7 +115,7 @@ The repository at `https://github.com/hyper-type/hahmlet` is the original source
 - `sources/config.yaml` -- gftools-builder configuration
 - `sources/postprocessing.py` -- Post-processing script
 
-### Build Configuration
+#### Build Configuration
 
 The `sources/config.yaml` in the upstream repository:
 
@@ -130,11 +154,11 @@ stat:
 
 This is a proper gftools-builder config referencing the `Hahmlet.glyphs` source file with weight axis configuration and STAT table values.
 
-## Conclusion
+### Conclusion
 
 Hahmlet has a fully complete source tracking setup in METADATA.pb. The repository URL, commit hash, and config_yaml path are all verified as correct. The commit `10654114` matches the v1.002 update referenced in PR #3759 and introduced the config.yaml to the upstream repo. No changes are needed.
 
-### Recommended METADATA.pb source block
+#### Recommended METADATA.pb source block
 
 The existing source block is correct. No changes needed:
 
@@ -159,5 +183,5 @@ source {
 }
 ```
 
-### Status: `complete`
-### Confidence: HIGH
+#### Status: `complete`
+#### Confidence: HIGH

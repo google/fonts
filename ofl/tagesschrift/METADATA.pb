@@ -16,7 +16,7 @@ subsets: "latin"
 subsets: "latin-ext"
 subsets: "menu"
 source {
-  repository_url: "https://github.com/yanone/tagesschrift"
+  repository_url: "https://github.com/googlefonts/tagesschrift"
   commit: "3c08faf1630c3e56d5c893f013f421ed33a62d0e"
   files {
     source_file: "OFL.txt"

@@ -35,7 +35,7 @@ subsets: "latin"
 subsets: "latin-ext"
 subsets: "menu"
 source {
-  repository_url: "https://github.com/docrepair-fonts/belanosima-fonts"
+  repository_url: "https://github.com/googlefonts/belanosima-fonts"
   commit: "b772e9b7c44f32e17230f255fac9cac4bfaaa07f"
   files {
     source_file: "OFL.txt"

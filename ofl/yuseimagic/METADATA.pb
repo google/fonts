@@ -17,7 +17,7 @@ subsets: "latin"
 subsets: "latin-ext"
 subsets: "menu"
 source {
-  repository_url: "https://github.com/tanukifont/YuseiMagic"
+  repository_url: "https://github.com/googlefonts/YuseiMagic"
   files {
     source_file: "fonts/ttf/YuseiMagic-Regular.ttf"
     dest_file: "YuseiMagic-Regular.ttf"

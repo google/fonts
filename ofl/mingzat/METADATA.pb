@@ -17,7 +17,7 @@ subsets: "latin-ext"
 subsets: "lepcha"
 subsets: "menu"
 source {
-  repository_url: "https://github.com/silnrsi/font-mingzat"
+  repository_url: "https://github.com/googlefonts/font-mingzat"
   commit: "613ac08e03fe5cecd4a3cdb636775f4ce33225dd"
   archive_url: "https://github.com/silnrsi/font-mingzat/releases/download/v1.200/Mingzat-1.200.zip"
   files {

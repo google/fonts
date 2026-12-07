@@ -17,7 +17,7 @@ subsets: "latin-ext"
 subsets: "menu"
 subsets: "vietnamese"
 source {
-  repository_url: "https://github.com/SorkinType/Pinyon"
+  repository_url: "https://github.com/googlefonts/Pinyon"
   commit: "91d502f9b3a98c210c54916c356caa534cdc4d70"
   files {
     source_file: "OFL.txt"

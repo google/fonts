@@ -1,10 +1,34 @@
-# Madimi One — Source Investigation
+# Madimi One
+
+**Model**: Claude Opus 5.5
+**Date**: 2026-12-02
+
+**Repo**: https://github.com/googlefonts/madimi
+**Commit**: b0fedf3bfa1ac17a00bdbcbf06e8fe2aecfa009e
+**Upstream repo**: https://github.com/TaVaTake/madimi
+**Upstream commit**: b0fedf3bfa1ac17a00bdbcbf06e8fe2aecfa009e
+
+## Initial state
+
+The source block of METADATA.pb named the upstream repository, https://github.com/TaVaTake/madimi, at `b0fedf3bfa1a`.
+
+## Actions taken
+
+https://github.com/TaVaTake/madimi was forked into https://github.com/googlefonts/madimi, the googlefonts repository for this family. The fork holds `b0fedf3bfa1a` on its `main` branch. `repository_url` in METADATA.pb was changed to the fork; the commit, config and file mapping were left unchanged.
+
+## Final state
+
+The source is https://github.com/googlefonts/madimi at `b0fedf3bfa1a`, the same commit as before. The project is developed upstream at https://github.com/TaVaTake/madimi; that repository and commit are recorded here and in the commit message so that later upstream changes can be found and brought into the fork.
+
+## Previous investigation
+
+## Madimi One — Source Investigation
 
 **Model**: Claude Opus 4.6
 **Date**: 2026-03-03
 **Status**: complete
 
-## METADATA.pb Source Block (current)
+### METADATA.pb Source Block (current)
 
 ```
 source {
@@ -27,7 +51,7 @@ source {
 }
 ```
 
-## Repository Analysis
+### Repository Analysis
 
 - **Repository**: https://github.com/TaVaTake/madimi
 - **Cached at**: `upstream_repos/fontc_crater_cache/TaVaTake/madimi/` (shallow clone)
@@ -42,7 +66,7 @@ The repository follows the googlefonts project template structure with standard 
 - `fonts/webfonts/` — contains `MadimiOne-Regular.woff2`
 - `.github/workflows/build.yaml` — CI build configuration using gftools
 
-## Onboarding History
+### Onboarding History
 
 The font had two onboarding attempts:
 
@@ -56,7 +80,7 @@ The font had two onboarding attempts:
 
 The old `ofl/madimi/` directory no longer exists in google/fonts.
 
-## Build Configuration
+### Build Configuration
 
 - **config.yaml location**: `sources/config.yaml` (in upstream repo)
 - **config.yaml content**:
@@ -70,7 +94,7 @@ The old `ofl/madimi/` directory no longer exists in google/fonts.
 
 The config.yaml is minimal and valid — it references a single `.glyphs` source file and specifies the family name.
 
-## Findings
+### Findings
 
 1. **Commit hash verified**: The binary font file `MadimiOne-Regular.ttf` in google/fonts matches exactly (MD5: `f3176b75b22ef9065ab6206cf52e830c`) with the file at `fonts/ttf/MadimiOne-Regular.ttf` in the upstream repo at commit `b0fedf3`. This confirms the commit hash is correct.
 
@@ -82,7 +106,7 @@ The config.yaml is minimal and valid — it references a single `.glyphs` source
 
 5. **No corrections needed**: All metadata is accurate and complete.
 
-## Recommended Source Block
+### Recommended Source Block
 
 The current source block is correct and complete. No changes are needed:
 

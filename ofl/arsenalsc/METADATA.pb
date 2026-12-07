@@ -46,7 +46,7 @@ subsets: "latin-ext"
 subsets: "menu"
 subsets: "vietnamese"
 source {
-  repository_url: "https://github.com/alexeiva/Arsenal"
+  repository_url: "https://github.com/googlefonts/Arsenal"
   commit: "e34db566b2f5de986eea9b36986d602015d80615"
   files {
     source_file: "OFL.txt"

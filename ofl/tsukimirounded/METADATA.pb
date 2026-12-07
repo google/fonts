@@ -53,7 +53,7 @@ subsets: "latin"
 subsets: "latin-ext"
 subsets: "menu"
 source {
-  repository_url: "https://github.com/mt-funa/Tsukimi-Rounded"
+  repository_url: "https://github.com/googlefonts/Tsukimi-Rounded"
   files {
     source_file: "fonts/ttf/TsukimiRounded-Light.ttf"
     dest_file: "TsukimiRounded-Light.ttf"

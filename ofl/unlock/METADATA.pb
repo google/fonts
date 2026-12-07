@@ -16,7 +16,7 @@ subsets: "latin"
 subsets: "latin-ext"
 subsets: "menu"
 source {
-  repository_url: "https://github.com/etunni/unlock"
+  repository_url: "https://github.com/googlefonts/unlock"
   commit: "cf3defaec0849f2d59a9db60eb810ffa32d07eee"
   files {
     source_file: "OFL.txt"

@@ -15,7 +15,7 @@ fonts {
 subsets: "latin"
 subsets: "menu"
 source {
-  repository_url: "https://github.com/cyrealtype/Wire-One"
+  repository_url: "https://github.com/googlefonts/Wire-One"
   commit: "16db96d77889d4a8de2015ca5f3fc965446437d4"
   config_yaml: "sources/builder.yaml"
   files {

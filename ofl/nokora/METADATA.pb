@@ -21,7 +21,7 @@ axes {
   max_value: 900.0
 }
 source {
-  repository_url: "https://github.com/danhhong/Nokora"
+  repository_url: "https://github.com/googlefonts/Nokora"
   commit: "9c5f991b700b9be3519315a854a7b986e6877ace"
   config_yaml: "Source/builder.yaml"
   files {

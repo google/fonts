@@ -19,7 +19,7 @@ subsets: "latin"
 subsets: "latin-ext"
 subsets: "menu"
 source {
-  repository_url: "https://github.com/etunni/kurale"
+  repository_url: "https://github.com/googlefonts/kurale"
   commit: "08bf7684d57c6faacff84e6c5ab31df6b7beae18"
   files {
     source_file: "fonts/Kurale-Regular.ttf"

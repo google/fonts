@@ -30,7 +30,7 @@ axes {
   max_value: 900.0
 }
 source {
-  repository_url: "https://github.com/usted/Albert-Sans"
+  repository_url: "https://github.com/googlefonts/Albert-Sans"
   commit: "f7f46082233f5a29cb71d6ae1d8d0ef9c7962d6c"
   files {
     source_file: "OFL.txt"

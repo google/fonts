@@ -21,7 +21,7 @@ axes {
   max_value: 100.0
 }
 source {
-  repository_url: "https://github.com/vercel/geist-font"
+  repository_url: "https://github.com/googlefonts/geist-font"
   commit: "10dc7658f13c38a474cde201bb09a4617267545b"
   files {
     source_file: "fonts/GeistPixel/variable/GeistPixel[ELSH].ttf"

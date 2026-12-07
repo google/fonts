@@ -31,7 +31,7 @@ axes {
   max_value: 900.0
 }
 source {
-  repository_url: "https://github.com/Etcetera-Type-Co/Epilogue"
+  repository_url: "https://github.com/googlefonts/Epilogue"
   commit: "7a46afad13fd6e996e387559478fe8b4c7bb1807"
   config_yaml: "sources/config.yaml"
 }

@@ -16,7 +16,7 @@ subsets: "latin"
 subsets: "latin-ext"
 subsets: "menu"
 source {
-  repository_url: "https://github.com/m4rc1e/Trocchi"
+  repository_url: "https://github.com/googlefonts/Trocchi"
   commit: "543ac4fee3173ed80706c4caf5398b8bb3439ae1"
   files {
     source_file: "fonts/ttf/Trocchi-Regular.ttf"

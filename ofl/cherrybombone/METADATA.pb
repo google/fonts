@@ -18,7 +18,7 @@ subsets: "latin-ext"
 subsets: "menu"
 subsets: "vietnamese"
 source {
-  repository_url: "https://github.com/satsuyako/CherryBomb"
+  repository_url: "https://github.com/googlefonts/CherryBomb"
   commit: "9171b63b087c39b1d769287287f38582a57911eb"
   files {
     source_file: "fonts/ttf/CherryBombOne-Regular.ttf"

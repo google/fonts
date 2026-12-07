@@ -35,7 +35,7 @@ axes {
   max_value: 700.0
 }
 source {
-  repository_url: "https://github.com/mishamyrt/Lilex"
+  repository_url: "https://github.com/googlefonts/Lilex"
   commit: "50260ef98a52ee7e74617c13894505497fa8b2ea"
   files {
     source_file: "OFL.txt"

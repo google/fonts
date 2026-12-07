@@ -31,7 +31,7 @@ axes {
   max_value: 840.0
 }
 source {
-  repository_url: "https://github.com/huertatipografica/Andada-Pro"
+  repository_url: "https://github.com/googlefonts/Andada-Pro"
   commit: "a0b87b947003dee6c615809d3eebc8c1334dc575"
   config_yaml: "sources/build.yaml"
   files {

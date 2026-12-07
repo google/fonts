@@ -35,7 +35,7 @@ subsets: "latin"
 subsets: "latin-ext"
 subsets: "menu"
 source {
-  repository_url: "https://github.com/ronykoch/Karantina"
+  repository_url: "https://github.com/googlefonts/Karantina"
   commit: "efb7e920f0a441badef8920cd87d894383a19e6a"
   files {
     source_file: "OFL.txt"

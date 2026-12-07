@@ -22,7 +22,7 @@ axes {
   max_value: 800.0
 }
 source {
-  repository_url: "https://github.com/benhoepner/National-Park"
+  repository_url: "https://github.com/googlefonts/National-Park"
   commit: "ef0531a85a833b90713743639e3c5ffb8e345833"
   files {
     source_file: "OFL.txt"

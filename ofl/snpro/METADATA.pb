@@ -33,7 +33,7 @@ axes {
   max_value: 900.0
 }
 source {
-  repository_url: "https://github.com/supernotes/sn-pro"
+  repository_url: "https://github.com/googlefonts/sn-pro"
   commit: "e025ac4755352167a4b160bfb77c72068b04b55c"
   config_yaml: "sources/config.yaml"
   files {

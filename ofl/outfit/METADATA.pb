@@ -21,7 +21,7 @@ axes {
   max_value: 900.0
 }
 source {
-  repository_url: "https://github.com/Outfitio/Outfit-Fonts"
+  repository_url: "https://github.com/googlefonts/Outfit-Fonts"
   commit: "902773808eb372f70fb34e8946dd1ffe604efc79"
   files {
     source_file: "OFL.txt"

@@ -30,7 +30,7 @@ axes {
   max_value: 900.0
 }
 source {
-  repository_url: "https://github.com/typofactur/winkysans"
+  repository_url: "https://github.com/googlefonts/winkysans"
   commit: "0c6c255d031c0328fcfcfbee5fbb87289ff18bc2"
   files {
     source_file: "OFL.txt"

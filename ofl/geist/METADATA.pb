@@ -33,7 +33,7 @@ axes {
   max_value: 900.0
 }
 source {
-  repository_url: "https://github.com/vercel/geist-font"
+  repository_url: "https://github.com/googlefonts/geist-font"
   commit: "a6d260e6cbc07eafdfad438f33601fe3c38b1e6f"
   files {
     source_file: "fonts/Geist/variable/Geist[wght].ttf"

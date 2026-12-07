@@ -1,6 +1,30 @@
-# Besley - Investigation Report
+# Besley
 
-## Source Data (from tracking)
+**Model**: Claude Opus 5.5
+**Date**: 2026-12-02
+
+**Repo**: https://github.com/googlefonts/Besley
+**Commit**: eb8b1b7f62f9f328e4be345d3e5928fefba3c38e
+**Upstream repo**: https://github.com/indestructible-type/Besley
+**Upstream commit**: eb8b1b7f62f9f328e4be345d3e5928fefba3c38e
+
+## Initial state
+
+The source block of METADATA.pb named the upstream repository, https://github.com/indestructible-type/Besley, at `eb8b1b7f62f9`.
+
+## Actions taken
+
+https://github.com/indestructible-type/Besley was forked into https://github.com/googlefonts/Besley, the googlefonts repository for this family. The fork holds `eb8b1b7f62f9` on its `master` branch. `repository_url` in METADATA.pb was changed to the fork; the commit, config and file mapping were left unchanged.
+
+## Final state
+
+The source is https://github.com/googlefonts/Besley at `eb8b1b7f62f9`, the same commit as before. The project is developed upstream at https://github.com/indestructible-type/Besley; that repository and commit are recorded here and in the commit message so that later upstream changes can be found and brought into the fork.
+
+## Previous investigation
+
+## Besley - Investigation Report
+
+### Source Data (from tracking)
 
 | Field | Value |
 |-------|-------|
@@ -11,11 +35,11 @@
 | Status | complete |
 | Category | SERIF |
 
-## How the Repository URL Was Found
+### How the Repository URL Was Found
 
 The repository URL `https://github.com/indestructible-type/Besley` was present in the METADATA.pb file's source block. This URL is also referenced in the copyright string of the font files ("Copyright 2020 The Besley Project Authors (https://github.com/indestructible-type)") and was confirmed via PR #2942 body, which explicitly states: "taken from the upstream repo https://github.com/indestructible-type/Besley".
 
-## How the Commit Hash Was Determined
+### How the Commit Hash Was Determined
 
 The commit hash `eb8b1b7f62f9f328e4be345d3e5928fefba3c38e` was recorded in the METADATA.pb source block. Cross-verification reveals an important detail:
 
@@ -26,7 +50,7 @@ The recorded hash `eb8b1b7` is a descendant of the PR-mentioned hash `0aa18c1`. 
 
 The font binary files at `fonts/variable/Besley[wght].ttf` and `fonts/variable/Besley-Italic[wght].ttf` match the `files` mapping in METADATA.pb source block.
 
-## Config YAML Status
+### Config YAML Status
 
 - **Path**: `sources/config.yaml`
 - **Exists at recorded commit**: Yes, verified via `git show eb8b1b7:sources/config.yaml`
@@ -34,7 +58,7 @@ The font binary files at `fonts/variable/Besley[wght].ttf` and `fonts/variable/B
 - **No override config.yaml** exists in the google/fonts family directory
 - **Note**: The config.yaml was later removed from the upstream repo (exists only in the v2.0 era commits). The current HEAD of the repo does not have it.
 
-## Verification
+### Verification
 
 1. Commit hash `eb8b1b7` verified to exist in the cached upstream repo at `upstream_repos/fontc_crater_cache/indestructible-type/Besley`
 2. Font files `fonts/variable/Besley[wght].ttf` and `fonts/variable/Besley-Italic[wght].ttf` confirmed present at that commit
@@ -42,11 +66,11 @@ The font binary files at `fonts/variable/Besley[wght].ttf` and `fonts/variable/B
 4. Repository URL confirmed accessible and matching
 5. The `branch: "master"` field is correct (the upstream repo uses master branch)
 
-## Confidence Level
+### Confidence Level
 
 **High** - The repository URL and commit hash are well-documented. The PR body provides clear provenance, and the recorded commit hash is the final version used during the review cycle (later than the initially proposed commit). All file mappings are verified. The config.yaml exists at the recorded commit.
 
-## Open Questions
+### Open Questions
 
 1. The config.yaml was removed from the upstream repo in later commits (post v2.0). If the font is ever rebuilt from source, the config would need to be recreated or an override placed in google/fonts.
 2. The upstream repo has progressed significantly since the recorded commit (up to version 4.0 with Greek support), but those updates have not been onboarded to Google Fonts yet.

@@ -1,6 +1,30 @@
-# Investigation: Bitcount Prop Double
+# Bitcount Prop Double
 
-## Summary
+**Model**: Claude Opus 5.5
+**Date**: 2026-12-02
+
+**Repo**: https://github.com/googlefonts/TYPETR-Bitcount
+**Commit**: af0818eaeb3b0839806ea19134fc18f317cdcf5a
+**Upstream repo**: https://github.com/petrvanblokland/TYPETR-Bitcount
+**Upstream commit**: af0818eaeb3b0839806ea19134fc18f317cdcf5a
+
+## Initial state
+
+The source block of METADATA.pb named the upstream repository, https://github.com/petrvanblokland/TYPETR-Bitcount, at `af0818eaeb3b`.
+
+## Actions taken
+
+https://github.com/petrvanblokland/TYPETR-Bitcount was forked into https://github.com/googlefonts/TYPETR-Bitcount, the googlefonts repository for this family. The fork holds `af0818eaeb3b` on its `main` branch. `repository_url` in METADATA.pb was changed to the fork; the commit and file mapping were left unchanged.
+
+## Final state
+
+The source is https://github.com/googlefonts/TYPETR-Bitcount at `af0818eaeb3b`, the same commit as before. The project is developed upstream at https://github.com/petrvanblokland/TYPETR-Bitcount; that repository and commit are recorded here and in the commit message so that later upstream changes can be found and brought into the fork.
+
+## Previous investigation
+
+## Investigation: Bitcount Prop Double
+
+### Summary
 
 | Field | Value |
 |-------|-------|
@@ -13,7 +37,7 @@
 | Status | complete |
 | Confidence | HIGH |
 
-## Source Data (METADATA.pb)
+### Source Data (METADATA.pb)
 
 ```
 source {
@@ -31,7 +55,7 @@ source {
 }
 ```
 
-## Investigation
+### Investigation
 
 The METADATA.pb contains a source block with repository URL and commit hash. No `config_yaml` is set in METADATA.pb.
 
@@ -50,6 +74,6 @@ buildOTF: false
 
 Per policy, since an override `config.yaml` exists in the google/fonts directory, the `config_yaml` field is correctly omitted from METADATA.pb.
 
-## Conclusion
+### Conclusion
 
 The METADATA.pb source block is complete. The commit `af0818eaeb3b0839806ea19134fc18f317cdcf5a` is confirmed as the onboarding commit. An override `config.yaml` is present in the google/fonts family directory. No action needed.

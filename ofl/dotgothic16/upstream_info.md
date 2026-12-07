@@ -1,6 +1,30 @@
-# DotGothic16 - Investigation Report
+# DotGothic16
 
-## Source Data
+**Model**: Claude Opus 5.5
+**Date**: 2026-12-02
+
+**Repo**: https://github.com/googlefonts/DotGothic16
+**Commit**: e44ca7bb46e7f353302c1431bf752af007c4fdfe
+**Upstream repo**: https://github.com/fontworks-fonts/DotGothic16
+**Upstream commit**: e44ca7bb46e7f353302c1431bf752af007c4fdfe
+
+## Initial state
+
+The source block of METADATA.pb named the upstream repository, https://github.com/fontworks-fonts/DotGothic16, at `e44ca7bb46e7`.
+
+## Actions taken
+
+https://github.com/fontworks-fonts/DotGothic16 was forked into https://github.com/googlefonts/DotGothic16, the googlefonts repository for this family. The fork holds `e44ca7bb46e7` on its `master` branch. `repository_url` in METADATA.pb was changed to the fork; the commit and file mapping were left unchanged.
+
+## Final state
+
+The source is https://github.com/googlefonts/DotGothic16 at `e44ca7bb46e7`, the same commit as before. The project is developed upstream at https://github.com/fontworks-fonts/DotGothic16; that repository and commit are recorded here and in the commit message so that later upstream changes can be found and brought into the fork.
+
+## Previous investigation
+
+## DotGothic16 - Investigation Report
+
+### Source Data
 
 | Field | Value |
 |---|---|
@@ -15,7 +39,7 @@
 | Status | complete |
 | Confidence | HIGH |
 
-## How Repository URL Was Found
+### How Repository URL Was Found
 
 The repository URL was already present in the METADATA.pb `source { }` block at `ofl/dotgothic16/METADATA.pb`:
 
@@ -34,9 +58,9 @@ copyright: "Copyright 2020 The DotGothic16 Project Authors (https://github.com/f
 
 The upstream repo is cached at `upstream_repos/fontc_crater_cache/fontworks-fonts/DotGothic16` and the remote URL matches: `https://github.com/fontworks-fonts/DotGothic16`.
 
-## How Commit Hash Was Identified
+### How Commit Hash Was Identified
 
-### Onboarding History in google/fonts
+#### Onboarding History in google/fonts
 
 The font has two commits in google/fonts:
 
@@ -49,7 +73,7 @@ The font has two commits in google/fonts:
 
 The most recent update is the one that produced the current binary file.
 
-### Verification of Commit e44ca7b
+#### Verification of Commit e44ca7b
 
 The upstream commit `e44ca7b` ("Hinting removed", 2021-06-08) modifies:
 - `build.py` (build script changes)
@@ -64,7 +88,7 @@ File size: 2,069,236 bytes (both locations)
 
 This confirms that the font binary in google/fonts was taken directly from the upstream repo's pre-built `fonts/ttf/` directory at commit `e44ca7b`, not rebuilt from sources.
 
-### Newer Upstream Commits
+#### Newer Upstream Commits
 
 There are 3 commits after `e44ca7b` that are NOT in google/fonts:
 - `95c2a57` (2021-06-22) - Fix jp90 feature
@@ -73,7 +97,7 @@ There are 3 commits after `e44ca7b` that are NOT in google/fonts:
 
 These would require a separate review and QA process before incorporation.
 
-## How Config YAML Was Resolved
+### How Config YAML Was Resolved
 
 The upstream repository does **not** have a `config.yaml` file at any commit. The repo uses a custom `build.py` script that calls fontmake directly and applies post-processing (DSIG stub, OS/2 adjustments, name table modifications, GASP table, optional autohinting).
 
@@ -88,7 +112,7 @@ This override config points to the `.glyphs` source file in the upstream repo. N
 
 Since an override `config.yaml` exists in the google/fonts family directory, the `config_yaml` field does NOT need to be set in METADATA.pb (google-fonts-sources auto-detects local overrides).
 
-## Verification
+### Verification
 
 | Check | Result |
 |---|---|
@@ -102,7 +126,7 @@ Since an override `config.yaml` exists in the google/fonts family directory, the
 | Config YAML | Override in google/fonts (upstream has no config.yaml) |
 | METADATA.pb has source block | Yes - has repository_url and branch, missing commit hash |
 
-### What Needs to Be Fixed in METADATA.pb
+#### What Needs to Be Fixed in METADATA.pb
 
 The source block is missing the `commit` field. It should be updated to:
 
@@ -128,6 +152,6 @@ source {
 
 The override `config.yaml` is already in place, so no `config_yaml` field is needed.
 
-## Confidence
+### Confidence
 
 **HIGH** - The commit hash `e44ca7b` is explicitly referenced in both the google/fonts commit message and PR #3477 body (via gftools-packager), and the binary SHA256 hash matches exactly between the upstream repo at that commit and google/fonts. All data is consistent and verified.

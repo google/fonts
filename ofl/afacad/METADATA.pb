@@ -34,7 +34,7 @@ axes {
   max_value: 700.0
 }
 source {
-  repository_url: "https://github.com/Dicotype/Afacad"
+  repository_url: "https://github.com/googlefonts/Afacad"
   commit: "b294b1f8610ff16a3846a255b1a6a2e6788a056e"
   files {
     source_file: "OFL.txt"

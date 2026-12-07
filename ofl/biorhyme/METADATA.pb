@@ -26,7 +26,7 @@ axes {
   max_value: 800.0
 }
 source {
-  repository_url: "https://github.com/aoifemooney/makingbiorhyme"
+  repository_url: "https://github.com/googlefonts/makingbiorhyme"
   commit: "b3c0488559ad7c42e11b71e65d255344faff63b9"
   files {
     source_file: "OFL.txt"

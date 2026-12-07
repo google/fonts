@@ -31,7 +31,7 @@ axes {
   max_value: 700.0
 }
 source {
-  repository_url: "https://github.com/SorkinType/Gelasio"
+  repository_url: "https://github.com/googlefonts/Gelasio"
   commit: "9228e69b160d79f33950e026293f6e13ba9780d0"
   files {
     source_file: "OFL.txt"

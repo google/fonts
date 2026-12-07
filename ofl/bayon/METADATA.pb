@@ -16,7 +16,7 @@ subsets: "khmer"
 subsets: "latin"
 subsets: "menu"
 source {
-  repository_url: "https://github.com/danhhong/Bayon"
+  repository_url: "https://github.com/googlefonts/Bayon"
   commit: "1749b1d8a8321d4294aae0f73ebb473535c39aee"
   config_yaml: "Source/builder.yaml"
   files {

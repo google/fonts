@@ -37,7 +37,7 @@ axes {
   max_value: 700.0
 }
 source {
-  repository_url: "https://github.com/cbcrc/radiocanadafonts"
+  repository_url: "https://github.com/googlefonts/radiocanadafonts"
   commit: "61a4efa847d6361be8e9cd3c656b3256b29d4ff4"
   files {
     source_file: "OFL.txt"

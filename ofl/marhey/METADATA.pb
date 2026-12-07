@@ -22,7 +22,7 @@ axes {
   max_value: 700.0
 }
 source {
-  repository_url: "https://github.com/namelatype/Marhey"
+  repository_url: "https://github.com/googlefonts/Marhey"
   commit: "535eeb5a3f4dee825fdaf13d84075b212d969f8d"
   config_yaml: "source/config.yaml"
   files {

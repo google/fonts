@@ -32,7 +32,7 @@ axes {
   max_value: 900.0
 }
 source {
-  repository_url: "https://github.com/Omnibus-Type/Chivo"
+  repository_url: "https://github.com/googlefonts/Chivo"
   commit: "dc61c468d79781eb5183426e88e844af16cdc3e5"
   files {
     source_file: "OFL.txt"

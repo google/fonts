@@ -1,10 +1,34 @@
-# Investigation Report: Freeman
+# Freeman
 
-## Summary
+**Model**: Claude Opus 5.5
+**Date**: 2026-12-02
+
+**Repo**: https://github.com/googlefonts/Freeman
+**Commit**: 5ced8a95f5b0e0c3dcea3b033398ba93a56fb687
+**Upstream repo**: https://github.com/rfuenzalida/Freeman
+**Upstream commit**: 5ced8a95f5b0e0c3dcea3b033398ba93a56fb687
+
+## Initial state
+
+The source block of METADATA.pb named the upstream repository, https://github.com/rfuenzalida/Freeman, at `5ced8a95f5b0`.
+
+## Actions taken
+
+https://github.com/rfuenzalida/Freeman was forked into https://github.com/googlefonts/Freeman, the googlefonts repository for this family. The fork holds `5ced8a95f5b0` on its `master` branch. `repository_url` in METADATA.pb was changed to the fork; the commit, config and file mapping were left unchanged.
+
+## Final state
+
+The source is https://github.com/googlefonts/Freeman at `5ced8a95f5b0`, the same commit as before. The project is developed upstream at https://github.com/rfuenzalida/Freeman; that repository and commit are recorded here and in the commit message so that later upstream changes can be found and brought into the fork.
+
+## Previous investigation
+
+## Investigation Report: Freeman
+
+### Summary
 
 Freeman is a display sans-serif font designed by Rodrigo Fuenzalida, Aoife Mooney, and Vernon Adams, added to Google Fonts on 2024-04-11. The upstream repository at `rfuenzalida/Freeman` contains a single commit which is both HEAD and the commit referenced in METADATA.pb. The source block is fully populated with repository URL, commit hash, branch, config_yaml, archive_url, and file mappings. The upstream repo has a `sources/config.yaml` with gftools-builder configuration and `.glyphs` source files.
 
-## Key Findings
+### Key Findings
 
 | Field | Value |
 |---|---|
@@ -17,9 +41,9 @@ Freeman is a display sans-serif font designed by Rodrigo Fuenzalida, Aoife Moone
 | Status | **complete** |
 | Confidence | **HIGH** |
 
-## Investigation Details
+### Investigation Details
 
-### METADATA.pb Analysis
+#### METADATA.pb Analysis
 
 The current METADATA.pb has a complete source block:
 
@@ -41,7 +65,7 @@ source {
 }
 ```
 
-### Onboarding History in google/fonts
+#### Onboarding History in google/fonts
 
 The font was onboarded in commit `88622a74c` (2024-04-11) by Viviana Monsalve with the message:
 
@@ -51,7 +75,7 @@ The font was onboarded in commit `88622a74c` (2024-04-11) by Viviana Monsalve wi
 
 The `config_yaml` field was added later in commit `19cdcec59` (2025-03-31, Batch 1/4 fontc_crater targets).
 
-### Commit History in google/fonts for ofl/freeman/
+#### Commit History in google/fonts for ofl/freeman/
 
 1. `88622a74c` (2024-04-11) - Initial onboarding: Freeman v1.000
 2. `b8c135d9f`, `211fc80fc`, `4a9de91c3` - DESCRIPTION updates
@@ -59,7 +83,7 @@ The `config_yaml` field was added later in commit `19cdcec59` (2025-03-31, Batch
 4. `6ca55c9ae` - OFL license URL update
 5. `19cdcec59` (2025-03-31) - Added `config_yaml: "sources/config.yaml"`
 
-### Upstream Repository Analysis
+#### Upstream Repository Analysis
 
 - **URL**: https://github.com/rfuenzalida/Freeman
 - **Cached at**: `upstream_repos/fontc_crater_cache/rfuenzalida/Freeman`
@@ -69,7 +93,7 @@ The `config_yaml` field was added later in commit `19cdcec59` (2025-03-31, Batch
 
 The entire repository was created in a single initial commit on the same day as the Google Fonts onboarding.
 
-### Commit Hash Verification
+#### Commit Hash Verification
 
 The commit hash `5ced8a95f5b0e0c3dcea3b033398ba93a56fb687` is verified correct:
 
@@ -78,7 +102,7 @@ The commit hash `5ced8a95f5b0e0c3dcea3b033398ba93a56fb687` is verified correct:
 3. The upstream commit date (2024-04-11) matches the google/fonts onboarding date (2024-04-11)
 4. The font binary at `fonts/ttf/Freeman-Regular.ttf` in the upstream repo is 241,164 bytes, matching the binary added to google/fonts
 
-### Source Files and Build Configuration
+#### Source Files and Build Configuration
 
 The upstream repo contains:
 - `sources/Freeman.glyphs` - Glyphs source file
@@ -95,11 +119,11 @@ buildVariable: false
 
 No local override config.yaml exists in google/fonts.
 
-## Conclusion
+### Conclusion
 
 The source block in METADATA.pb is complete and correct. All fields (repository_url, commit, archive_url, files, branch, config_yaml) are properly set. No changes are needed.
 
-### Recommended METADATA.pb Source Block
+#### Recommended METADATA.pb Source Block
 
 No changes required. The existing source block is correct:
 

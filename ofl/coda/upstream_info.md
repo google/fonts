@@ -1,6 +1,30 @@
-# Coda - Investigation Report
+# Coda
 
-## Source Data
+**Model**: Claude Opus 5.5
+**Date**: 2026-12-02
+
+**Repo**: https://github.com/googlefonts/codaFont
+**Commit**: 41ce6c5246c919290b49dc97cc233815428636f2
+**Upstream repo**: https://github.com/vernnobile/codaFont
+**Upstream commit**: 41ce6c5246c919290b49dc97cc233815428636f2
+
+## Initial state
+
+The source block of METADATA.pb named the upstream repository, https://github.com/vernnobile/codaFont, at `41ce6c5246c9`.
+
+## Actions taken
+
+https://github.com/vernnobile/codaFont was forked into https://github.com/googlefonts/codaFont, the googlefonts repository for this family. The fork holds `41ce6c5246c9` on its `master` branch. `repository_url` in METADATA.pb was changed to the fork; the commit and file mapping were left unchanged.
+
+## Final state
+
+The source is https://github.com/googlefonts/codaFont at `41ce6c5246c9`, the same commit as before. The project is developed upstream at https://github.com/vernnobile/codaFont; that repository and commit are recorded here and in the commit message so that later upstream changes can be found and brought into the fork.
+
+## Previous investigation
+
+## Coda - Investigation Report
+
+### Source Data
 
 | Field | Value |
 |-------|-------|
@@ -13,17 +37,17 @@
 | Override Config | Yes |
 | **Status** | complete |
 
-## How URL Was Found
+### How URL Was Found
 
 The repository URL `https://github.com/vernnobile/CodaFont` was added by Simon Cozens in commit `c8f729cbd` ("Add more upstreams (c,d)") on January 14, 2024. Vernon Adams (vernnobile) is the designer listed in the METADATA.pb and the owner of this GitHub repository.
 
-## How Commit Was Determined
+### How Commit Was Determined
 
 The commit hash `41ce6c5246c919290b49dc97cc233815428636f2` is the HEAD (latest and final) commit on the master branch of the CodaFont repository. The entire commit history spans from September 2012 to January 2014, with only 13 commits total. Since the upstream repo has been inactive since 2014 and the font was last updated in google/fonts via PR #879 ("hotfix-coda: v2.001 added") by Marc Foley on May 8, 2017, using the HEAD commit is the correct approach -- it was the only available state of the repo when the font was onboarded.
 
 The commit itself (message: "as") only adds .DS_Store files, which is typical of Vernon Adams' casual commit style visible throughout the repo.
 
-## Config YAML Status
+### Config YAML Status
 
 **No config.yaml exists** in the upstream repository. The repo contains scattered UFO files in various subdirectories:
 - `coda/in-progress/Heavy/src/Coda-Heavy-IN.ufo`
@@ -35,7 +59,7 @@ These are individual UFO masters with no designspace file or build configuration
 
 The override config.yaml in google/fonts names the two `coda/1.0` UFOs, which the published Coda-Regular.ttf and Coda-ExtraBold.ttf correspond to (see the last section).
 
-## Verification
+### Verification
 
 - **Repository accessible**: Yes, https://github.com/vernnobile/CodaFont is accessible
 - **Commit exists**: Yes, `41ce6c52` is the HEAD of master
@@ -43,12 +67,12 @@ The override config.yaml in google/fonts names the two `coda/1.0` UFOs, which th
 - **Font binaries match**: The font was last updated in PR #879 (2017), using sources from this repo
 - **Source block on main**: repository_url and commit
 
-## Confidence Level
+### Confidence Level
 
 **High** for repository URL and commit hash. The repo is clearly the correct upstream for Coda. The commit hash is the HEAD and only possible commit to reference since no newer commits exist.
 
 
-## Override Config YAML
+### Override Config YAML
 
 An override `config.yaml` has been added to the google/fonts family directory. Contents:
 
@@ -61,7 +85,7 @@ buildVariable: false
 
 This override config enables gftools-builder to compile the font from upstream sources.
 
-## Override config corrected (2026-11-13)
+### Override config corrected (2026-11-13)
 
 **Model**: Claude Opus 5.5
 
@@ -69,7 +93,7 @@ The override named the `coda/in-progress` UFOs, unreleased v3 work that encodes 
 
 With gftools 0.10.8 and fontmake 3.12.2, Regular matches the shipped cmap, and every glyph's bounds and advance are within 1 unit. Heavy still fails: its `lib.plist` and glyph libs are malformed. With those repaired in a scratch copy, it matches the shipped ExtraBold exactly.
 
-### Note on Coda.ufo (2026-11-14)
+#### Note on Coda.ufo (2026-11-14)
 
 **Model**: Claude Fable 5.2
 

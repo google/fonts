@@ -1,6 +1,30 @@
-# Investigation: Kaisei Decol
+# Kaisei Decol
 
-## Summary
+**Model**: Claude Opus 5.5
+**Date**: 2026-12-02
+
+**Repo**: https://github.com/googlefonts/Kaisei
+**Commit**: b396c906d67ddbfde60c2c78588f8de00b46c891
+**Upstream repo**: https://github.com/FontKai-Kaisei/Kaisei
+**Upstream commit**: b396c906d67ddbfde60c2c78588f8de00b46c891
+
+## Initial state
+
+The source block of METADATA.pb named the upstream repository, https://github.com/FontKai-Kaisei/Kaisei, at `b396c906d67d`.
+
+## Actions taken
+
+https://github.com/FontKai-Kaisei/Kaisei was forked into https://github.com/googlefonts/Kaisei, the googlefonts repository for this family. The fork holds `b396c906d67d` on its `master` branch. `repository_url` in METADATA.pb was changed to the fork; the commit and file mapping were left unchanged.
+
+## Final state
+
+The source is https://github.com/googlefonts/Kaisei at `b396c906d67d`, the same commit as before. The project is developed upstream at https://github.com/FontKai-Kaisei/Kaisei; that repository and commit are recorded here and in the commit message so that later upstream changes can be found and brought into the fork.
+
+## Previous investigation
+
+## Investigation: Kaisei Decol
+
+### Summary
 
 | Field | Value |
 |-------|-------|
@@ -13,7 +37,7 @@
 | Status | complete |
 | Confidence | HIGH |
 
-## Source Data (METADATA.pb)
+### Source Data (METADATA.pb)
 
 ```
 source {
@@ -43,7 +67,7 @@ source {
 }
 ```
 
-## Investigation
+### Investigation
 
 The METADATA.pb for Kaisei Decol has a source block with `repository_url`, `commit`, `files`, and `branch` but no `config_yaml`. The upstream repository is `https://github.com/FontKai-Kaisei/Kaisei`, which hosts all four Kaisei family variants (Decol, HarunoUmi, Opti, Tokumin) in a single repository.
 
@@ -63,6 +87,6 @@ This correctly references `sources/Kaisei-Decol.glyphs` which exists at the refe
 
 The copyright string confirms the repository: "Copyright 2020 The Kaisei Project Authors (https://github.com/Font-Kai/Kaisei)". Note: the copyright references the old URL `https://github.com/Font-Kai/Kaisei` while the METADATA.pb correctly uses the current URL `https://github.com/FontKai-Kaisei/Kaisei`.
 
-## Conclusion
+### Conclusion
 
 Kaisei Decol is in a complete state. The METADATA.pb has `repository_url` and `commit` correctly set. A valid override `config.yaml` exists in google/fonts referencing `sources/Kaisei-Decol.glyphs` which exists at the referenced commit. No action needed.

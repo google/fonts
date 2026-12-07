@@ -1,6 +1,30 @@
-# Cormorant Infant - Investigation Report
+# Cormorant Infant
 
-## Source Data
+**Model**: Claude Opus 5.5
+**Date**: 2026-12-02
+
+**Repo**: https://github.com/googlefonts/Cormorant
+**Commit**: 6d210fd3550b7358ca62d6ba3e354ec1ec940813
+**Upstream repo**: https://github.com/CatharsisFonts/Cormorant
+**Upstream commit**: 6d210fd3550b7358ca62d6ba3e354ec1ec940813
+
+## Initial state
+
+The source block of METADATA.pb named the upstream repository, https://github.com/CatharsisFonts/Cormorant, at `6d210fd3550b`.
+
+## Actions taken
+
+https://github.com/CatharsisFonts/Cormorant was forked into https://github.com/googlefonts/Cormorant, the googlefonts repository for this family. The fork holds `6d210fd3550b` on its `master` branch. `repository_url` in METADATA.pb was changed to the fork; the commit, config and file mapping were left unchanged.
+
+## Final state
+
+The source is https://github.com/googlefonts/Cormorant at `6d210fd3550b`, the same commit as before. The project is developed upstream at https://github.com/CatharsisFonts/Cormorant; that repository and commit are recorded here and in the commit message so that later upstream changes can be found and brought into the fork.
+
+## Previous investigation
+
+## Cormorant Infant - Investigation Report
+
+### Source Data
 
 | Field | Value |
 |---|---|
@@ -14,7 +38,7 @@
 | **License** | OFL |
 | **Status** | Complete |
 
-## How URL Found
+### How URL Found
 
 The repository URL `https://github.com/CatharsisFonts/Cormorant` is the shared upstream repo for all Cormorant variants (Cormorant, Cormorant Garamond, Cormorant Infant, Cormorant SC, Cormorant Unicase, Cormorant Upright). It is documented in:
 
@@ -24,7 +48,7 @@ The repository URL `https://github.com/CatharsisFonts/Cormorant` is the shared u
 4. google/fonts commit 1b9fdaa5c (v4.001): "Taken from the upstream repo https://github.com/CatharsisFonts/Cormorant"
 5. DESCRIPTION.en_us.html links to the same repo
 
-## How Commit Determined
+### How Commit Determined
 
 The commit `6d210fd3550b7358ca62d6ba3e354ec1ec940813` is explicitly referenced in:
 
@@ -33,7 +57,7 @@ The commit `6d210fd3550b7358ca62d6ba3e354ec1ec940813` is explicitly referenced i
 
 This commit is "Merge pull request #75 from simoncozens/vf-and-gf" (2024-11-26), which added the variable font build process and generated VFs to the repo. Simon Cozens both authored the upstream PR and made the corresponding google/fonts commit on the same day.
 
-### Onboarding and Update History
+#### Onboarding and Update History
 
 | Version | Date | google/fonts Commit | Author | Upstream Commit |
 |---|---|---|---|---|
@@ -48,7 +72,7 @@ The v4.001 update converted Cormorant Infant from 10 static .ttf files to 2 vari
 
 The `config_yaml` field was added later in google/fonts commit a20b18752 (2025-04-02, by Felipe Sanches), which added source info across all Cormorant variants.
 
-### Upstream Status
+#### Upstream Status
 
 As of 2026-02-27, the upstream master has 3 newer commits after `6d210fd`:
 - `78a664cd` (2025-01-10): "Fixed ydotbelow and kcaron"
@@ -57,7 +81,7 @@ As of 2026-02-27, the upstream master has 3 newer commits after `6d210fd`:
 
 These newer commits have not been incorporated into google/fonts and would need separate review.
 
-## Config YAML Status
+### Config YAML Status
 
 At commit `6d210fd`, the file `sources/config-infant.yaml` exists and contains a valid gftools-builder config:
 ```yaml
@@ -124,7 +148,7 @@ stat:
 
 This config was added as part of the vf-and-gf branch (upstream PR #75 by Simon Cozens). The source files are generated .glyphs files at `generated/CormorantInfant.glyphs` and `generated/CormorantInfant-Italic.glyphs`. No override config.yaml exists in the google/fonts family directory.
 
-## Source Files
+### Source Files
 
 At commit `6d210fd`, the upstream repo contains:
 - **Source files**: `sources/Cormorant.glyphs`, `sources/Cormorant-Italic.glyphs` (master sources)
@@ -135,7 +159,7 @@ At commit `6d210fd`, the upstream repo contains:
 
 Cormorant Infant is one of several stylistic variants generated from the master Cormorant sources, each with its own config file (config-cormorant.yaml, config-garamond.yaml, config-infant.yaml, config-unicase.yaml, config-upright.yaml).
 
-## Verification
+### Verification
 
 - **Upstream repo cached**: Yes, at `CatharsisFonts/Cormorant/`
 - **Commit exists**: Yes, verified in local cache
@@ -144,10 +168,10 @@ Cormorant Infant is one of several stylistic variants generated from the master 
 - **Repository accessible**: Yes, remote URL verified as https://github.com/CatharsisFonts/Cormorant
 - **Timeline consistent**: Upstream merge and google/fonts commit both dated 2024-11-26
 
-## Confidence Level
+### Confidence Level
 
 **HIGH** - All data is explicitly documented in commit messages and METADATA.pb. The commit hash is directly stated in the google/fonts commit message by the same person (Simon Cozens) who authored both the upstream PR and the google/fonts update, on the same day. Multiple independent confirmations exist.
 
-## Open Questions
+### Open Questions
 
 None. This family is fully documented and verified.

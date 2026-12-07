@@ -18,7 +18,7 @@ subsets: "math"
 subsets: "menu"
 subsets: "symbols"
 source {
-  repository_url: "https://github.com/scfried/soft-type-jacquarda-bastarda"
+  repository_url: "https://github.com/googlefonts/soft-type-jacquarda-bastarda"
   commit: "ca6bf8560d7e3fd2aae341ffe0838b61b35b3c61"
   files {
     source_file: "OFL.txt"

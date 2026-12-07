@@ -19,7 +19,7 @@ subsets: "latin"
 subsets: "latin-ext"
 subsets: "menu"
 source {
-  repository_url: "https://github.com/NaN-xyz/Rubik-Filtered"
+  repository_url: "https://github.com/googlefonts/Rubik-Filtered"
   commit: "8064988f06c4126e1cf1596baab46f9aeb626056"
   config_yaml: "80sfade/sources/80sfade.yaml"
   files {

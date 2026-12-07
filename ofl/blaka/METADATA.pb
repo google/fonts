@@ -17,7 +17,7 @@ subsets: "latin"
 subsets: "latin-ext"
 subsets: "menu"
 source {
-  repository_url: "https://github.com/Gue3bara/Blaka"
+  repository_url: "https://github.com/googlefonts/Blaka"
   commit: "7f264eee862d3e94c2cb6a728c6429c2f3b9adc3"
   config_yaml: "sources/blakaregular.yaml"
   files {

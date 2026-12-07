@@ -1,19 +1,43 @@
-# UoqMunThenKhung — Upstream Source Info
+# UoqMunThenKhung
+
+**Model**: Claude Opus 5.5
+**Date**: 2026-12-02
+
+**Repo**: https://github.com/googlefonts/ThenKhung
+**Commit**: cdf0805fd0db0aba5c7789f60033060e1566d4cc
+**Upstream repo**: https://github.com/MoonlitOwen/ThenKhung
+**Upstream commit**: cdf0805fd0db0aba5c7789f60033060e1566d4cc
+
+## Initial state
+
+The source block of METADATA.pb named the upstream repository, https://github.com/MoonlitOwen/ThenKhung, at `cdf0805fd0db`.
+
+## Actions taken
+
+https://github.com/MoonlitOwen/ThenKhung was forked into https://github.com/googlefonts/ThenKhung, the googlefonts repository for this family. The fork holds `cdf0805fd0db` on its `main` branch. `repository_url` in METADATA.pb was changed to the fork; the commit, config and file mapping were left unchanged.
+
+## Final state
+
+The source is https://github.com/googlefonts/ThenKhung at `cdf0805fd0db`, the same commit as before. The project is developed upstream at https://github.com/MoonlitOwen/ThenKhung; that repository and commit are recorded here and in the commit message so that later upstream changes can be found and brought into the fork.
+
+## Previous investigation
+
+## UoqMunThenKhung — Upstream Source Info
 
 **Model**: Claude Opus 4.6
 
-## Repository
+### Repository
 
 - **URL**: https://github.com/MoonlitOwen/ThenKhung
 - **Commit**: `cdf0805fd0db0aba5c7789f60033060e1566d4cc`
 - **Branch**: main
 
-## Summary
+### Summary
 
 UoqMunThenKhung (宇文天穹) was designed by Moonlit Owen and published under the OFL. It was a Traditional Chinese serif typeface providing a single Regular weight covering Traditional Chinese, Cyrillic, Latin, and Symbols2 subsets, with Traditional Han (`Hant`) as its primary script. The TTF was sourced from `fonts/ttf/` in the repository and the build configuration from `source/config.yaml`. The font was added to Google Fonts on 2025-05-16.
 
 
-## Source-metadata correction (2026-06-02) — override config from the committed .ufoz (KNOWN-INCOMPLETE)
+### Source-metadata correction (2026-06-02) — override config from the committed .ufoz (KNOWN-INCOMPLETE)
 
 **Model**: Claude Opus 4.8
 
@@ -24,7 +48,7 @@ An override `config.yaml` was added in this family directory that declares the c
 Dependencies:
 - **fontmake** already reads `.ufoz`. The fontc / fontc_crater path additionally needs **[googlefonts/fontc#2028](https://github.com/googlefonts/fontc/pull/2028)** (ufo2fontir reads `.ufoz`) and **[googlefonts/gftools#1192](https://github.com/googlefonts/gftools/pull/1192)** (gftools.builder recognises `.ufoz`).
 
-### ⚠ Still-unaddressed issue: the Font Creator post-processing is not applied
+#### ⚠ Still-unaddressed issue: the Font Creator post-processing is not applied
 
 The committed `.ufoz` is a **raw Font Creator 15 export**. The upstream build does not build it directly — it first runs `source/fcp_ufo_process.py` on the extracted UFO, which:
 - strips a UTF-8 BOM from the UFO's XML files,

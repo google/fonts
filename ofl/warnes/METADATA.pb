@@ -16,7 +16,7 @@ subsets: "latin"
 subsets: "latin-ext"
 subsets: "menu"
 source {
-  repository_url: "https://github.com/etunni/warnes"
+  repository_url: "https://github.com/googlefonts/warnes"
   commit: "ec72daae3a0a1542706f636b9165f70874599cc5"
   files {
     source_file: "OFL.txt"

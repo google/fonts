@@ -20,7 +20,7 @@ axes {
   max_value: 700.0
 }
 source {
-  repository_url: "https://github.com/MezMerrit/AU-School-Handwriting-Fonts"
+  repository_url: "https://github.com/googlefonts/AU-School-Handwriting-Fonts"
   commit: "055799b858017157b6138e59833ab5b1a8947bbd"
   config_yaml: "TAS-School-Fonts/sources/config.yaml"
   files {

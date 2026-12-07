@@ -1,9 +1,33 @@
-# Micro 5 Charted — Source Metadata Investigation
+# Micro 5 Charted
+
+**Model**: Claude Opus 5.5
+**Date**: 2026-12-02
+
+**Repo**: https://github.com/googlefonts/soft-type-micro
+**Commit**: a5a61b057a6804ea75840f2b9f31cfb339652e58
+**Upstream repo**: https://github.com/scfried/soft-type-micro
+**Upstream commit**: a5a61b057a6804ea75840f2b9f31cfb339652e58
+
+## Initial state
+
+The source block of METADATA.pb named the upstream repository, https://github.com/scfried/soft-type-micro, at `a5a61b057a68`.
+
+## Actions taken
+
+https://github.com/scfried/soft-type-micro was forked into https://github.com/googlefonts/soft-type-micro, the googlefonts repository for this family. The fork holds `a5a61b057a68` on its `main` branch. `repository_url` in METADATA.pb was changed to the fork; the commit, config and file mapping were left unchanged.
+
+## Final state
+
+The source is https://github.com/googlefonts/soft-type-micro at `a5a61b057a68`, the same commit as before. The project is developed upstream at https://github.com/scfried/soft-type-micro; that repository and commit are recorded here and in the commit message so that later upstream changes can be found and brought into the fork.
+
+## Previous investigation
+
+## Micro 5 Charted — Source Metadata Investigation
 
 **Model**: Claude Opus 4.6
 **Date**: 2026-03-12
 
-## Repository
+### Repository
 
 - **URL**: https://github.com/scfried/soft-type-micro
 - **Pinned commit**: `a5a61b057a6804ea75840f2b9f31cfb339652e58`
@@ -13,7 +37,7 @@
 - **Latest commit at investigation time**: same as pinned (`a5a61b057a6804ea75840f2b9f31cfb339652e58` is HEAD)
 - **Shared repo**: This family shares its upstream repository with Micro 5 (`ofl/micro5`).
 
-## Source Files
+### Source Files
 
 At the pinned commit, the repository contains both families. Files relevant to Micro 5 Charted:
 
@@ -27,7 +51,7 @@ At the pinned commit, the repository contains both families. Files relevant to M
 - `sources/build.sh` — builds both families in sequence
 - `Makefile` — orchestrates build, test, and proof targets
 
-## Build System
+### Build System
 
 - **Build tool**: `gftools builder` (via `sources/build.sh` and Makefile)
 - **Build invocation for this family** (within `sources/build.sh`):
@@ -44,13 +68,13 @@ At the pinned commit, the repository contains both families. Files relevant to M
   ```
 - **GitHub Actions** (`.github/workflows/build.yaml`): same shared CI pipeline as Micro 5; builds all configs via `make build`.
 
-## config.yaml Status
+### config.yaml Status
 
 - **Present in upstream repo**: Yes, at `sources/config-charted.yaml`.
 - **METADATA.pb `config_yaml` field**: `config_yaml: "sources/config.yaml"` — this points to `config.yaml` (the Micro 5 config), **not** to `config-charted.yaml`. This appears to be an inaccuracy: the Micro 5 Charted family should reference `sources/config-charted.yaml`.
 - **Note on `familyName` in config-charted.yaml**: The value is `"Micro Charted"` rather than `"Micro 5 Charted"` (which matches the METADATA.pb name). This discrepancy exists upstream and may cause gftools builder to produce output with a mismatched family name; worth flagging to the upstream maintainer.
 
-## Notes
+### Notes
 
 - **Designer**: Sarah Cadigan-Fried. Micro 5 Charted is the "charted" (grid-overlay) variant of Micro 5, intended to help knitters visualize letterforms on knitting charts.
 - Both Micro 5 and Micro 5 Charted are maintained together in the same repository and share a single git history; they are separated only by their respective `.glyphs` source files and config YAMLs.

@@ -1,10 +1,34 @@
-# Londrina Sketch — Source Investigation
+# Londrina Sketch
+
+**Model**: Claude Opus 5.5
+**Date**: 2026-12-02
+
+**Repo**: https://github.com/googlefonts/Londrina-Typeface
+**Commit**: 7f4129ee609e13f4dc9bcdce6f8a08f5d9bc8060
+**Upstream repo**: https://github.com/marcelommp/Londrina-Typeface
+**Upstream commit**: 7f4129ee609e13f4dc9bcdce6f8a08f5d9bc8060
+
+## Initial state
+
+The source block of METADATA.pb named the upstream repository, https://github.com/marcelommp/Londrina-Typeface, at `7f4129ee609e`.
+
+## Actions taken
+
+https://github.com/marcelommp/Londrina-Typeface was forked into https://github.com/googlefonts/Londrina-Typeface, the googlefonts repository for this family. The fork holds `7f4129ee609e` on its `master` branch. `repository_url` in METADATA.pb was changed to the fork; the commit and file mapping were left unchanged.
+
+## Final state
+
+The source is https://github.com/googlefonts/Londrina-Typeface at `7f4129ee609e`, the same commit as before. The project is developed upstream at https://github.com/marcelommp/Londrina-Typeface; that repository and commit are recorded here and in the commit message so that later upstream changes can be found and brought into the fork.
+
+## Previous investigation
+
+## Londrina Sketch — Source Investigation
 
 **Model**: Claude Opus 4.6
 **Date**: 2026-03-03
 **Status**: complete
 
-## METADATA.pb Source Block (current)
+### METADATA.pb Source Block (current)
 
 ```
 source {
@@ -15,7 +39,7 @@ source {
 
 An override `config.yaml` exists in the google/fonts family directory (`ofl/londrinasketch/config.yaml`), so the `config_yaml` field is correctly omitted from the METADATA.pb source block.
 
-## Repository Analysis
+### Repository Analysis
 
 **Upstream repo**: https://github.com/marcelommp/Londrina-Typeface
 **Owner**: marcelommp (Marcelo Magalhaes)
@@ -30,7 +54,7 @@ This is a shared repository containing sources for multiple Londrina family vari
 
 All four families are present in google/fonts under `ofl/londrinaoutline`, `ofl/londrinashadow`, `ofl/londrinasketch`, and `ofl/londrinasolid`.
 
-### Repository Structure (at referenced commit 7f4129e)
+#### Repository Structure (at referenced commit 7f4129e)
 
 ```
 FONTLAB_UFO_FILES/
@@ -51,7 +75,7 @@ TTF/
 
 The LondrinaSketch-Regular.ufo source contains a standard UFO structure: features.fea, fontinfo.plist, glyphs, groups.plist, kerning.plist, lib.plist, metainfo.plist.
 
-### Post-Onboarding Changes in Upstream
+#### Post-Onboarding Changes in Upstream
 
 Significant upstream activity occurred after the onboarding commit:
 - **2018-07-12**: Font adjustments (commit 6d492b4)
@@ -61,13 +85,13 @@ Significant upstream activity occurred after the onboarding commit:
 
 The latest update (2023) represents a substantial redesign and expansion that has not been onboarded to Google Fonts.
 
-## Onboarding History
+### Onboarding History
 
-### Initial Addition
+#### Initial Addition
 
 The font was initially added to google/fonts in the initial commit (90abd17b, date unknown as part of the original bulk import).
 
-### v1.002 Update (PR #1085)
+#### v1.002 Update (PR #1085)
 
 - **PR**: google/fonts#1085
 - **Title**: "londrinasketch: v1.002 added"
@@ -92,16 +116,16 @@ The upstream mastering work spanned several commits by Marc Foley (all dated 201
 10. `3754d39` — remove hints
 11. `7f4129e` — fixed RFN in copyright strings (the final commit before merge)
 
-### Binary File Verification
+#### Binary File Verification
 
 The TTF file at upstream commit `7f4129e` (`TTF/LondrinaSketch-Regular.ttf`) matched the file in google/fonts exactly (MD5: `375773908d75efb116ad9ac24fdbdfe6`). This confirms that `7f4129e` is the correct onboarding commit.
 
-### Source Block History
+#### Source Block History
 
 1. **2023-12-14** (commit e75f82401, by Simon Cozens): Added the initial `source { repository_url }` block as part of a batch "Update upstreams" commit.
 2. **2025-12-12** (commit 068372ef7, by Felipe Sanches): Added the `commit` hash to the source block, and created the override `config.yaml`.
 
-## Build Configuration
+### Build Configuration
 
 **No config.yaml in upstream repo**. The upstream repository has never contained a gftools-builder config.yaml file.
 
@@ -117,7 +141,7 @@ This override was added by Felipe Sanches in commit 068372ef7 (2025-12-12). It c
 
 Since the override config.yaml exists in the google/fonts family directory, google-fonts-sources auto-detects it, and no `config_yaml` field is needed in METADATA.pb.
 
-## Findings
+### Findings
 
 1. **Source block is complete and correct.** The repository URL (`https://github.com/marcelommp/Londrina-Typeface`) and commit hash (`7f4129ee609e13f4dc9bcdce6f8a08f5d9bc8060`) are verified. The binary file at that commit matches the file in google/fonts exactly.
 
@@ -129,7 +153,7 @@ Since the override config.yaml exists in the google/fonts family directory, goog
 
 5. **No corrections needed.** The current METADATA.pb source block and override config.yaml are accurate and complete.
 
-## Recommended Source Block
+### Recommended Source Block
 
 The current source block is correct and complete. No changes needed:
 

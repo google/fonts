@@ -17,7 +17,7 @@ subsets: "latin"
 subsets: "latin-ext"
 subsets: "menu"
 source {
-  repository_url: "https://github.com/JAMO-TYPEFACE/Moirai"
+  repository_url: "https://github.com/googlefonts/Moirai"
   commit: "2da483959021f384eebc39feb6da1e8cbcdf452d"
   files {
     source_file: "OFL.txt"

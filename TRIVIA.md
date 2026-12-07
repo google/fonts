@@ -160,8 +160,9 @@ Some interesting articles about Google Fonts:
 
 Here is a list of some libre fonts made for special purposes (emoji, math, icons, etc) that are not available in Google Fonts. 
 
-* <https://material.io/icons>
+* <https://fonts.google.com/icons>
 * <https://github.com/figs-lab/datalegreya>
+* <https://github.com/jamessouth/binary-clock-mono>
 
 ## Where were the homepage sample texts from?
 

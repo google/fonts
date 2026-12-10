@@ -10,7 +10,7 @@ fonts {
   filename: "GoogleSansThaiLoopless[opsz,wght].ttf"
   post_script_name: "GoogleSansThaiLoopless-Regular"
   full_name: "Google Sans Thai Loopless Regular"
-  copyright: "Copyright 2026 The Google Sans Project Authors (github.com/googlefonts/googlesans-thai-loopless)"
+  copyright: "Copyright 2026 The Google Sans Project Authors (https://github.com/googlefonts/googlesans-thai-loopless)"
 }
 fonts {
   name: "Google Sans Thai Loopless"
@@ -19,7 +19,7 @@ fonts {
   filename: "GoogleSansThaiLoopless-Italic[opsz,wght].ttf"
   post_script_name: "GoogleSansThaiLoopless-Italic"
   full_name: "Google Sans Thai Loopless Italic"
-  copyright: "Copyright 2026 The Google Sans Project Authors (github.com/googlefonts/googlesans-thai-loopless)"
+  copyright: "Copyright 2026 The Google Sans Project Authors (https://github.com/googlefonts/googlesans-thai-loopless)"
 }
 subsets: "latin"
 subsets: "latin-ext"

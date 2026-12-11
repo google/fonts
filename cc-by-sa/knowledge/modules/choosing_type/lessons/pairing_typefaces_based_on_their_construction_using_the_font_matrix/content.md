@@ -130,7 +130,7 @@ Before, the **dynamic form** was shown with no contrast (linear) and sans serif.
 
 ![A rational contrasting serif typeface showing the word “Ragstone”. The closed apertures of the lower case a and the vertical axis in the lower case o are shown.](images/rational--contrasting-serif.svg)
 
-<figcaption>Describing Bodoni Moda as a dynamic contrasting serif typeface.</figcaption>
+<figcaption>Describing Bodoni Moda as a rational contrasting serif typeface.</figcaption>
 
 </figure>
 

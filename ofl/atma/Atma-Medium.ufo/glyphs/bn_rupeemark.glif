@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="bn_rupeemark" format="1">
+  <advance width="566"/>
+  <unicode hex="09F2"/>
+  <outline>
+    <contour>
+      <point x="40" y="532" type="curve"/>
+      <point x="-3" y="438" type="line"/>
+      <point x="222" y="328"/>
+      <point x="391" y="169"/>
+      <point x="493" y="-41" type="curve"/>
+      <point x="511" y="-21"/>
+      <point x="526" y="-1"/>
+      <point x="538" y="20" type="curve"/>
+      <point x="413" y="240"/>
+      <point x="247" y="411"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ColorIndex</key>
+      <integer>0</integer>
+      <key>public.markColor</key>
+      <string>0.85,0.26,0.06,1</string>
+    </dict>
+  </lib>
+</glyph>

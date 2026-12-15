@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="bn_tta" format="1">
+  <advance width="486"/>
+  <unicode hex="099F"/>
+  <outline>
+    <contour>
+      <point x="486" y="601" type="line"/>
+      <point x="471" y="699"/>
+      <point x="420" y="779"/>
+      <point x="327" y="779" type="curve" smooth="yes"/>
+      <point x="265" y="779"/>
+      <point x="194" y="755"/>
+      <point x="147" y="755" type="curve" smooth="yes"/>
+      <point x="93" y="755"/>
+      <point x="64" y="788"/>
+      <point x="38" y="826" type="curve"/>
+      <point x="24" y="814"/>
+      <point x="7" y="794"/>
+      <point x="-5" y="768" type="curve"/>
+      <point x="26" y="719"/>
+      <point x="69" y="681"/>
+      <point x="141" y="681" type="curve" smooth="yes"/>
+      <point x="201" y="681"/>
+      <point x="265" y="704"/>
+      <point x="328" y="704" type="curve" smooth="yes"/>
+      <point x="399" y="704"/>
+      <point x="427" y="647"/>
+      <point x="439" y="586" type="curve"/>
+    </contour>
+    <component base="bn_ddha"/>
+    <contour>
+      <point x="212" y="-3" type="move" name="blwm"/>
+    </contour>
+    <contour>
+      <point x="202" y="-120" type="move" name="nukt"/>
+    </contour>
+    <contour>
+      <point x="181" y="683" type="move" name="reph"/>
+    </contour>
+    <contour>
+      <point x="220" y="811" type="move" name="chandrabindu"/>
+    </contour>
+    <contour>
+      <point x="104" y="0" type="move" name="haln"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ColorIndex</key>
+      <integer>0</integer>
+      <key>com.typemytype.robofont.mark</key>
+      <array>
+        <real>1.0</real>
+        <real>1.0</real>
+        <real>0.0</real>
+        <real>1.0</real>
+      </array>
+      <key>public.markColor</key>
+      <string>0.85,0.26,0.06,1</string>
+    </dict>
+  </lib>
+</glyph>

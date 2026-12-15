@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="bn_e" format="1">
+  <advance width="632"/>
+  <unicode hex="098F"/>
+  <note>
+    uni098F
+  </note>
+  <outline>
+    <contour>
+      <point x="473" y="-32"/>
+      <point x="513" y="-27"/>
+      <point x="544" y="-16" type="curve"/>
+      <point x="561" y="125"/>
+      <point x="571" y="284"/>
+      <point x="571" y="484" type="curve" smooth="yes"/>
+      <point x="571" y="592"/>
+      <point x="495" y="661"/>
+      <point x="409" y="661" type="curve" smooth="yes"/>
+      <point x="291" y="661"/>
+      <point x="167" y="529"/>
+      <point x="167" y="408" type="curve" smooth="yes"/>
+      <point x="167" y="320"/>
+      <point x="232" y="271"/>
+      <point x="306" y="271" type="curve" smooth="yes"/>
+      <point x="334" y="271"/>
+      <point x="358" y="279"/>
+      <point x="375" y="290" type="curve"/>
+      <point x="392" y="314"/>
+      <point x="404" y="356"/>
+      <point x="404" y="389" type="curve" smooth="yes"/>
+      <point x="404" y="399"/>
+      <point x="403" y="408"/>
+      <point x="400" y="412" type="curve"/>
+      <point x="387" y="400"/>
+      <point x="366" y="386"/>
+      <point x="340" y="386" type="curve" smooth="yes"/>
+      <point x="315" y="386"/>
+      <point x="298" y="399"/>
+      <point x="298" y="428" type="curve" smooth="yes"/>
+      <point x="298" y="488"/>
+      <point x="369" y="579"/>
+      <point x="421" y="579" type="curve" smooth="yes"/>
+      <point x="444" y="579"/>
+      <point x="459" y="560"/>
+      <point x="459" y="526" type="curve" smooth="yes"/>
+      <point x="459" y="359"/>
+      <point x="446" y="170"/>
+      <point x="420" y="43" type="curve"/>
+      <point x="450" y="10" type="line"/>
+      <point x="423" y="128"/>
+      <point x="393" y="181"/>
+      <point x="331" y="181" type="curve" smooth="yes"/>
+      <point x="280" y="181"/>
+      <point x="217" y="146"/>
+      <point x="173" y="146" type="curve" smooth="yes"/>
+      <point x="144" y="146"/>
+      <point x="120" y="161"/>
+      <point x="120" y="202" type="curve" smooth="yes"/>
+      <point x="120" y="226"/>
+      <point x="128" y="263"/>
+      <point x="143" y="291" type="curve"/>
+      <point x="122" y="300"/>
+      <point x="94" y="306"/>
+      <point x="56" y="307" type="curve"/>
+      <point x="36" y="262"/>
+      <point x="20" y="206"/>
+      <point x="20" y="156" type="curve" smooth="yes"/>
+      <point x="20" y="67"/>
+      <point x="70" y="9"/>
+      <point x="151" y="9" type="curve" smooth="yes"/>
+      <point x="219" y="9"/>
+      <point x="291" y="51"/>
+      <point x="348" y="51" type="curve" smooth="yes"/>
+      <point x="406" y="51"/>
+      <point x="419" y="7"/>
+      <point x="440" y="-32" type="curve"/>
+    </contour>
+    <contour>
+      <point x="387" y="690" type="move" name="chandrabindu"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ColorIndex</key>
+      <integer>0</integer>
+      <key>com.typemytype.robofont.mark</key>
+      <array>
+        <real>1.0</real>
+        <real>1.0</real>
+        <real>0.0</real>
+        <real>1.0</real>
+      </array>
+      <key>public.markColor</key>
+      <string>0.85,0.26,0.06,1</string>
+    </dict>
+  </lib>
+</glyph>

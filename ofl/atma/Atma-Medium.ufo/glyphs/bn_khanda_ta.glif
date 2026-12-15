@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="bn_khanda_ta" format="1">
+  <advance width="454"/>
+  <unicode hex="09CE"/>
+  <outline>
+    <contour>
+      <point x="81" y="456"/>
+      <point x="154" y="526"/>
+      <point x="241" y="526" type="curve" smooth="yes"/>
+      <point x="299" y="526"/>
+      <point x="328" y="492"/>
+      <point x="328" y="445" type="curve" smooth="yes"/>
+      <point x="328" y="399"/>
+      <point x="296" y="372"/>
+      <point x="257" y="372" type="curve" smooth="yes"/>
+      <point x="203" y="372"/>
+      <point x="168" y="424"/>
+      <point x="165" y="524" type="curve"/>
+      <point x="114" y="493" type="line"/>
+      <point x="119" y="374"/>
+      <point x="168" y="297"/>
+      <point x="257" y="297" type="curve" smooth="yes"/>
+      <point x="337" y="297"/>
+      <point x="385" y="370"/>
+      <point x="385" y="454" type="curve" smooth="yes"/>
+      <point x="385" y="532"/>
+      <point x="338" y="608"/>
+      <point x="236" y="608" type="curve" smooth="yes"/>
+      <point x="119" y="608"/>
+      <point x="29" y="491"/>
+      <point x="29" y="355" type="curve" smooth="yes"/>
+      <point x="29" y="240"/>
+      <point x="91" y="197"/>
+      <point x="194" y="149" type="curve" smooth="yes"/>
+      <point x="319" y="90"/>
+      <point x="344" y="79"/>
+      <point x="347" y="-34" type="curve"/>
+      <point x="375" y="-33"/>
+      <point x="413" y="-26"/>
+      <point x="429" y="-17" type="curve"/>
+      <point x="430" y="127"/>
+      <point x="364" y="163"/>
+      <point x="236" y="223" type="curve" smooth="yes"/>
+      <point x="148" y="263"/>
+      <point x="81" y="290"/>
+      <point x="81" y="368" type="curve" smooth="yes"/>
+    </contour>
+    <contour>
+      <point x="213" y="0" type="move" name="blwm"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ColorIndex</key>
+      <integer>0</integer>
+      <key>public.markColor</key>
+      <string>0.85,0.26,0.06,1</string>
+    </dict>
+  </lib>
+</glyph>

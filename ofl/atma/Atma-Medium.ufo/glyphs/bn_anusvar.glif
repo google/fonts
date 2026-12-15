@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="bn_anusvar" format="1">
+  <advance width="445"/>
+  <unicode hex="0982"/>
+  <outline>
+    <contour>
+      <point x="399" y="-40"/>
+      <point x="418" y="-23"/>
+      <point x="429" y="-3" type="curve"/>
+      <point x="349" y="143"/>
+      <point x="194" y="264"/>
+      <point x="59" y="315" type="curve"/>
+      <point x="39" y="291"/>
+      <point x="27" y="265"/>
+      <point x="19" y="232" type="curve"/>
+      <point x="143" y="197"/>
+      <point x="284" y="93"/>
+      <point x="374" y="-51" type="curve"/>
+    </contour>
+    <contour>
+      <point x="301" y="326"/>
+      <point x="372" y="395"/>
+      <point x="373" y="480" type="curve" smooth="yes"/>
+      <point x="374" y="559"/>
+      <point x="314" y="616"/>
+      <point x="232" y="616" type="curve" smooth="yes"/>
+      <point x="144" y="616"/>
+      <point x="76" y="547"/>
+      <point x="75" y="461" type="curve" smooth="yes"/>
+      <point x="74" y="383"/>
+      <point x="135" y="326"/>
+      <point x="214" y="326" type="curve" smooth="yes"/>
+    </contour>
+    <contour>
+      <point x="182" y="390"/>
+      <point x="141" y="428"/>
+      <point x="141" y="483" type="curve" smooth="yes"/>
+      <point x="141" y="525"/>
+      <point x="167" y="552"/>
+      <point x="211" y="552" type="curve" smooth="yes"/>
+      <point x="265" y="552"/>
+      <point x="307" y="515"/>
+      <point x="307" y="461" type="curve" smooth="yes"/>
+      <point x="307" y="418"/>
+      <point x="279" y="390"/>
+      <point x="234" y="390" type="curve" smooth="yes"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ColorIndex</key>
+      <integer>0</integer>
+      <key>com.typemytype.robofont.guides</key>
+      <array>
+        <dict>
+          <key>angle</key>
+          <integer>90</integer>
+          <key>isGlobal</key>
+          <false/>
+          <key>x</key>
+          <integer>87</integer>
+          <key>y</key>
+          <integer>-321</integer>
+        </dict>
+      </array>
+      <key>public.markColor</key>
+      <string>0.85,0.26,0.06,1</string>
+    </dict>
+  </lib>
+</glyph>

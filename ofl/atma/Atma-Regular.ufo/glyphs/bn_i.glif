@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="bn_i" format="1">
+  <advance width="454"/>
+  <unicode hex="0987"/>
+  <outline>
+    <contour>
+      <point x="454" y="589" type="line"/>
+      <point x="440" y="682"/>
+      <point x="393" y="760"/>
+      <point x="307" y="760" type="curve" smooth="yes"/>
+      <point x="244" y="760"/>
+      <point x="178" y="733"/>
+      <point x="130" y="733" type="curve" smooth="yes"/>
+      <point x="76" y="733"/>
+      <point x="45" y="772"/>
+      <point x="19" y="815" type="curve"/>
+      <point x="6" y="808"/>
+      <point x="-12" y="794"/>
+      <point x="-24" y="777" type="curve"/>
+      <point x="9" y="718"/>
+      <point x="53" y="675"/>
+      <point x="126" y="675" type="curve" smooth="yes"/>
+      <point x="187" y="675"/>
+      <point x="243" y="701"/>
+      <point x="309" y="701" type="curve" smooth="yes"/>
+      <point x="375" y="701"/>
+      <point x="403" y="643"/>
+      <point x="414" y="579" type="curve"/>
+    </contour>
+    <component base="bn_ha"/>
+    <contour>
+      <point x="193" y="787" type="move" name="chandrabindu"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ColorIndex</key>
+      <integer>0</integer>
+      <key>com.typemytype.robofont.mark</key>
+      <array>
+        <real>1.0</real>
+        <real>1.0</real>
+        <real>0.0</real>
+        <real>1.0</real>
+      </array>
+      <key>public.markColor</key>
+      <string>0.85,0.26,0.06,1</string>
+    </dict>
+  </lib>
+</glyph>

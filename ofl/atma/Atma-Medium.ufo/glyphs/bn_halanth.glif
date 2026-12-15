@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="bn_halanth" format="1">
+  <advance width="0"/>
+  <unicode hex="09CD"/>
+  <outline>
+    <contour>
+      <point x="252" y="-288"/>
+      <point x="266" y="-268"/>
+      <point x="275" y="-248" type="curve"/>
+      <point x="70" y="-94" type="line"/>
+      <point x="52" y="-108"/>
+      <point x="37" y="-126"/>
+      <point x="27" y="-146" type="curve"/>
+      <point x="234" y="-305" type="line"/>
+    </contour>
+    <contour>
+      <point x="0" y="-20" type="move" name="_haln"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ColorIndex</key>
+      <integer>0</integer>
+      <key>com.typemytype.robofont.mark</key>
+      <array>
+        <real>1.0</real>
+        <real>0.3205</real>
+        <real>0.3073</real>
+        <real>1.0</real>
+      </array>
+      <key>public.markColor</key>
+      <string>0.85,0.26,0.06,1</string>
+    </dict>
+  </lib>
+</glyph>

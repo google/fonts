@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="bn_pa" format="1">
+  <advance width="539"/>
+  <unicode hex="09AA"/>
+  <outline>
+    <contour>
+      <point x="443" y="466"/>
+      <point x="371" y="619"/>
+      <point x="227" y="619" type="curve" smooth="yes"/>
+      <point x="133" y="619"/>
+      <point x="54" y="554"/>
+      <point x="6" y="481" type="curve"/>
+      <point x="11" y="456"/>
+      <point x="19" y="433"/>
+      <point x="31" y="410" type="curve"/>
+      <point x="82" y="397"/>
+      <point x="155" y="369"/>
+      <point x="155" y="322" type="curve" smooth="yes"/>
+      <point x="155" y="305"/>
+      <point x="146" y="289"/>
+      <point x="131" y="280" type="curve"/>
+      <point x="170" y="302" type="line"/>
+      <point x="184" y="311"/>
+      <point x="194" y="332"/>
+      <point x="194" y="351" type="curve" smooth="yes"/>
+      <point x="194" y="403"/>
+      <point x="121" y="445"/>
+      <point x="61" y="468" type="curve"/>
+      <point x="69" y="442" type="line"/>
+      <point x="120" y="511"/>
+      <point x="171" y="553"/>
+      <point x="236" y="553" type="curve" smooth="yes"/>
+      <point x="323" y="553"/>
+      <point x="403" y="476"/>
+      <point x="403" y="332" type="curve"/>
+      <point x="437" y="272" type="line"/>
+    </contour>
+    <contour>
+      <point x="254" y="282"/>
+      <point x="349" y="378"/>
+      <point x="401" y="450" type="curve"/>
+      <point x="364" y="500" type="line"/>
+      <point x="300" y="417"/>
+      <point x="192" y="322"/>
+      <point x="118" y="270" type="curve"/>
+      <point x="130" y="248"/>
+      <point x="148" y="229"/>
+      <point x="169" y="215" type="curve"/>
+    </contour>
+    <contour>
+      <point x="435" y="-19"/>
+      <point x="461" y="-16"/>
+      <point x="478" y="-12" type="curve"/>
+      <point x="469" y="36"/>
+      <point x="462" y="147"/>
+      <point x="462" y="261" type="curve" smooth="yes"/>
+      <point x="462" y="334"/>
+      <point x="465" y="404"/>
+      <point x="472" y="463" type="curve" smooth="yes"/>
+      <point x="475" y="491"/>
+      <point x="480" y="507"/>
+      <point x="497" y="516" type="curve" smooth="yes"/>
+      <point x="508" y="521"/>
+      <point x="521" y="525"/>
+      <point x="538" y="530" type="curve"/>
+      <point x="541" y="536"/>
+      <point x="544" y="549"/>
+      <point x="544" y="561" type="curve" smooth="yes"/>
+      <point x="544" y="573"/>
+      <point x="541" y="584"/>
+      <point x="538" y="589" type="curve"/>
+      <point x="499" y="581"/>
+      <point x="471" y="570"/>
+      <point x="456" y="561" type="curve" smooth="yes"/>
+      <point x="436" y="549"/>
+      <point x="429" y="532"/>
+      <point x="423" y="502" type="curve" smooth="yes"/>
+      <point x="419" y="481"/>
+      <point x="416" y="457"/>
+      <point x="414" y="437" type="curve"/>
+      <point x="408" y="414" type="line"/>
+      <point x="400" y="336"/>
+      <point x="399" y="249"/>
+      <point x="399" y="169" type="curve" smooth="yes"/>
+      <point x="399" y="78"/>
+      <point x="401" y="22"/>
+      <point x="404" y="-19" type="curve"/>
+    </contour>
+    <contour>
+      <point x="430" y="-1" type="move" name="blwm"/>
+    </contour>
+    <contour>
+      <point x="228" y="0" type="move" name="nukt"/>
+    </contour>
+    <contour>
+      <point x="455" y="690" type="move" name="reph"/>
+    </contour>
+    <contour>
+      <point x="455" y="690" type="move" name="chandrabindu"/>
+    </contour>
+    <contour>
+      <point x="339" y="0" type="move" name="haln"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ColorIndex</key>
+      <integer>0</integer>
+      <key>com.typemytype.robofont.mark</key>
+      <array>
+        <real>1.0</real>
+        <real>1.0</real>
+        <real>0.0</real>
+        <real>1.0</real>
+      </array>
+      <key>public.markColor</key>
+      <string>0.85,0.26,0.06,1</string>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="bn_aikaar" format="1">
+  <advance width="316"/>
+  <unicode hex="09C8"/>
+  <outline>
+    <contour>
+      <point x="316" y="618" type="line"/>
+      <point x="300" y="715"/>
+      <point x="255" y="802"/>
+      <point x="169" y="802" type="curve" smooth="yes"/>
+      <point x="128" y="802"/>
+      <point x="83" y="783"/>
+      <point x="51" y="783" type="curve" smooth="yes"/>
+      <point x="6" y="783"/>
+      <point x="-19" y="813"/>
+      <point x="-41" y="849" type="curve"/>
+      <point x="-61" y="837"/>
+      <point x="-91" y="817"/>
+      <point x="-112" y="790" type="curve"/>
+      <point x="-78" y="733"/>
+      <point x="-32" y="684"/>
+      <point x="40" y="684" type="curve" smooth="yes"/>
+      <point x="84" y="684"/>
+      <point x="127" y="703"/>
+      <point x="166" y="703" type="curve" smooth="yes"/>
+      <point x="229" y="703"/>
+      <point x="243" y="648"/>
+      <point x="254" y="592" type="curve"/>
+    </contour>
+    <component base="bn_ekaar"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ColorIndex</key>
+      <integer>0</integer>
+      <key>public.markColor</key>
+      <string>0.85,0.26,0.06,1</string>
+    </dict>
+  </lib>
+</glyph>

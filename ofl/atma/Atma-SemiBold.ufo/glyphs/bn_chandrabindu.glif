@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="bn_chandrabindu" format="1">
+  <advance width="0"/>
+  <unicode hex="0981"/>
+  <outline>
+    <contour>
+      <point x="77" y="678"/>
+      <point x="145" y="743"/>
+      <point x="160" y="832" type="curve"/>
+      <point x="100" y="852" type="line"/>
+      <point x="87" y="806"/>
+      <point x="55" y="772"/>
+      <point x="8" y="772" type="curve" smooth="yes"/>
+      <point x="-31" y="772"/>
+      <point x="-66" y="800"/>
+      <point x="-75" y="834" type="curve"/>
+      <point x="-161" y="810" type="line"/>
+      <point x="-153" y="737"/>
+      <point x="-91" y="678"/>
+      <point x="-7" y="678" type="curve" smooth="yes"/>
+    </contour>
+    <contour>
+      <point x="38" y="820"/>
+      <point x="62" y="845"/>
+      <point x="62" y="875" type="curve" smooth="yes"/>
+      <point x="62" y="907"/>
+      <point x="39" y="934"/>
+      <point x="6" y="934" type="curve" smooth="yes"/>
+      <point x="-24" y="934"/>
+      <point x="-48" y="909"/>
+      <point x="-48" y="877" type="curve" smooth="yes"/>
+      <point x="-48" y="847"/>
+      <point x="-25" y="820"/>
+      <point x="7" y="820" type="curve" smooth="yes"/>
+    </contour>
+    <contour>
+      <point x="0" y="665" type="move" name="_chandrabindu"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ColorIndex</key>
+      <integer>0</integer>
+      <key>com.typemytype.robofont.mark</key>
+      <array>
+        <real>0.46</real>
+        <real>0.5075</real>
+        <real>1.0</real>
+        <real>1.0</real>
+      </array>
+      <key>public.markColor</key>
+      <string>0.85,0.26,0.06,1</string>
+    </dict>
+  </lib>
+</glyph>

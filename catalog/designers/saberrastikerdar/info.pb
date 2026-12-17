@@ -1,2 +1,5 @@
 designer: "Saber Rastikerdar"
-link: "saber.png"
+link: ""
+avatar {
+  file_name: "saber.png"
+}

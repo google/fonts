@@ -1,0 +1,39 @@
+name: Report a problem with a font
+description: Create an issue report to help us improve
+labels:
+  - I Font Bug
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please specify the font name in the issue title.
+
+        - If this is about any Noto font, please go to https://notofonts.github.io/reporter.html instead.
+        - If this is about Google Fonts' Material Symbols icon font, go to https://github.com/google/material-design-icons instead.
+  - type: textarea
+    id: bug
+    attributes:
+      label: Describe the bug
+      description: A clear and concise description of what the bug is.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: To Reproduce
+      description: Steps to reproduce the behavior.
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+      description: A clear and concise description of what you expected to happen.
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: Screenshots
+      description: If applicable, add screenshots to help explain your problem.
+  - type: textarea
+    id: context
+    attributes:
+      label: Additional context
+      description: Add any other context about the problem here (OS version, browser, printer…).

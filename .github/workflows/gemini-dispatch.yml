@@ -105,7 +105,7 @@ jobs:
               /github\.com\/googlefonts\/(?:googlefonts-project-template|glyphsets|gf-guide)\b/i,
             ];
             // Prefer the "Font Project Git Repo URL" section; fall back to the whole body.
-            const section = body.match(/Font Project Git Repo URL:?\**([\s\S]*?)(?:\n\s*\*\*|$)/i);
+            const section = body.match(/Font Project Git Repo URL:?\**([\s\S]*?)(?:\n\s*(?:\*\*|#{1,6}\s)|$)/i);
             const haystack = section ? section[1] : body;
             const repoUrls = (haystack.match(REPO_URL) || []).filter(u => !PLACEHOLDERS.some(p => p.test(u)));
             const checkedBoxes = (body.match(/^\s*[-*]\s+\[[xX]\]/gm) || []).length;

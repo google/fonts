@@ -1,0 +1,40 @@
+name: Update Font
+description: An upgraded version of one font project is available
+title: "Update [Font Name]"
+labels:
+  - I Font Upgrade
+body:
+  - type: markdown
+    attributes:
+      value: Remember to replace `[Font Name]` in the title.
+  - type: input
+    id: repo-url
+    attributes:
+      label: Font Project Git Repo URL
+      placeholder: https://github.com/your/repo
+    validations:
+      required: true
+  - type: input
+    id: current-version
+    attributes:
+      label: Current version
+      placeholder: v1.000
+  - type: input
+    id: new-version
+    attributes:
+      label: New available version
+      placeholder: v2.000
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: Super short description of the upgrade
+      placeholder: I expanded the language support with X additions to the glyphset, expanded the design space, improved rendering by X, fixed bugs about X, etc
+    validations:
+      required: true
+  - type: textarea
+    id: fixed-bugs
+    attributes:
+      label: Bugs reported in this repo which this upgrade would fix
+      description: Search this repo's [issue tracker](https://github.com/google/fonts/issues) for the font family name and add here any links to existing issues about the font.

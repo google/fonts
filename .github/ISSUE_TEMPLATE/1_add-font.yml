@@ -1,0 +1,51 @@
+name: Add Font
+description: Submit an OFL font to Google Fonts
+title: "Add [Font Name]"
+labels:
+  - I New Font
+  - II Submission
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Remember to replace `[Font Name]` in the title.
+
+        Google Fonts will publish only fonts that match its requirements. Please familiarize yourself with the complete documentation in the [Google Fonts Guide](https://googlefonts.github.io/gf-guide/) (GF-Guide) and ensure your font project complies with them before submitting the font family.
+
+        You can also use the [Google Fonts Project Template](https://github.com/googlefonts/googlefonts-project-template), which will help you create a repository that follows the needed structure and includes build requirements.
+  - type: input
+    id: repo-url
+    attributes:
+      label: Font Project Git Repo URL
+      placeholder: https://github.com/your/repo
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: Super short description of the Font Family
+    validations:
+      required: true
+  - type: checkboxes
+    id: requirements
+    attributes:
+      label: Requirements
+      description: |
+        By opening this issue, I confirm the project meets the following requirements. You can also open the issue first, and tick the remaining boxes on the issue page later.
+      options:
+        - label: The entire font project is available in a Github repository (repo) and licensed under the [OFL](https://openfontlicense.org/open-font-license-official-text/)
+        - label: I confirm that by 'entire font project', no "plus" or "pro" or other larger version of the project exists as a retail font anywhere
+        - label: The source files are available in the repo
+        - label: I am the sole copyright author of the entire project, or all other copyright authors have licensed their work to me under the OFL, and I commit to clearly disclosing if AI tools were used in the creation of this project.
+        - label: There are no "Reserved Font Names" in the OFL license information, or in the project documentation of any known upstream projects. If there are RFNs, they are not used in whole or in part in this family name, or, I want to discuss how Google can work with my use of them.
+        - label: The family name is unique according to [namecheck.fontdata.com](https://namecheck.fontdata.com/)
+        - label: The name of the font family expected to appear on app menus must be very clearly communicated and definitive. It should not include any copyright holder's full names or acronyms.
+        - label: The font supports at least the Google Fonts 'Latin Core' glyphset from [github.com/googlefonts/glyphsets](https://github.com/googlefonts/glyphsets) ([direct link](https://github.com/googlefonts/glyphsets/blob/main/data/results/txt/nice-names/GF_Latin_Core.txt))
+        - label: The repo has the [Google Fonts preferred upstream repo structure](https://googlefonts.github.io/gf-guide/upstream.html)
+        - label: I have read, agree with, and comply with, the full [Google Fonts contributing requirements](https://googlefonts.github.io/gf-guide/index#pre-production-getting-your-fonts-ready-for-gf)
+        - label: I will maintain the repository and participate in the onboarding process (addressing, solving, and responding to issues, merging pull requests, etc)
+  - type: textarea
+    id: image
+    attributes:
+      label: Image
+      description: Attach an image or just a screenshot of the font family. One image is enough! And it can be just a few letters, to give a quick overview.

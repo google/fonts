@@ -1539,12 +1539,12 @@ Ancizar Sans,wght@100,/Expressive/Active,5,greek
 Ancizar Sans,wght@1000,/Expressive/Active,10,greek
 Ancizar Sans,wght@100,/Expressive/Artistic,10,greek
 Ancizar Sans,wght@1000,/Expressive/Artistic,15,greek
-Ancizar Sans,wght@100,/Expressive/Awkward,5,greek
-Ancizar Sans,wght@400,/Expressive/Awkward,5,greek
-Ancizar Sans,wght@1000,/Expressive/Awkward,5,greek
 Ancizar Sans,wght@100,/Expressive/Awkward,5,
 Ancizar Sans,wght@400,/Expressive/Awkward,5,
 Ancizar Sans,wght@1000,/Expressive/Awkward,5,
+Ancizar Sans,wght@100,/Expressive/Awkward,5,greek
+Ancizar Sans,wght@400,/Expressive/Awkward,5,greek
+Ancizar Sans,wght@1000,/Expressive/Awkward,5,greek
 Ancizar Sans,wght@100,/Expressive/Business,56,
 Ancizar Sans,wght@400,/Expressive/Business,80,
 Ancizar Sans,wght@1000,/Expressive/Business,48,
@@ -12644,6 +12644,8 @@ Google Sans,,/Expressive/Calm,80,
 Google Sans,,/Expressive/Calm,99,bengali
 Google Sans,wght@400,/Expressive/Calm,75,ethiopic
 Google Sans,wght@700,/Expressive/Calm,75,ethiopic
+Google Sans,wght@400,/Expressive/Calm,95,georgian
+Google Sans,wght@700,/Expressive/Calm,95,georgian
 Google Sans,,/Expressive/Calm,99,gujarati
 Google Sans,,/Expressive/Calm,99,gurmukhi
 Google Sans,,/Expressive/Calm,95,hebrew
@@ -12654,16 +12656,22 @@ Google Sans,wght@400,/Expressive/Childlike,0,bengali
 Google Sans,wght@700,/Expressive/Childlike,0,bengali
 Google Sans,wght@400,/Expressive/Childlike,25,ethiopic
 Google Sans,wght@700,/Expressive/Childlike,25,ethiopic
+Google Sans,wght@400,/Expressive/Childlike,2,georgian
+Google Sans,wght@700,/Expressive/Childlike,2,georgian
 Google Sans,wght@400,/Expressive/Childlike,0,gujarati
 Google Sans,wght@700,/Expressive/Childlike,0,gujarati
 Google Sans,,/Expressive/Competent,100,
 Google Sans,wght@400,/Expressive/Competent,95,ethiopic
 Google Sans,wght@700,/Expressive/Competent,95,ethiopic
+Google Sans,wght@400,/Expressive/Competent,95,georgian
+Google Sans,wght@700,/Expressive/Competent,95,georgian
 Google Sans,,/Expressive/Competent,97,hebrew
 Google Sans,wght@400,/Expressive/Cute,0,bengali
 Google Sans,wght@700,/Expressive/Cute,0,bengali
 Google Sans,wght@400,/Expressive/Cute,55,ethiopic
 Google Sans,wght@700,/Expressive/Cute,55,ethiopic
+Google Sans,wght@400,/Expressive/Cute,0,georgian
+Google Sans,wght@700,/Expressive/Cute,0,georgian
 Google Sans,wght@400,/Expressive/Cute,0,gujarati
 Google Sans,wght@700,/Expressive/Cute,0,gujarati
 Google Sans,wght@400,/Expressive/Excited,0,bengali
@@ -22331,14 +22339,22 @@ Noto Sans Georgian,"wdth,wght@62.5,100",/Expressive/Calm,90,
 Noto Sans Georgian,"wdth,wght@62.5,900",/Expressive/Calm,90,
 Noto Sans Georgian,"wdth,wght@100,100",/Expressive/Calm,94,
 Noto Sans Georgian,"wdth,wght@100,900",/Expressive/Calm,94,
-Noto Sans Georgian,"wdth,wght@62.5,100",/Expressive/Competent,80,
-Noto Sans Georgian,"wdth,wght@62.5,900",/Expressive/Competent,80,
-Noto Sans Georgian,"wdth,wght@100,100",/Expressive/Competent,82,
-Noto Sans Georgian,"wdth,wght@100,900",/Expressive/Competent,36,
+Noto Sans Georgian,"wdth,wght@62.5,100",/Expressive/Childlike,5,georgian
+Noto Sans Georgian,"wdth,wght@100,100",/Expressive/Childlike,5,georgian
+Noto Sans Georgian,"wdth,wght@62.5,900",/Expressive/Childlike,5,georgian
+Noto Sans Georgian,"wdth,wght@100,900",/Expressive/Childlike,5,georgian
+Noto Sans Georgian,"wdth,wght@62.5,100",/Expressive/Competent,82,
+Noto Sans Georgian,"wdth,wght@62.5,900",/Expressive/Competent,82,
+Noto Sans Georgian,"wdth,wght@100,100",/Expressive/Competent,85,
+Noto Sans Georgian,"wdth,wght@100,900",/Expressive/Competent,85,
 Noto Sans Georgian,"wdth,wght@62.5,100",/Expressive/Cute,4,
 Noto Sans Georgian,"wdth,wght@62.5,900",/Expressive/Cute,4,
 Noto Sans Georgian,"wdth,wght@100,100",/Expressive/Cute,4,
 Noto Sans Georgian,"wdth,wght@100,900",/Expressive/Cute,4,
+Noto Sans Georgian,"wdth,wght@62.5,100",/Expressive/Cute,4,georgian
+Noto Sans Georgian,"wdth,wght@62.5,900",/Expressive/Cute,4,georgian
+Noto Sans Georgian,"wdth,wght@100,100",/Expressive/Cute,4,georgian
+Noto Sans Georgian,"wdth,wght@100,900",/Expressive/Cute,4,georgian
 Noto Sans Georgian,"wdth,wght@62.5,100",/Expressive/Loud,12,
 Noto Sans Georgian,"wdth,wght@62.5,900",/Expressive/Loud,70,
 Noto Sans Georgian,"wdth,wght@100,100",/Expressive/Loud,14,
@@ -25569,14 +25585,22 @@ Noto Serif Georgian,"wdth,wght@62.5,100",/Expressive/Calm,85,
 Noto Serif Georgian,"wdth,wght@62.5,900",/Expressive/Calm,85,
 Noto Serif Georgian,"wdth,wght@100,100",/Expressive/Calm,87,
 Noto Serif Georgian,"wdth,wght@100,900",/Expressive/Calm,87,
-Noto Serif Georgian,"wdth,wght@62.5,100",/Expressive/Competent,80,
-Noto Serif Georgian,"wdth,wght@62.5,900",/Expressive/Competent,80,
-Noto Serif Georgian,"wdth,wght@100,100",/Expressive/Competent,82,
-Noto Serif Georgian,"wdth,wght@100,900",/Expressive/Competent,82,
+Noto Serif Georgian,"wdth,wght@62.5,100",/Expressive/Childlike,12,georgian
+Noto Serif Georgian,"wdth,wght@100,100",/Expressive/Childlike,12,georgian
+Noto Serif Georgian,"wdth,wght@62.5,900",/Expressive/Childlike,10,georgian
+Noto Serif Georgian,"wdth,wght@100,900",/Expressive/Childlike,10,georgian
+Noto Serif Georgian,"wdth,wght@62.5,100",/Expressive/Competent,88,
+Noto Serif Georgian,"wdth,wght@62.5,900",/Expressive/Competent,88,
+Noto Serif Georgian,"wdth,wght@100,100",/Expressive/Competent,90,
+Noto Serif Georgian,"wdth,wght@100,900",/Expressive/Competent,90,
 Noto Serif Georgian,"wdth,wght@62.5,100",/Expressive/Cute,2,
 Noto Serif Georgian,"wdth,wght@62.5,900",/Expressive/Cute,2,
 Noto Serif Georgian,"wdth,wght@100,100",/Expressive/Cute,2,
 Noto Serif Georgian,"wdth,wght@100,900",/Expressive/Cute,2,
+Noto Serif Georgian,"wdth,wght@62.5,100",/Expressive/Cute,8,georgian
+Noto Serif Georgian,"wdth,wght@62.5,900",/Expressive/Cute,8,georgian
+Noto Serif Georgian,"wdth,wght@100,100",/Expressive/Cute,10,georgian
+Noto Serif Georgian,"wdth,wght@100,900",/Expressive/Cute,10,georgian
 Noto Serif Georgian,"wdth,wght@62.5,100",/Expressive/Loud,12,
 Noto Serif Georgian,"wdth,wght@62.5,900",/Expressive/Loud,58,
 Noto Serif Georgian,"wdth,wght@100,100",/Expressive/Loud,14,
@@ -33932,10 +33956,10 @@ STIX Two Text,wght@400,/Expressive/Active,0,cyrillic
 STIX Two Text,wght@700,/Expressive/Active,0,cyrillic
 STIX Two Text,wght@400,/Expressive/Artistic,35,greek
 STIX Two Text,wght@700,/Expressive/Artistic,45,greek
-STIX Two Text,wght@400,/Expressive/Awkward,35,greek
-STIX Two Text,wght@700,/Expressive/Awkward,45,greek
 STIX Two Text,wght@400,/Expressive/Awkward,5,
 STIX Two Text,wght@700,/Expressive/Awkward,5,
+STIX Two Text,wght@400,/Expressive/Awkward,35,greek
+STIX Two Text,wght@700,/Expressive/Awkward,45,greek
 STIX Two Text,wght@400,/Expressive/Business,77,
 STIX Two Text,wght@700,/Expressive/Business,68,
 STIX Two Text,wght@400,/Expressive/Calm,52,
@@ -35911,12 +35935,12 @@ Source Code Pro,wght@200,/Expressive/Active,0,cyrillic
 Source Code Pro,wght@900,/Expressive/Active,0,cyrillic
 Source Code Pro,wght@200,/Expressive/Artistic,15,greek
 Source Code Pro,wght@900,/Expressive/Artistic,15,greek
-Source Code Pro,wght@200,/Expressive/Awkward,5,greek
-Source Code Pro,wght@400,/Expressive/Awkward,5,greek
-Source Code Pro,wght@900,/Expressive/Awkward,5,greek
 Source Code Pro,wght@200,/Expressive/Awkward,5,
 Source Code Pro,wght@400,/Expressive/Awkward,5,
 Source Code Pro,wght@900,/Expressive/Awkward,23,
+Source Code Pro,wght@200,/Expressive/Awkward,5,greek
+Source Code Pro,wght@400,/Expressive/Awkward,5,greek
+Source Code Pro,wght@900,/Expressive/Awkward,5,greek
 Source Code Pro,wght@200,/Expressive/Business,12,
 Source Code Pro,wght@400,/Expressive/Business,20,
 Source Code Pro,wght@900,/Expressive/Business,17,

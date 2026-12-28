@@ -62,16 +62,11 @@ def _lesson_target_to_path(names: Mapping[str, str], target: str) -> str:
         return _content_md(target)
 
 
-def _any_unique_name_to_path(names: Mapping[str, str], target: str) -> str:
-    return _content_md(names.get(target, target))
-
-
 _LINK_TO_PATH = [
     (re.compile("^/glossary/"), _glossary_target_to_path),
     (re.compile("^/topic/"), _topic_target_to_path),
     (re.compile("^/lesson/"), _lesson_target_to_path),
     (re.compile("^/module/"), _module_target_to_path),
-    (re.compile("[^/]+"), _any_unique_name_to_path),
 ]
 
 FLAGS = flags.FLAGS
@@ -366,13 +361,22 @@ def _check_md_files(knowledge: KnowledgeContent) -> bool:
                 if FLAGS.check_outbound_links:
                     result = _check_outbound_link(target) and result
             else:
-                target_path = knowledge.link_target_to_path(target)
-                result = (
-                    _check_file_present(
-                        knowledge.repo_root, md_file, target, target_path
+                try:
+                    target_path = knowledge.link_target_to_path(target)
+                except ValueError:
+                    result = (
+                        _maybe_print_check(
+                            False, knowledge.repo_root, md_file, target, None
+                        )
+                        and result
                     )
-                    and result
-                )
+                else:
+                    result = (
+                        _check_file_present(
+                            knowledge.repo_root, md_file, target, target_path
+                        )
+                        and result
+                    )
 
     return result
 

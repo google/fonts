@@ -13,6 +13,8 @@ jobs:
     runs-on: ubuntu-22.04
     steps:
     - uses: actions/checkout@v6
+      with:
+        fetch-depth: 0 # we need the history so .ci/run.py can determine which files changed
     - name: Set up Python
       uses: actions/setup-python@v6
       with:
@@ -22,9 +24,7 @@ jobs:
       run: pip install gftools[qa] pytest
     - name: Check designer profiles
       run: |
-        python3 .ci/run.py --pr-number $PR_NUMBER --pr-url-body https://www.github.com/google/fonts/pull/
+        python3 .ci/run.py --designers
       env:
         PYTHONIOENCODING: 'utf-8'
         PYTHONUTF8: '1'
-        GH_TOKEN: ${{ github.token }}
-        PR_NUMBER: ${{ github.event.number }}

@@ -54,7 +54,7 @@ jobs:
         uses: browser-actions/setup-chrome@4f8e94349a351df0f048634f25fec36c3c91eded # latest
 
       - name: Setup Chrome Driver
-        uses: nanasess/setup-chromedriver@c75c3d53d445b96d41dbf2355797b470953c6c30 # master
+        uses: nanasess/setup-chromedriver@7e553dedcb968f1fde07d1566c39f3f97ea60b5b # master
 
       - name: Setup Firefox
         uses: browser-actions/setup-firefox@fcf821c621167805dd63a29662bd7cb5676c81a8 # latest

@@ -3,7 +3,7 @@ import sys
 import os
 from bs4 import BeautifulSoup
 import requests
-from fontbakery.designers_pb2 import DesignerInfoProto
+from gfmetadata import DesignerInfoProto
 from google.protobuf import text_format
 
 
@@ -78,7 +78,7 @@ def test_info_link(proto_info):
 
 def test_info_link_works(proto_info):
     link = proto_info.link
-    if "instagram.com" in link or not link:
+    if "instagram.com" in link or "linkedin.com" in link or not link:
         return
     assert requests.get(link).status_code == 200, "info.pb: link is not producing a 200 status code"
 
@@ -87,7 +87,8 @@ def test_bio_links_work(bio):
     urls = bio.find_all("a", href=True)
     urls = [u["href"] for u in urls]
     for url in urls:
-        if "instagram.com" in url:  # these have a habit of raise a 4xx status code
+        # these have a habit of raise a 4xx status code, LinkedIn raises 999
+        if "instagram.com" in url or "linkedin.com" in url:
             continue
         assert (
             requests.get(url).status_code == 200

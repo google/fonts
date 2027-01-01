@@ -180,6 +180,9 @@ def main():
     parser.add_argument(
         "--render", action="store_true", help="Check rendering of families only"
     )
+    parser.add_argument(
+        "--designers", action="store_true", help="Check designer profiles only"
+    )
     parser.add_argument("--pr-number", help="PR to output fontspector report to")
     parser.add_argument(
         "--pr-url-body", default="https://www.github.com/google/fonts/pull/%s"
@@ -189,6 +192,13 @@ def main():
     profile_test_file = os.path.join(os.path.dirname(__file__), "test_profiles.py")
 
     for directory, check_type in directory_check_types(args.branch):
+        if args.designers:
+            # The glob leaves out a removed profile and catalog/designers itself
+            if check_type == CheckType.DESIGNER and directory in glob("catalog/designers/*"):
+                print(f"Checking designer profile: {directory}")
+                subprocess.run(["pytest", profile_test_file, directory], check=True)
+            continue
+
         out = os.path.join("out", os.path.basename(directory))
         fonts = glob(os.path.join(directory, "*.ttf"))
         if not fonts:
@@ -233,10 +243,6 @@ def main():
             print(f"Checking modified family metadata: {directory}")
             subprocess.run(qa_cmd_prefix + ["--proof"], check=True)
             run_fontspector(fonts, out, args.pr_number)
-
-        elif check_type == CheckType.DESIGNER:
-            print(f"Checking designer profile: {directory}")
-            subprocess.run(["pytest", profile_test_file, directory], check=True)
 
         else:
             print(f"Skipping directory {directory}")

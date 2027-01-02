@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="breveinvertedcomb" format="2">
+  <unicode hex="0311"/>
+  <anchor x="180" y="443" name="_top"/>
+  <anchor x="180" y="665" name="top"/>
+  <outline>
+    <contour>
+      <point x="183" y="665" type="curve"/>
+      <point x="109" y="665"/>
+      <point x="56" y="600"/>
+      <point x="50" y="500" type="curve"/>
+      <point x="85" y="500" type="line"/>
+      <point x="89" y="571"/>
+      <point x="126" y="630"/>
+      <point x="183" y="630" type="curve"/>
+      <point x="240" y="630"/>
+      <point x="279" y="571"/>
+      <point x="284" y="500" type="curve"/>
+      <point x="318" y="500" type="line"/>
+      <point x="311" y="599"/>
+      <point x="258" y="665"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.originalWidth</key>
+      <integer>368</integer>
+    </dict>
+  </lib>
+</glyph>

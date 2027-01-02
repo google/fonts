@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="onequarter" format="2">
+  <advance width="860"/>
+  <unicode hex="00BC"/>
+  <outline>
+    <contour>
+      <point x="693" y="698" type="line"/>
+      <point x="563" y="698" type="line"/>
+      <point x="156" y="0" type="line"/>
+      <point x="286" y="0" type="line"/>
+    </contour>
+    <component base="onesuperior"/>
+    <component base="foursuperior" xOffset="461" yOffset="-265"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.componentsAlignment</key>
+      <array>
+        <integer>-1</integer>
+        <integer>0</integer>
+        <integer>-1</integer>
+      </array>
+    </dict>
+  </lib>
+</glyph>

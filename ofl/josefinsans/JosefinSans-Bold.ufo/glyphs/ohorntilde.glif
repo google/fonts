@@ -1,0 +1,45 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ohorntilde" format="2">
+  <advance width="571"/>
+  <unicode hex="1EE1"/>
+  <outline>
+    <contour>
+      <point x="322.2800334" y="496.7779046" type="curve"/>
+      <point x="371.2733191" y="496.7779046"/>
+      <point x="410.05929219999996" y="550.5341629"/>
+      <point x="397.811177" y="621.9828763999999" type="curve"/>
+      <point x="339.97248859999996" y="621.9828763999999" type="line"/>
+      <point x="342.0132912" y="595.4441936"/>
+      <point x="340.6530311" y="564.8239056"/>
+      <point x="319.55868830000003" y="564.8239056" type="curve"/>
+      <point x="306.6300306" y="564.8239056"/>
+      <point x="293.7013729" y="576.3914783"/>
+      <point x="278.7310877" y="589.320136" type="curve"/>
+      <point x="259.6783724" y="605.6515062"/>
+      <point x="237.90348709999998" y="624.023679"/>
+      <point x="210.6850867" y="624.023679" type="curve"/>
+      <point x="146.7215158" y="624.023679"/>
+      <point x="114.0596003" y="562.1017356"/>
+      <point x="121.54474289999999" y="498.13898959999995" type="curve"/>
+      <point x="179.38343129999998" y="498.13898959999995" type="line"/>
+      <point x="176.6620862" y="522.63522"/>
+      <point x="182.1056013" y="551.8952479"/>
+      <point x="204.56102909999998" y="551.8952479" type="curve"/>
+      <point x="216.80914429999999" y="551.8952479"/>
+      <point x="228.376717" y="543.0490202999999"/>
+      <point x="240.6248322" y="532.8425325999999" type="curve"/>
+      <point x="261.0386325" y="516.5111624"/>
+      <point x="284.1746028" y="496.7779046"/>
+    </contour>
+    <component base="ohorn"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.componentsAlignment</key>
+      <array>
+        <integer>0</integer>
+        <integer>-1</integer>
+      </array>
+    </dict>
+  </lib>
+</glyph>

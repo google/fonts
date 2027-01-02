@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="onehalf" format="1">
+  <advance width="467"/>
+  <unicode hex="00BD"/>
+  <outline>
+    <contour>
+      <point x="260" y="0" type="line"/>
+      <point x="260" y="0"/>
+      <point x="260" y="28" type="qcurve"/>
+      <point x="278" y="36"/>
+      <point x="316" y="60"/>
+      <point x="348" y="91"/>
+      <point x="368" y="128"/>
+      <point x="367" y="151" type="qcurve"/>
+      <point x="367" y="170"/>
+      <point x="343" y="203"/>
+      <point x="322" y="203" type="qcurve"/>
+      <point x="294" y="203"/>
+      <point x="270" y="158"/>
+      <point x="281" y="134" type="qcurve"/>
+      <point x="265" y="122" type="line"/>
+      <point x="257" y="132"/>
+      <point x="252" y="156"/>
+      <point x="253" y="168" type="qcurve"/>
+      <point x="253" y="190"/>
+      <point x="280" y="221"/>
+      <point x="320" y="236"/>
+      <point x="366" y="236"/>
+      <point x="405" y="221"/>
+      <point x="431" y="188"/>
+      <point x="431" y="164" type="qcurve"/>
+      <point x="431" y="140"/>
+      <point x="415" y="119" type="qcurve"/>
+      <point x="395" y="93"/>
+      <point x="332" y="44"/>
+      <point x="306" y="24" type="qcurve"/>
+      <point x="389" y="26" type="line"/>
+      <point x="406" y="26"/>
+      <point x="441" y="38"/>
+      <point x="448" y="55" type="qcurve"/>
+      <point x="448" y="0" type="line"/>
+    </contour>
+    <contour>
+      <point x="157" y="0" type="line"/>
+      <point x="90" y="0" type="line"/>
+      <point x="240" y="495" type="line"/>
+      <point x="309" y="495" type="line"/>
+    </contour>
+    <contour>
+      <point x="33" y="293" type="line"/>
+      <point x="50" y="293" type="line"/>
+      <point x="50" y="451" type="line"/>
+      <point x="19" y="451" type="line"/>
+      <point x="19" y="467" type="line"/>
+      <point x="108" y="490" type="line"/>
+      <point x="109" y="293" type="line"/>
+      <point x="129" y="293" type="line" name="hr01"/>
+      <point x="129" y="268" type="line"/>
+      <point x="34" y="268" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+  <dict>
+  <key>com.adobe.type.autohint</key>
+  <data>
+  <hintSetList>
+    <hintset pointTag="hr01">
+      <hstem pos="0" width="25" />
+      <hstem pos="495" width="-20" />
+      <vstem pos="50" width="58" />
+      <vstem pos="367" width="64" />
+    </hintset>
+  </hintSetList>
+  </data>
+  </dict>
+  </lib>
+</glyph>

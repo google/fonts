@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="X" format="1">
+  <advance width="568"/>
+  <unicode hex="0058"/>
+  <outline>
+    <contour>
+      <point x="303" y="0" type="line"/>
+      <point x="303" y="0"/>
+      <point x="303" y="80" type="qcurve"/>
+      <point x="303" y="80"/>
+      <point x="366" y="80" type="qcurve"/>
+      <point x="366" y="80"/>
+      <point x="245" y="219" type="qcurve"/>
+      <point x="232" y="202"/>
+      <point x="207" y="170"/>
+      <point x="197" y="152" type="qcurve"/>
+      <point x="189" y="138"/>
+      <point x="181" y="112"/>
+      <point x="187" y="92"/>
+      <point x="206" y="80"/>
+      <point x="225" y="80" type="qcurve"/>
+      <point x="233" y="80" type="line"/>
+      <point x="234" y="0" type="line"/>
+      <point x="2" y="0" type="line"/>
+      <point x="2" y="80" type="line"/>
+      <point x="32" y="82"/>
+      <point x="75" y="101"/>
+      <point x="98" y="131" type="qcurve"/>
+      <point x="201" y="265" type="line"/>
+      <point x="64" y="416" type="line"/>
+      <point x="32" y="416" type="line"/>
+      <point x="32" y="495" type="line"/>
+      <point x="281" y="495" type="line"/>
+      <point x="281" y="416" type="line"/>
+      <point x="234" y="416" type="line"/>
+      <point x="325" y="300" type="line"/>
+      <point x="336" y="314"/>
+      <point x="363" y="348"/>
+      <point x="369" y="365" type="qcurve"/>
+      <point x="375" y="382"/>
+      <point x="363" y="409"/>
+      <point x="346" y="414" type="qcurve"/>
+      <point x="346" y="495" type="line"/>
+      <point x="547" y="495" type="line"/>
+      <point x="547" y="416" type="line"/>
+      <point x="527" y="415"/>
+      <point x="481" y="401"/>
+      <point x="466" y="380" type="qcurve"/>
+      <point x="373" y="252" type="line"/>
+      <point x="529" y="80" type="line"/>
+      <point x="558" y="80" type="line" name="hr01"/>
+      <point x="558" y="0" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+  <dict>
+  <key>com.adobe.type.autohint</key>
+  <data>
+  <hintSetList>
+    <hintset pointTag="hr01">
+      <hstem pos="0" width="80" />
+      <hstem pos="416" width="79" />
+      <vstem pos="2" width="231" />
+      <vstem pos="303" width="255" />
+    </hintset>
+  </hintSetList>
+  </data>
+  </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="J" format="1">
+  <advance width="401"/>
+  <unicode hex="004A"/>
+  <outline>
+    <contour>
+      <point x="73" y="170" type="line"/>
+      <point x="74" y="156"/>
+      <point x="79" y="125"/>
+      <point x="91" y="100"/>
+      <point x="114" y="83"/>
+      <point x="132" y="82" type="qcurve" name="hr01"/>
+      <point x="150" y="82"/>
+      <point x="172" y="96"/>
+      <point x="185" y="120"/>
+      <point x="190" y="152"/>
+      <point x="190" y="169" type="qcurve"/>
+      <point x="190" y="417" type="line"/>
+      <point x="138" y="417" type="line" name="hr02"/>
+      <point x="138" y="495" type="line"/>
+      <point x="387" y="495" type="line"/>
+      <point x="387" y="417" type="line"/>
+      <point x="337" y="417" type="line"/>
+      <point x="337" y="138" type="line"/>
+      <point x="337" y="70"/>
+      <point x="299" y="30" type="qcurve"/>
+      <point x="279" y="11"/>
+      <point x="226" y="-9"/>
+      <point x="190" y="-9" type="qcurve"/>
+      <point x="158" y="-9"/>
+      <point x="95" y="14"/>
+      <point x="68" y="46" type="qcurve"/>
+      <point x="68" y="-4" type="line"/>
+      <point x="9" y="-4" type="line"/>
+      <point x="9" y="170" type="line" name="hr03"/>
+    </contour>
+  </outline>
+  <lib>
+  <dict>
+  <key>com.adobe.type.autohint</key>
+  <data>
+  <hintSetList>
+    <hintset pointTag="hr01">
+      <hstem pos="17" width="-21" />
+      <hstem pos="417" width="78" />
+      <vstem pos="9" width="59" />
+      <vstem pos="190" width="147" />
+    </hintset>
+    <hintset pointTag="hr02">
+      <hstem pos="-9" width="91" />
+      <hstem pos="417" width="78" />
+      <vstem pos="9" width="59" />
+      <vstem pos="190" width="147" />
+    </hintset>
+    <hintset pointTag="hr03">
+      <hstem pos="-9" width="179" />
+      <hstem pos="417" width="78" />
+      <vstem pos="9" width="59" />
+      <vstem pos="190" width="147" />
+    </hintset>
+  </hintSetList>
+  </data>
+  </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="uni0C47" format="1">
+  <advance width="0"/>
+  <unicode hex="0C47"/>
+  <outline>
+    <contour>
+      <point x="232" y="742" type="qcurve"/>
+      <point x="232" y="698"/>
+      <point x="203" y="690" type="qcurve"/>
+      <point x="198" y="687"/>
+      <point x="188" y="687" type="qcurve"/>
+      <point x="152" y="687"/>
+      <point x="147" y="710" type="qcurve"/>
+      <point x="145" y="717"/>
+      <point x="156" y="733"/>
+      <point x="163" y="733" type="qcurve"/>
+      <point x="174" y="733"/>
+      <point x="186" y="724"/>
+      <point x="185" y="715" type="qcurve"/>
+      <point x="185" y="706"/>
+      <point x="189" y="706" type="qcurve"/>
+      <point x="201" y="706"/>
+      <point x="201" y="719" type="qcurve"/>
+      <point x="201" y="760"/>
+      <point x="147" y="760" type="qcurve"/>
+      <point x="83" y="760"/>
+      <point x="83" y="706" type="qcurve"/>
+      <point x="83" y="683" type="line"/>
+      <point x="117" y="674"/>
+      <point x="136" y="638" type="qcurve"/>
+      <point x="154" y="606"/>
+      <point x="154" y="570" type="qcurve"/>
+      <point x="154" y="516"/>
+      <point x="97" y="452"/>
+      <point x="46" y="452" type="qcurve"/>
+      <point x="-187" y="452" type="line"/>
+      <point x="-187" y="493" type="line"/>
+      <point x="-187" y="493"/>
+      <point x="52" y="493" type="qcurve"/>
+      <point x="73" y="493"/>
+      <point x="98" y="520"/>
+      <point x="98" y="539" type="qcurve"/>
+      <point x="98" y="591"/>
+      <point x="55" y="591" type="qcurve"/>
+      <point x="-290" y="590" type="line"/>
+      <point x="-305" y="590"/>
+      <point x="-306" y="586" type="qcurve"/>
+      <point x="-306" y="586"/>
+      <point x="-306" y="574" type="qcurve"/>
+      <point x="-306" y="574"/>
+      <point x="-341" y="574" type="qcurve"/>
+      <point x="-341" y="574"/>
+      <point x="-341" y="681" type="qcurve" name="hr01"/>
+      <point x="-341" y="681"/>
+      <point x="57" y="681" type="qcurve"/>
+      <point x="38" y="726"/>
+      <point x="38" y="737" type="qcurve"/>
+      <point x="38" y="771"/>
+      <point x="61" y="802" type="qcurve"/>
+      <point x="70" y="812"/>
+      <point x="104" y="830" type="qcurve"/>
+      <point x="133" y="845"/>
+      <point x="139" y="858" type="qcurve"/>
+      <point x="144" y="843"/>
+      <point x="172" y="830" type="qcurve"/>
+      <point x="203" y="814"/>
+      <point x="211" y="804" type="qcurve"/>
+      <point x="232" y="777"/>
+    </contour>
+  </outline>
+  <lib>
+  <dict>
+  <key>com.adobe.type.autohint</key>
+  <data>
+  <hintSetList>
+    <hintset pointTag="hr01">
+      <hstem pos="452" width="41" />
+      <hstem pos="681" width="79" />
+      <hstem pos="858" width="-20" />
+      <vstem pos="38" width="45" />
+      <vstem pos="98" width="56" />
+      <vstem pos="201" width="31" />
+    </hintset>
+  </hintSetList>
+  </data>
+  </dict>
+  </lib>
+</glyph>

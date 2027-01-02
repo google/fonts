@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="gdotaccent" format="2">
+	<unicode hex="0121"/>
+	<advance width="533"/>
+	<outline>
+		<component base="g"/>
+		<component base="dotaccentcomb" xOffset="262"/>
+	</outline>
+	<lib>
+		<dict>
+			<key>public.markColor</key>
+			<string>1,0.0234375,0,0.35</string>
+			<key>public.postscriptName</key>
+			<string>gdotaccent</string>
+		</dict>
+	</lib>
+</glyph>

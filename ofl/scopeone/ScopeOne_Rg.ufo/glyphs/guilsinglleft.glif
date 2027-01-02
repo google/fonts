@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="guilsinglleft" format="2">
+	<unicode hex="2039"/>
+	<advance width="339"/>
+	<outline>
+		<contour>
+			<point x="232" y="34" type="line"/>
+			<point x="245" y="41"/>
+			<point x="256" y="50"/>
+			<point x="264" y="61" type="curve"/>
+			<point x="101" y="252" type="line"/>
+			<point x="263" y="440" type="line"/>
+			<point x="255" y="451"/>
+			<point x="245" y="459"/>
+			<point x="232" y="466" type="curve"/>
+			<point x="53" y="276" type="line"/>
+			<point x="51" y="265"/>
+			<point x="50" y="258"/>
+			<point x="50" y="250" type="curve" smooth="yes"/>
+			<point x="50" y="242"/>
+			<point x="51" y="235"/>
+			<point x="53" y="224" type="curve"/>
+		</contour>
+	</outline>
+	<lib>
+		<dict>
+			<key>public.markColor</key>
+			<string>1,0.0234375,0,0.35</string>
+			<key>public.postscriptName</key>
+			<string>guilsinglleft</string>
+		</dict>
+	</lib>
+</glyph>

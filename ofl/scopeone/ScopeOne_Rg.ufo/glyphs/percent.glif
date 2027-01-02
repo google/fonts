@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="percent" format="2">
+	<unicode hex="0025"/>
+	<advance width="788"/>
+	<outline>
+		<component base="fraction" xOffset="337"/>
+		<component base="zeroinferior" xOffset="440" yOffset="100"/>
+		<component base="zeroinferior" yOffset="401"/>
+	</outline>
+	<lib>
+		<dict>
+			<key>public.markColor</key>
+			<string>1,0.0234375,0,0.35</string>
+			<key>public.postscriptName</key>
+			<string>percent</string>
+		</dict>
+	</lib>
+</glyph>

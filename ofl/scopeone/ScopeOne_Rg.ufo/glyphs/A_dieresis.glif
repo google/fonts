@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="Adieresis" format="2">
+	<unicode hex="00C4"/>
+	<advance width="672"/>
+	<outline>
+		<component base="A"/>
+		<component base="dieresiscomb.cap" xOffset="336"/>
+	</outline>
+	<lib>
+		<dict>
+			<key>public.markColor</key>
+			<string>1,0.0234375,0,0.35</string>
+			<key>public.postscriptName</key>
+			<string>Adieresis</string>
+		</dict>
+	</lib>
+</glyph>

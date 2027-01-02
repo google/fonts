@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="nine" format="2">
+	<unicode hex="0039"/>
+	<advance width="517"/>
+	<outline>
+		<contour>
+			<point x="121" y="30" type="curve"/>
+			<point x="124" y="14"/>
+			<point x="133" y="-3"/>
+			<point x="142" y="-10" type="curve"/>
+			<point x="341" y="65"/>
+			<point x="467" y="225"/>
+			<point x="467" y="404" type="curve" smooth="yes"/>
+			<point x="467" y="557"/>
+			<point x="384" y="655"/>
+			<point x="253" y="655" type="curve" smooth="yes"/>
+			<point x="132" y="655"/>
+			<point x="45" y="568"/>
+			<point x="45" y="446" type="curve" smooth="yes"/>
+			<point x="45" y="328"/>
+			<point x="133" y="235"/>
+			<point x="245" y="235" type="curve" smooth="yes"/>
+			<point x="326" y="235"/>
+			<point x="392" y="281"/>
+			<point x="423" y="356" type="curve"/>
+			<point x="392" y="215"/>
+			<point x="287" y="100"/>
+		</contour>
+		<contour>
+			<point x="254" y="282" type="curve" smooth="yes"/>
+			<point x="165" y="282"/>
+			<point x="103" y="349"/>
+			<point x="103" y="445" type="curve" smooth="yes"/>
+			<point x="103" y="542"/>
+			<point x="164" y="608"/>
+			<point x="253" y="608" type="curve" smooth="yes"/>
+			<point x="343" y="608"/>
+			<point x="407" y="541"/>
+			<point x="407" y="445" type="curve" smooth="yes"/>
+			<point x="407" y="350"/>
+			<point x="344" y="282"/>
+		</contour>
+	</outline>
+	<lib>
+		<dict>
+			<key>public.markColor</key>
+			<string>1,0.0234375,0,0.35</string>
+			<key>public.postscriptName</key>
+			<string>nine</string>
+		</dict>
+	</lib>
+</glyph>

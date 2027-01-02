@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="cedillacomb" format="2">
+	<unicode hex="0327"/>
+	<outline>
+		<contour>
+			<point x="-56" y="-75" type="line"/>
+			<point x="-54" y="-87"/>
+			<point x="-52" y="-92"/>
+			<point x="-46" y="-102" type="curve"/>
+			<point x="-5" y="-102"/>
+			<point x="19" y="-119"/>
+			<point x="19" y="-148" type="curve" smooth="yes"/>
+			<point x="19" y="-175"/>
+			<point x="-2" y="-190"/>
+			<point x="-40" y="-190" type="curve" smooth="yes"/>
+			<point x="-57" y="-190"/>
+			<point x="-72" y="-187"/>
+			<point x="-88" y="-180" type="curve"/>
+			<point x="-95" y="-192"/>
+			<point x="-97" y="-200"/>
+			<point x="-97" y="-213" type="curve"/>
+			<point x="-76" y="-224"/>
+			<point x="-57" y="-228"/>
+			<point x="-33" y="-228" type="curve" smooth="yes"/>
+			<point x="30" y="-228"/>
+			<point x="71" y="-195"/>
+			<point x="71" y="-145" type="curve" smooth="yes"/>
+			<point x="71" y="-102"/>
+			<point x="43" y="-73"/>
+			<point x="-4" y="-66" type="curve"/>
+			<point x="19" y="10" type="line"/>
+			<point x="-18" y="10" type="line"/>
+		</contour>
+	</outline>
+	<anchor name="_bottom.LC" x="0" y="-20"/>
+	<lib>
+		<dict>
+			<key>public.markColor</key>
+			<string>1,0.0234375,0,0.35</string>
+			<key>public.postscriptName</key>
+			<string>uni0327</string>
+		</dict>
+	</lib>
+</glyph>

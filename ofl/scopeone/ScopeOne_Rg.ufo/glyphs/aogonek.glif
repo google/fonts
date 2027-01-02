@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="aogonek" format="2">
+	<unicode hex="0105"/>
+	<advance width="523"/>
+	<outline>
+		<component base="a"/>
+		<component base="ogonekcomb" xOffset="478"/>
+	</outline>
+	<lib>
+		<dict>
+			<key>public.markColor</key>
+			<string>1,0.0234375,0,0.35</string>
+			<key>public.postscriptName</key>
+			<string>aogonek</string>
+		</dict>
+	</lib>
+</glyph>

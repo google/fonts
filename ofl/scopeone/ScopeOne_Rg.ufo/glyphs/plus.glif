@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="plus" format="2">
+	<unicode hex="002B"/>
+	<advance width="560"/>
+	<outline>
+		<contour>
+			<point x="492" y="299" type="line"/>
+			<point x="496" y="312"/>
+			<point x="497" y="317"/>
+			<point x="497" y="324" type="curve" smooth="yes"/>
+			<point x="497" y="330"/>
+			<point x="496" y="337"/>
+			<point x="494" y="345" type="curve"/>
+			<point x="305" y="345" type="line"/>
+			<point x="305" y="536" type="line"/>
+			<point x="294" y="538"/>
+			<point x="287" y="539"/>
+			<point x="281" y="539" type="curve" smooth="yes"/>
+			<point x="274" y="539"/>
+			<point x="267" y="538"/>
+			<point x="255" y="534" type="curve"/>
+			<point x="255" y="345" type="line"/>
+			<point x="68" y="345" type="line"/>
+			<point x="64" y="332"/>
+			<point x="63" y="327"/>
+			<point x="63" y="320" type="curve" smooth="yes"/>
+			<point x="63" y="314"/>
+			<point x="64" y="307"/>
+			<point x="66" y="299" type="curve"/>
+			<point x="255" y="299" type="line"/>
+			<point x="255" y="108" type="line"/>
+			<point x="266" y="106"/>
+			<point x="273" y="105"/>
+			<point x="279" y="105" type="curve" smooth="yes"/>
+			<point x="286" y="105"/>
+			<point x="293" y="106"/>
+			<point x="305" y="110" type="curve"/>
+			<point x="305" y="299" type="line"/>
+		</contour>
+	</outline>
+	<lib>
+		<dict>
+			<key>public.markColor</key>
+			<string>1,0.0234375,0,0.35</string>
+			<key>public.postscriptName</key>
+			<string>plus</string>
+		</dict>
+	</lib>
+</glyph>

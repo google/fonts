@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="guillemotright" format="2">
+	<unicode hex="00BB"/>
+	<advance width="554"/>
+	<outline>
+		<component base="guilsinglright"/>
+		<component base="guilsinglright" xOffset="215"/>
+	</outline>
+	<lib>
+		<dict>
+			<key>public.markColor</key>
+			<string>1,0.0234375,0,0.35</string>
+			<key>public.postscriptName</key>
+			<string>guillemotright</string>
+		</dict>
+	</lib>
+</glyph>

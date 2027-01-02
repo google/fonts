@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="greaterequal" format="2">
+	<unicode hex="2265"/>
+	<advance width="560"/>
+	<outline>
+		<component base="minus" yOffset="-298"/>
+		<component base="greater" xOffset="-10"/>
+	</outline>
+	<lib>
+		<dict>
+			<key>public.markColor</key>
+			<string>1,0.0234375,0,0.35</string>
+			<key>public.postscriptName</key>
+			<string>greaterequal</string>
+		</dict>
+	</lib>
+</glyph>

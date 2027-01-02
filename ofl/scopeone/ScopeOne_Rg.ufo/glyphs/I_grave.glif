@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="Igrave" format="2">
+	<unicode hex="00CC"/>
+	<advance width="306"/>
+	<outline>
+		<component base="I"/>
+		<component base="gravecomb.cap" xOffset="153"/>
+	</outline>
+	<lib>
+		<dict>
+			<key>public.markColor</key>
+			<string>1,0.0234375,0,0.35</string>
+			<key>public.postscriptName</key>
+			<string>Igrave</string>
+		</dict>
+	</lib>
+</glyph>

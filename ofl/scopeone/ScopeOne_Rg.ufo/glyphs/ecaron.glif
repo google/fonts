@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="ecaron" format="2">
+	<unicode hex="011B"/>
+	<advance width="498"/>
+	<outline>
+		<component base="e"/>
+		<component base="caroncomb" xOffset="260"/>
+	</outline>
+	<lib>
+		<dict>
+			<key>public.markColor</key>
+			<string>1,0.0234375,0,0.35</string>
+			<key>public.postscriptName</key>
+			<string>ecaron</string>
+		</dict>
+	</lib>
+</glyph>

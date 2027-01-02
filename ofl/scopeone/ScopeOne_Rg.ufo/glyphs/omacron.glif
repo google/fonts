@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="omacron" format="2">
+	<unicode hex="014D"/>
+	<advance width="548"/>
+	<outline>
+		<component base="o"/>
+		<component base="macroncomb" xOffset="274"/>
+	</outline>
+	<lib>
+		<dict>
+			<key>public.markColor</key>
+			<string>1,0.0234375,0,0.35</string>
+			<key>public.postscriptName</key>
+			<string>omacron</string>
+		</dict>
+	</lib>
+</glyph>

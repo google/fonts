@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="Cdotaccent" format="2">
+	<unicode hex="010A"/>
+	<advance width="593"/>
+	<outline>
+		<component base="C"/>
+		<component base="dotaccentcomb.cap" xOffset="330"/>
+	</outline>
+	<lib>
+		<dict>
+			<key>public.markColor</key>
+			<string>1,0.0234375,0,0.35</string>
+			<key>public.postscriptName</key>
+			<string>Cdotaccent</string>
+		</dict>
+	</lib>
+</glyph>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="ijacute" format="2">
+	<advance width="523"/>
+	<outline>
+		<component base="dotlessi"/>
+		<component base="dotlessj" xOffset="284"/>
+		<component base="acutecomb" xOffset="127"/>
+		<component base="acutecomb" xOffset="396"/>
+	</outline>
+	<lib>
+		<dict>
+			<key>public.markColor</key>
+			<string>1,0.0234375,0,0.35</string>
+			<key>public.postscriptName</key>
+			<string>ij_acutecomb</string>
+		</dict>
+	</lib>
+</glyph>

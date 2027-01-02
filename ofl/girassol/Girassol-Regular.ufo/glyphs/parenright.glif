@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="parenright" format="2">
+  <advance width="276"/>
+  <unicode hex="0029"/>
+  <outline>
+    <contour>
+      <point x="178" y="45" type="line" smooth="yes"/>
+      <point x="178" y="-98"/>
+      <point x="149" y="-144"/>
+      <point x="24" y="-200" type="curve"/>
+      <point x="24" y="-250" type="line"/>
+      <point x="221" y="-201"/>
+      <point x="276" y="-122"/>
+      <point x="276" y="114" type="curve" smooth="yes"/>
+      <point x="276" y="436" type="line" smooth="yes"/>
+      <point x="276" y="671"/>
+      <point x="221" y="750"/>
+      <point x="24" y="800" type="curve"/>
+      <point x="24" y="750" type="line"/>
+      <point x="149" y="702"/>
+      <point x="178" y="657"/>
+      <point x="178" y="516" type="curve" smooth="yes"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.markColor</key>
+      <string>0.2645,0.8606,0.3738,1</string>
+    </dict>
+  </lib>
+</glyph>

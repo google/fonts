@@ -1,0 +1,45 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="questiondown" format="2">
+  <advance width="579"/>
+  <unicode hex="00BF"/>
+  <outline>
+    <contour>
+      <point x="371" y="351" type="curve"/>
+      <point x="315" y="351" type="line"/>
+      <point x="315" y="140"/>
+      <point x="112" y="165"/>
+      <point x="112" y="-26" type="curve"/>
+      <point x="112" y="-136"/>
+      <point x="204" y="-214"/>
+      <point x="332" y="-214" type="curve"/>
+      <point x="444" y="-214"/>
+      <point x="525" y="-148"/>
+      <point x="525" y="-58" type="curve"/>
+      <point x="525" y="-9"/>
+      <point x="490" y="30"/>
+      <point x="445" y="31" type="curve" smooth="yes"/>
+      <point x="403" y="32"/>
+      <point x="367" y="-2"/>
+      <point x="367" y="-42" type="curve"/>
+      <point x="367" y="-83"/>
+      <point x="404" y="-115"/>
+      <point x="461" y="-122" type="curve"/>
+      <point x="447" y="-88" type="line"/>
+      <point x="428" y="-139"/>
+      <point x="392" y="-164"/>
+      <point x="341" y="-164" type="curve"/>
+      <point x="272" y="-164"/>
+      <point x="224" y="-108"/>
+      <point x="224" y="-28" type="curve"/>
+      <point x="225" y="144"/>
+      <point x="371" y="77"/>
+    </contour>
+    <component base="period" xOffset="204" yOffset="418"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.markColor</key>
+      <string>0.2645,0.8606,0.3738,1</string>
+    </dict>
+  </lib>
+</glyph>

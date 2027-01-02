@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="guilsinglright" format="2">
+  <advance width="383"/>
+  <unicode hex="203A"/>
+  <outline>
+    <contour>
+      <point x="246" y="225" type="line"/>
+      <point x="311" y="272" type="line"/>
+      <point x="86" y="540" type="line"/>
+      <point x="-16" y="540" type="line"/>
+    </contour>
+    <contour>
+      <point x="239" y="319" type="line"/>
+      <point x="-16" y="0" type="line"/>
+      <point x="86" y="0" type="line"/>
+      <point x="311" y="272" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.markColor</key>
+      <string>0.2645,0.8606,0.3738,1</string>
+    </dict>
+  </lib>
+</glyph>

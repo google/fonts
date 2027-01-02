@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="bn_nukta" format="1">
+  <advance width="0"/>
+  <unicode hex="09BC"/>
+  <outline>
+    <contour>
+      <point x="62" y="-12"/>
+      <point x="34" y="20"/>
+      <point x="-3" y="20" type="curve" smooth="yes"/>
+      <point x="-36" y="20"/>
+      <point x="-62" y="-5"/>
+      <point x="-62" y="-38" type="curve" smooth="yes"/>
+      <point x="-62" y="-75"/>
+      <point x="-35" y="-107"/>
+      <point x="4" y="-107" type="curve" smooth="yes"/>
+      <point x="37" y="-107"/>
+      <point x="62" y="-82"/>
+      <point x="62" y="-49" type="curve" smooth="yes"/>
+    </contour>
+    <contour>
+      <point x="0" y="-28" type="move" name="_nukt"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ColorIndex</key>
+      <integer>0</integer>
+      <key>com.typemytype.robofont.mark</key>
+      <array>
+        <real>1.0</real>
+        <real>0.3205</real>
+        <real>0.3073</real>
+        <real>1.0</real>
+      </array>
+      <key>public.markColor</key>
+      <string>0.85,0.26,0.06,1</string>
+    </dict>
+  </lib>
+</glyph>

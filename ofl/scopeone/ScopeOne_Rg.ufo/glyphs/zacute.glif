@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="zacute" format="2">
+	<unicode hex="017A"/>
+	<advance width="480"/>
+	<outline>
+		<component base="z"/>
+		<component base="acutecomb" xOffset="240"/>
+	</outline>
+	<lib>
+		<dict>
+			<key>public.markColor</key>
+			<string>1,0.0234375,0,0.35</string>
+			<key>public.postscriptName</key>
+			<string>zacute</string>
+		</dict>
+	</lib>
+</glyph>

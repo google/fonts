@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Euro" format="2">
+  <advance width="540"/>
+  <unicode hex="20AC"/>
+  <outline>
+    <contour>
+      <point x="340" y="437" type="line"/>
+      <point x="63" y="437" type="line"/>
+      <point x="63" y="398" type="line"/>
+      <point x="340" y="398" type="line" smooth="yes"/>
+    </contour>
+    <contour>
+      <point x="310" y="358" type="line"/>
+      <point x="63" y="358" type="line"/>
+      <point x="63" y="319" type="line"/>
+      <point x="310" y="319" type="line" smooth="yes"/>
+    </contour>
+    <component base="c" xOffset="87" yOffset="105"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.markColor</key>
+      <string>0.2645,0.8606,0.3738,1</string>
+    </dict>
+  </lib>
+</glyph>

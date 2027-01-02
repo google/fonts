@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="bn_currency1" format="1">
+  <advance width="567"/>
+  <unicode hex="09F4"/>
+  <outline>
+    <contour>
+      <point x="141" y="-40" type="line"/>
+      <point x="343" y="121"/>
+      <point x="482" y="324"/>
+      <point x="558" y="566" type="curve"/>
+      <point x="532" y="577"/>
+      <point x="503" y="585"/>
+      <point x="475" y="591" type="curve"/>
+      <point x="372" y="341"/>
+      <point x="229" y="173"/>
+      <point x="54" y="87" type="curve"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ColorIndex</key>
+      <integer>0</integer>
+      <key>public.markColor</key>
+      <string>0.85,0.26,0.06,1</string>
+    </dict>
+  </lib>
+</glyph>

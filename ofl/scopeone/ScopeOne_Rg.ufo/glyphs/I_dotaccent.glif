@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="Idotaccent" format="2">
+	<unicode hex="0130"/>
+	<advance width="306"/>
+	<outline>
+		<component base="I"/>
+		<component base="dotaccentcomb.cap" xOffset="153"/>
+	</outline>
+	<lib>
+		<dict>
+			<key>public.markColor</key>
+			<string>1,0.0234375,0,0.35</string>
+			<key>public.postscriptName</key>
+			<string>Idotaccent</string>
+		</dict>
+	</lib>
+</glyph>

@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="semicolon" format="1">
+  <advance width="220"/>
+  <unicode hex="003B"/>
+  <outline>
+    <contour>
+      <point x="195" y="27" type="qcurve" name="hr02"/>
+      <point x="195" y="-58"/>
+      <point x="116" y="-137"/>
+      <point x="32" y="-137" type="qcurve"/>
+      <point x="32" y="-68" type="line"/>
+      <point x="54" y="-68"/>
+      <point x="76" y="-58"/>
+      <point x="82" y="-50" type="qcurve"/>
+      <point x="86" y="-45"/>
+      <point x="89" y="-27"/>
+      <point x="89" y="-20" type="qcurve"/>
+      <point x="90" y="-15"/>
+      <point x="90" y="0" type="qcurve"/>
+      <point x="32" y="0" type="line"/>
+      <point x="32" y="112" type="line"/>
+      <point x="188" y="112" type="line"/>
+      <point x="191" y="88"/>
+      <point x="195" y="46"/>
+    </contour>
+    <contour>
+      <point x="201" y="258" type="qcurve"/>
+      <point x="201" y="224"/>
+      <point x="176" y="202" type="qcurve"/>
+      <point x="150" y="181"/>
+      <point x="113" y="181" type="qcurve"/>
+      <point x="77" y="181"/>
+      <point x="53" y="202" type="qcurve" name="hr01"/>
+      <point x="29" y="223"/>
+      <point x="29" y="258" type="qcurve"/>
+      <point x="29" y="292"/>
+      <point x="52" y="312" type="qcurve"/>
+      <point x="75" y="332"/>
+      <point x="113" y="332" type="qcurve"/>
+      <point x="153" y="332"/>
+      <point x="177" y="312" type="qcurve"/>
+      <point x="201" y="292"/>
+    </contour>
+  </outline>
+  <lib>
+  <dict>
+  <key>com.adobe.type.autohint</key>
+  <data>
+  <hintSetList>
+    <hintset pointTag="hr01">
+      <hstem pos="21" width="-21" />
+      <hstem pos="181" width="151" />
+      <vstem pos="32" width="163" />
+    </hintset>
+    <hintset pointTag="hr02">
+      <hstem pos="-137" width="249" />
+      <hstem pos="181" width="151" />
+      <vstem pos="32" width="163" />
+    </hintset>
+  </hintSetList>
+  </data>
+  </dict>
+  </lib>
+</glyph>

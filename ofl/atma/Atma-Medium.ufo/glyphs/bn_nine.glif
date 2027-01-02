@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="bn_nine" format="1">
+  <advance width="550"/>
+  <unicode hex="09EF"/>
+  <outline>
+    <contour>
+      <point x="123" y="575"/>
+      <point x="96" y="554"/>
+      <point x="72" y="529" type="curve"/>
+      <point x="102" y="456"/>
+      <point x="163" y="444"/>
+      <point x="262" y="423" type="curve" smooth="yes"/>
+      <point x="374" y="399"/>
+      <point x="430" y="392"/>
+      <point x="430" y="308" type="curve" smooth="yes"/>
+      <point x="430" y="236"/>
+      <point x="394" y="119"/>
+      <point x="349" y="53" type="curve"/>
+      <point x="337" y="-9" type="line"/>
+      <point x="360" y="-19"/>
+      <point x="386" y="-24"/>
+      <point x="414" y="-24" type="curve"/>
+      <point x="460" y="77"/>
+      <point x="492" y="200"/>
+      <point x="492" y="295" type="curve" smooth="yes"/>
+      <point x="492" y="418"/>
+      <point x="438" y="471"/>
+      <point x="314" y="494" type="curve" smooth="yes"/>
+      <point x="194" y="518"/>
+      <point x="169" y="525"/>
+      <point x="153" y="592" type="curve"/>
+    </contour>
+    <contour>
+      <point x="218" y="-23"/>
+      <point x="253" y="0"/>
+      <point x="272" y="33" type="curve"/>
+      <point x="270" y="62"/>
+      <point x="255" y="102"/>
+      <point x="240" y="129" type="curve"/>
+      <point x="224" y="92"/>
+      <point x="202" y="66"/>
+      <point x="173" y="66" type="curve" smooth="yes"/>
+      <point x="144" y="66"/>
+      <point x="117" y="90"/>
+      <point x="117" y="139" type="curve" smooth="yes"/>
+      <point x="117" y="195"/>
+      <point x="151" y="231"/>
+      <point x="201" y="231" type="curve" smooth="yes"/>
+      <point x="277" y="231"/>
+      <point x="340" y="151"/>
+      <point x="337" y="-9" type="curve"/>
+      <point x="387" y="48" type="line"/>
+      <point x="390" y="220"/>
+      <point x="312" y="326"/>
+      <point x="202" y="326" type="curve" smooth="yes"/>
+      <point x="114" y="326"/>
+      <point x="55" y="253"/>
+      <point x="55" y="152" type="curve" smooth="yes"/>
+      <point x="55" y="51"/>
+      <point x="113" y="-23"/>
+      <point x="180" y="-23" type="curve" smooth="yes"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ColorIndex</key>
+      <integer>0</integer>
+      <key>public.markColor</key>
+      <string>0.85,0.26,0.06,1</string>
+    </dict>
+  </lib>
+</glyph>

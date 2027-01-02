@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="Ohungarumlaut" format="2">
+	<unicode hex="0150"/>
+	<advance width="694"/>
+	<outline>
+		<component base="O"/>
+		<component base="hungarumlautcomb.cap" xOffset="347"/>
+	</outline>
+	<lib>
+		<dict>
+			<key>public.markColor</key>
+			<string>1,0.0234375,0,0.35</string>
+			<key>public.postscriptName</key>
+			<string>Ohungarumlaut</string>
+		</dict>
+	</lib>
+</glyph>

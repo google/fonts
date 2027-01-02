@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Iogonek" format="2">
+  <advance width="255"/>
+  <unicode hex="012E"/>
+  <outline>
+    <contour>
+      <point x="97.5" y="-188" type="curve"/>
+      <point x="131.167" y="-188"/>
+      <point x="159.5" y="-162.833"/>
+      <point x="173.333" y="-134" type="curve"/>
+      <point x="160.5" y="-125.167" type="line"/>
+      <point x="146.167" y="-150.5"/>
+      <point x="125.167" y="-170.333"/>
+      <point x="99.167" y="-170.333" type="curve"/>
+      <point x="71.333" y="-170.333"/>
+      <point x="44.5" y="-147"/>
+      <point x="44.5" y="-110.167" type="curve"/>
+      <point x="44.5" y="-71"/>
+      <point x="77.167" y="-33.667"/>
+      <point x="136.5" y="0" type="curve"/>
+      <point x="132.5" y="6" type="line"/>
+      <point x="123.5" y="11.5" type="line"/>
+      <point x="71.333" y="-15.333"/>
+      <point x="25.167" y="-60.333"/>
+      <point x="25.167" y="-111.167" type="curve"/>
+      <point x="25.167" y="-157.5"/>
+      <point x="59.5" y="-188"/>
+    </contour>
+    <component base="I"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.componentsAlignment</key>
+      <array>
+        <integer>-1</integer>
+      </array>
+    </dict>
+  </lib>
+</glyph>

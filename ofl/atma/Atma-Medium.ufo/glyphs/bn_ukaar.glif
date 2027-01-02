@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="bn_ukaar" format="1">
+  <advance width="0"/>
+  <unicode hex="09C1"/>
+  <outline>
+    <contour>
+      <point x="3" y="-286"/>
+      <point x="51" y="-175"/>
+      <point x="51" y="-112" type="curve" smooth="yes"/>
+      <point x="51" y="-65"/>
+      <point x="37" y="-26"/>
+      <point x="25" y="-1" type="curve"/>
+      <point x="-36" y="-7" type="line"/>
+      <point x="-24" y="-33"/>
+      <point x="-16" y="-67"/>
+      <point x="-16" y="-100" type="curve" smooth="yes"/>
+      <point x="-16" y="-146"/>
+      <point x="-50" y="-218"/>
+      <point x="-115" y="-218" type="curve" smooth="yes"/>
+      <point x="-146" y="-218"/>
+      <point x="-167" y="-201"/>
+      <point x="-167" y="-175" type="curve" smooth="yes"/>
+      <point x="-167" y="-147"/>
+      <point x="-146" y="-131"/>
+      <point x="-115" y="-131" type="curve" smooth="yes"/>
+      <point x="-73" y="-131"/>
+      <point x="-38" y="-162"/>
+      <point x="-13" y="-195" type="curve"/>
+      <point x="15" y="-136" type="line"/>
+      <point x="-19" y="-95"/>
+      <point x="-61" y="-61"/>
+      <point x="-115" y="-61" type="curve" smooth="yes"/>
+      <point x="-174" y="-61"/>
+      <point x="-223" y="-105"/>
+      <point x="-223" y="-174" type="curve" smooth="yes"/>
+      <point x="-223" y="-245"/>
+      <point x="-175" y="-286"/>
+      <point x="-106" y="-286" type="curve" smooth="yes"/>
+    </contour>
+    <contour>
+      <point x="168" y="-288"/>
+      <point x="182" y="-268"/>
+      <point x="191" y="-248" type="curve"/>
+      <point x="16" y="-125" type="line"/>
+      <point x="-1" y="-189" type="line"/>
+      <point x="150" y="-305" type="line"/>
+    </contour>
+    <contour>
+      <point x="0" y="-20" type="move" name="_blwm"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ColorIndex</key>
+      <integer>0</integer>
+      <key>com.typemytype.robofont.mark</key>
+      <array>
+        <real>1.0</real>
+        <real>0.3205</real>
+        <real>0.3073</real>
+        <real>1.0</real>
+      </array>
+      <key>public.markColor</key>
+      <string>0.85,0.26,0.06,1</string>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,42 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="registered" format="2">
+  <advance width="837"/>
+  <unicode hex="00AE"/>
+  <outline>
+    <contour>
+      <point x="72" y="366" type="curve"/>
+      <point x="72" y="127"/>
+      <point x="202" y="-5"/>
+      <point x="428" y="-5" type="curve"/>
+      <point x="643" y="-5"/>
+      <point x="765" y="127"/>
+      <point x="765" y="366" type="curve"/>
+      <point x="765" y="612"/>
+      <point x="636" y="750"/>
+      <point x="428" y="750" type="curve"/>
+      <point x="202" y="750"/>
+      <point x="72" y="618"/>
+    </contour>
+    <contour>
+      <point x="136" y="366" type="curve"/>
+      <point x="136" y="578"/>
+      <point x="238" y="693"/>
+      <point x="428" y="693" type="curve"/>
+      <point x="604" y="693"/>
+      <point x="705" y="573"/>
+      <point x="705" y="366" type="curve"/>
+      <point x="705" y="164"/>
+      <point x="610" y="49"/>
+      <point x="428" y="49" type="curve"/>
+      <point x="238" y="49"/>
+      <point x="136" y="164"/>
+    </contour>
+    <component base="r" xScale="0.8735000409016941" yScale="0.873500040901694" xOffset="204" yOffset="134"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.markColor</key>
+      <string>0.2645,0.8606,0.3738,1</string>
+    </dict>
+  </lib>
+</glyph>

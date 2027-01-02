@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="bullet" format="1">
+  <advance width="285"/>
+  <unicode hex="2022"/>
+  <outline>
+    <contour>
+      <point x="263" y="164" type="qcurve" name="hr00"/>
+      <point x="263" y="104"/>
+      <point x="225" y="73" type="qcurve"/>
+      <point x="189" y="43"/>
+      <point x="142" y="43" type="qcurve"/>
+      <point x="94" y="43"/>
+      <point x="59" y="73" type="qcurve"/>
+      <point x="23" y="104"/>
+      <point x="23" y="164" type="qcurve"/>
+      <point x="23" y="164"/>
+      <point x="23" y="168" type="qcurve"/>
+      <point x="23" y="223"/>
+      <point x="59" y="252" type="qcurve"/>
+      <point x="93" y="280"/>
+      <point x="141" y="280" type="qcurve"/>
+      <point x="190" y="280"/>
+      <point x="225" y="251" type="qcurve"/>
+      <point x="263" y="221"/>
+    </contour>
+  </outline>
+  <lib>
+  <dict>
+  <key>com.adobe.type.autohint</key>
+  <data>
+  <hintSetList>
+    <hintset pointTag="hr00">
+      <hstem pos="43" width="237" />
+      <vstem pos="23" width="240" />
+    </hintset>
+  </hintSetList>
+  </data>
+  </dict>
+  </lib>
+</glyph>

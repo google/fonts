@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="wdieresis" format="2">
+	<unicode hex="1E85"/>
+	<advance width="830"/>
+	<outline>
+		<component base="w"/>
+		<component base="dieresiscomb" xOffset="415"/>
+	</outline>
+	<lib>
+		<dict>
+			<key>public.markColor</key>
+			<string>1,0.0234375,0,0.35</string>
+			<key>public.postscriptName</key>
+			<string>wdieresis</string>
+		</dict>
+	</lib>
+</glyph>

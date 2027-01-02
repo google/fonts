@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="quotesingle" format="2">
+	<unicode hex="0027"/>
+	<advance width="156"/>
+	<outline>
+		<contour>
+			<point x="59" y="447" type="line"/>
+			<point x="63" y="446"/>
+			<point x="72" y="445"/>
+			<point x="78" y="445" type="curve" smooth="yes"/>
+			<point x="84" y="445"/>
+			<point x="93" y="446"/>
+			<point x="97" y="447" type="curve"/>
+			<point x="106" y="580" type="line"/>
+			<point x="106" y="653" type="line"/>
+			<point x="97" y="654"/>
+			<point x="83" y="655"/>
+			<point x="78" y="655" type="curve" smooth="yes"/>
+			<point x="73" y="655"/>
+			<point x="59" y="654"/>
+			<point x="50" y="653" type="curve"/>
+			<point x="50" y="580" type="line"/>
+		</contour>
+	</outline>
+	<lib>
+		<dict>
+			<key>public.markColor</key>
+			<string>1,0.0234375,0,0.35</string>
+			<key>public.postscriptName</key>
+			<string>quotesingle</string>
+		</dict>
+	</lib>
+</glyph>

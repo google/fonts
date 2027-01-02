@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="zcaron" format="2">
+	<unicode hex="017E"/>
+	<advance width="480"/>
+	<outline>
+		<component base="z"/>
+		<component base="caroncomb" xOffset="240"/>
+	</outline>
+	<lib>
+		<dict>
+			<key>public.markColor</key>
+			<string>1,0.0234375,0,0.35</string>
+			<key>public.postscriptName</key>
+			<string>zcaron</string>
+		</dict>
+	</lib>
+</glyph>

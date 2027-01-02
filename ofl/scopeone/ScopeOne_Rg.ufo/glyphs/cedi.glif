@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="cedi" format="2">
+	<unicode hex="20B5"/>
+	<advance width="560"/>
+	<outline>
+		<contour>
+			<point x="301" y="-140" type="line"/>
+			<point x="307" y="-141"/>
+			<point x="317" y="-142"/>
+			<point x="327" y="-142" type="curve" smooth="yes"/>
+			<point x="337" y="-142"/>
+			<point x="347" y="-141"/>
+			<point x="353" y="-140" type="curve"/>
+			<point x="348" y="-10" type="line"/>
+			<point x="409" y="-8"/>
+			<point x="469" y="6"/>
+			<point x="518" y="32" type="curve"/>
+			<point x="517" y="47"/>
+			<point x="511" y="62"/>
+			<point x="502" y="74" type="curve"/>
+			<point x="454" y="54"/>
+			<point x="395" y="41"/>
+			<point x="347" y="41" type="curve" smooth="yes"/>
+			<point x="203" y="41"/>
+			<point x="116" y="147"/>
+			<point x="116" y="323" type="curve" smooth="yes"/>
+			<point x="116" y="492"/>
+			<point x="205" y="608"/>
+			<point x="335" y="608" type="curve" smooth="yes"/>
+			<point x="378" y="608"/>
+			<point x="412" y="602"/>
+			<point x="448" y="588" type="curve"/>
+			<point x="476" y="466" type="line"/>
+			<point x="481" y="462"/>
+			<point x="489" y="459"/>
+			<point x="496" y="459" type="curve" smooth="yes"/>
+			<point x="500" y="459"/>
+			<point x="509" y="461"/>
+			<point x="512" y="463" type="curve"/>
+			<point x="510" y="593" type="line"/>
+			<point x="506" y="602"/>
+			<point x="499" y="614"/>
+			<point x="491" y="623" type="curve"/>
+			<point x="444" y="644"/>
+			<point x="391" y="653"/>
+			<point x="348" y="655" type="curve"/>
+			<point x="353" y="785" type="line"/>
+			<point x="347" y="786"/>
+			<point x="337" y="787"/>
+			<point x="327" y="787" type="curve" smooth="yes"/>
+			<point x="317" y="787"/>
+			<point x="307" y="786"/>
+			<point x="301" y="785" type="curve"/>
+			<point x="305" y="654" type="line"/>
+			<point x="160" y="640"/>
+			<point x="57" y="505"/>
+			<point x="57" y="323" type="curve" smooth="yes"/>
+			<point x="57" y="132"/>
+			<point x="152" y="6"/>
+			<point x="306" y="-8" type="curve"/>
+		</contour>
+	</outline>
+	<lib>
+		<dict>
+			<key>public.markColor</key>
+			<string>1,0.0234375,0,0.35</string>
+			<key>public.postscriptName</key>
+			<string>uni20B5</string>
+		</dict>
+	</lib>
+</glyph>

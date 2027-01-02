@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="bn_uukaar" format="1">
+  <advance width="0"/>
+  <unicode hex="09C2"/>
+  <outline>
+    <contour>
+      <point x="193" y="-294"/>
+      <point x="212" y="-268"/>
+      <point x="223" y="-244" type="curve"/>
+      <point x="46" y="-119" type="line"/>
+      <point x="0" y="-162"/>
+      <point x="-38" y="-187"/>
+      <point x="-71" y="-187" type="curve" smooth="yes"/>
+      <point x="-87" y="-187"/>
+      <point x="-101" y="-178"/>
+      <point x="-101" y="-158" type="curve" smooth="yes"/>
+      <point x="-101" y="-117"/>
+      <point x="-50" y="-63"/>
+      <point x="28" y="-36" type="curve" smooth="yes"/>
+      <point x="45" y="-31" type="line"/>
+      <point x="29" y="24" type="line"/>
+      <point x="-42" y="22" type="line"/>
+      <point x="-144" y="-29"/>
+      <point x="-178" y="-92"/>
+      <point x="-178" y="-154" type="curve" smooth="yes"/>
+      <point x="-178" y="-227"/>
+      <point x="-124" y="-284"/>
+      <point x="-47" y="-284" type="curve" smooth="yes"/>
+      <point x="2" y="-284"/>
+      <point x="50" y="-261"/>
+      <point x="88" y="-213" type="curve"/>
+      <point x="48" y="-222" type="line"/>
+      <point x="171" y="-315" type="line"/>
+    </contour>
+    <contour>
+      <point x="0" y="-20" type="move" name="_blwm"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ColorIndex</key>
+      <integer>0</integer>
+      <key>com.typemytype.robofont.mark</key>
+      <array>
+        <real>1.0</real>
+        <real>0.3205</real>
+        <real>0.3073</real>
+        <real>1.0</real>
+      </array>
+      <key>public.markColor</key>
+      <string>0.85,0.26,0.06,1</string>
+    </dict>
+  </lib>
+</glyph>

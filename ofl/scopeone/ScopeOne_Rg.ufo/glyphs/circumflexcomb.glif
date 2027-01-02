@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="circumflexcomb" format="2">
+	<unicode hex="0302"/>
+	<outline>
+		<contour>
+			<point x="115" y="556" type="line"/>
+			<point x="128" y="566"/>
+			<point x="135" y="574"/>
+			<point x="140" y="583" type="curve"/>
+			<point x="22" y="714" type="line"/>
+			<point x="16" y="715"/>
+			<point x="8" y="716"/>
+			<point x="1" y="716" type="curve" smooth="yes"/>
+			<point x="-6" y="716"/>
+			<point x="-14" y="715"/>
+			<point x="-20" y="714" type="curve"/>
+			<point x="-140" y="581" type="line"/>
+			<point x="-135" y="572"/>
+			<point x="-130" y="566"/>
+			<point x="-117" y="556" type="curve"/>
+			<point x="0" y="660" type="line"/>
+		</contour>
+	</outline>
+	<anchor name="_top.LC" x="0" y="530"/>
+	<lib>
+		<dict>
+			<key>public.markColor</key>
+			<string>1,0.0234375,0,0.35</string>
+			<key>public.postscriptName</key>
+			<string>uni0302</string>
+		</dict>
+	</lib>
+</glyph>

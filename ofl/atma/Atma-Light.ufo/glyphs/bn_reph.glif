@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="bn_reph" format="1">
+  <advance width="0"/>
+  <outline>
+    <contour>
+      <point x="166" y="962"/>
+      <point x="153" y="967"/>
+      <point x="141" y="971" type="curve"/>
+      <point x="94" y="856"/>
+      <point x="-45" y="713"/>
+      <point x="-156" y="659" type="curve"/>
+      <point x="-146" y="641"/>
+      <point x="-137" y="626"/>
+      <point x="-123" y="616" type="curve"/>
+      <point x="-22" y="679"/>
+      <point x="129" y="839"/>
+      <point x="171" y="954" type="curve"/>
+    </contour>
+    <contour>
+      <point x="0" y="678" type="move" name="_reph"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.typemytype.robofont.mark</key>
+      <array>
+        <real>0.46</real>
+        <real>0.5075</real>
+        <real>1.0</real>
+        <real>1.0</real>
+      </array>
+    </dict>
+  </lib>
+</glyph>

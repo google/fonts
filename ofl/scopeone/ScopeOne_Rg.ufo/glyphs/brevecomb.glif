@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="brevecomb" format="2">
+	<unicode hex="0306"/>
+	<outline>
+		<contour>
+			<point x="141" y="662" type="curve"/>
+			<point x="136" y="672"/>
+			<point x="124" y="684"/>
+			<point x="111" y="692" type="curve"/>
+			<point x="69" y="646"/>
+			<point x="42" y="631"/>
+			<point x="0" y="631" type="curve" smooth="yes"/>
+			<point x="-42" y="631"/>
+			<point x="-69" y="646"/>
+			<point x="-111" y="692" type="curve"/>
+			<point x="-124" y="684"/>
+			<point x="-136" y="672"/>
+			<point x="-141" y="662" type="curve"/>
+			<point x="-102" y="610"/>
+			<point x="-57" y="585"/>
+			<point x="0" y="585" type="curve" smooth="yes"/>
+			<point x="57" y="585"/>
+			<point x="102" y="610"/>
+		</contour>
+	</outline>
+	<anchor name="_top.LC" x="0" y="530"/>
+	<lib>
+		<dict>
+			<key>public.markColor</key>
+			<string>1,0.0234375,0,0.35</string>
+			<key>public.postscriptName</key>
+			<string>uni0306</string>
+		</dict>
+	</lib>
+</glyph>

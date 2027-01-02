@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="M" format="1">
+  <advance width="734"/>
+  <unicode hex="004D"/>
+  <outline>
+    <contour>
+      <point x="165" y="100" type="qcurve"/>
+      <point x="165" y="100"/>
+      <point x="164" y="101" type="qcurve"/>
+      <point x="179" y="84"/>
+      <point x="203" y="81" type="qcurve"/>
+      <point x="203" y="81"/>
+      <point x="203" y="0" type="qcurve"/>
+      <point x="203" y="0"/>
+      <point x="31" y="0" type="qcurve"/>
+      <point x="31" y="0"/>
+      <point x="31" y="81" type="qcurve"/>
+      <point x="47" y="84"/>
+      <point x="68" y="100"/>
+      <point x="80" y="122"/>
+      <point x="84" y="150"/>
+      <point x="84" y="164" type="qcurve"/>
+      <point x="84" y="416" type="line" name="hr01"/>
+      <point x="30" y="416" type="line"/>
+      <point x="29" y="495" type="line"/>
+      <point x="267" y="495" type="line"/>
+      <point x="381" y="209" type="line" name="hr02"/>
+      <point x="481" y="495" type="line"/>
+      <point x="702" y="495" type="line"/>
+      <point x="702" y="416" type="line"/>
+      <point x="654" y="416" type="line"/>
+      <point x="654" y="80" type="line"/>
+      <point x="704" y="80" type="line"/>
+      <point x="704" y="0" type="line"/>
+      <point x="483" y="0" type="line"/>
+      <point x="483" y="80" type="line" name="hr03"/>
+      <point x="543" y="80" type="line"/>
+      <point x="543" y="412" type="line"/>
+      <point x="390" y="0" type="line"/>
+      <point x="316" y="0" type="line" name="hr04"/>
+      <point x="151" y="404" type="line"/>
+      <point x="151" y="137" type="line"/>
+      <point x="151" y="128"/>
+      <point x="159" y="107"/>
+    </contour>
+  </outline>
+  <lib>
+  <dict>
+  <key>com.adobe.type.autohint</key>
+  <data>
+  <hintSetList>
+    <hintset pointTag="hr01">
+      <hstem pos="0" width="80" />
+      <hstem pos="416" width="79" />
+      <vstem pos="29" width="174" />
+      <vstem pos="483" width="221" />
+    </hintset>
+    <hintset pointTag="hr02">
+      <hstem pos="0" width="80" />
+      <hstem pos="416" width="79" />
+      <vstem pos="29" width="174" />
+      <vstem pos="543" width="111" />
+    </hintset>
+    <hintset pointTag="hr03">
+      <hstem pos="0" width="80" />
+      <hstem pos="416" width="79" />
+      <vstem pos="84" width="67" />
+      <vstem pos="483" width="221" />
+    </hintset>
+    <hintset pointTag="hr04">
+      <hstem pos="0" width="80" />
+      <hstem pos="416" width="79" />
+      <vstem pos="29" width="174" />
+      <vstem pos="483" width="221" />
+    </hintset>
+  </hintSetList>
+  </data>
+  </dict>
+  </lib>
+</glyph>

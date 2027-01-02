@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="approxequal" format="2">
+	<unicode hex="2248"/>
+	<advance width="560"/>
+	<outline>
+		<component base="asciitilde" yOffset="-87"/>
+		<component base="asciitilde" yOffset="87"/>
+	</outline>
+	<lib>
+		<dict>
+			<key>public.markColor</key>
+			<string>1,0.0234375,0,0.35</string>
+			<key>public.postscriptName</key>
+			<string>approxequal</string>
+		</dict>
+	</lib>
+</glyph>

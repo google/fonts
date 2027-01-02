@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="ringcomb" format="2">
+	<unicode hex="030A"/>
+	<outline>
+		<contour>
+			<point x="0" y="607" type="curve" smooth="yes"/>
+			<point x="-35" y="607"/>
+			<point x="-57" y="629"/>
+			<point x="-57" y="664" type="curve" smooth="yes"/>
+			<point x="-57" y="699"/>
+			<point x="-35" y="721"/>
+			<point x="0" y="721" type="curve" smooth="yes"/>
+			<point x="35" y="721"/>
+			<point x="57" y="699"/>
+			<point x="57" y="664" type="curve" smooth="yes"/>
+			<point x="57" y="629"/>
+			<point x="35" y="607"/>
+		</contour>
+		<contour>
+			<point x="100" y="664" type="curve" smooth="yes"/>
+			<point x="100" y="721"/>
+			<point x="61" y="758"/>
+			<point x="0" y="758" type="curve" smooth="yes"/>
+			<point x="-61" y="758"/>
+			<point x="-100" y="721"/>
+			<point x="-100" y="664" type="curve" smooth="yes"/>
+			<point x="-100" y="607"/>
+			<point x="-61" y="570"/>
+			<point x="0" y="570" type="curve" smooth="yes"/>
+			<point x="61" y="570"/>
+			<point x="100" y="607"/>
+		</contour>
+	</outline>
+	<anchor name="_top.LC" x="0" y="530"/>
+	<lib>
+		<dict>
+			<key>public.markColor</key>
+			<string>1,0.0234375,0,0.35</string>
+			<key>public.postscriptName</key>
+			<string>uni030A</string>
+		</dict>
+	</lib>
+</glyph>

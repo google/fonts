@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="exclam" format="2">
+  <advance width="317"/>
+  <unicode hex="0021"/>
+  <outline>
+    <contour>
+      <point x="122" y="689" type="curve"/>
+      <point x="122" y="552"/>
+      <point x="134" y="294"/>
+      <point x="156" y="192" type="curve"/>
+      <point x="200" y="192" type="line"/>
+      <point x="221" y="294"/>
+      <point x="232" y="552"/>
+      <point x="233" y="689" type="curve"/>
+      <point x="233" y="734"/>
+      <point x="213" y="760"/>
+      <point x="179" y="760" type="curve"/>
+      <point x="142" y="760"/>
+      <point x="122" y="736"/>
+    </contour>
+    <component base="period" xOffset="40"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.markColor</key>
+      <string>0.2645,0.8606,0.3738,1</string>
+    </dict>
+  </lib>
+</glyph>

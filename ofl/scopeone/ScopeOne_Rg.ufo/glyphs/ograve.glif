@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="ograve" format="2">
+	<unicode hex="00F2"/>
+	<advance width="548"/>
+	<outline>
+		<component base="o"/>
+		<component base="gravecomb" xOffset="274"/>
+	</outline>
+	<lib>
+		<dict>
+			<key>public.markColor</key>
+			<string>1,0.0234375,0,0.35</string>
+			<key>public.postscriptName</key>
+			<string>ograve</string>
+		</dict>
+	</lib>
+</glyph>

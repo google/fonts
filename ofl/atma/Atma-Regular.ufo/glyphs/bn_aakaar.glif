@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="bn_aakaar" format="1">
+  <advance width="233"/>
+  <unicode hex="09BE"/>
+  <outline>
+    <contour>
+      <point x="149" y="106"/>
+      <point x="159" y="302"/>
+      <point x="159" y="505" type="curve"/>
+      <point x="126" y="494" type="line"/>
+      <point x="97" y="490" type="line"/>
+      <point x="96" y="262"/>
+      <point x="83" y="99"/>
+      <point x="56" y="-43" type="curve"/>
+      <point x="73" y="-49"/>
+      <point x="111" y="-54"/>
+      <point x="138" y="-54" type="curve"/>
+    </contour>
+    <contour>
+      <point x="148" y="502" type="line"/>
+      <point x="122" y="547"/>
+      <point x="58" y="575"/>
+      <point x="0" y="589" type="curve"/>
+      <point x="-5" y="577"/>
+      <point x="-6" y="547"/>
+      <point x="0" y="530" type="curve"/>
+      <point x="64" y="515"/>
+      <point x="97" y="483"/>
+      <point x="97" y="441" type="curve"/>
+    </contour>
+    <contour>
+      <point x="160" y="496"/>
+      <point x="186" y="517"/>
+      <point x="233" y="530" type="curve"/>
+      <point x="238" y="547"/>
+      <point x="240" y="577"/>
+      <point x="233" y="589" type="curve"/>
+      <point x="172" y="574"/>
+      <point x="117" y="546"/>
+      <point x="102" y="505" type="curve"/>
+      <point x="150" y="473" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ColorIndex</key>
+      <integer>0</integer>
+      <key>public.markColor</key>
+      <string>0.85,0.26,0.06,1</string>
+    </dict>
+  </lib>
+</glyph>

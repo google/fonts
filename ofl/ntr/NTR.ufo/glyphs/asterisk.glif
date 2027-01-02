@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="asterisk" format="1">
+  <advance width="716"/>
+  <unicode hex="002A"/>
+  <outline>
+    <contour>
+      <point x="256" y="192" type="line" name="hr00"/>
+      <point x="186" y="-6" type="line"/>
+      <point x="368" y="119" type="line"/>
+      <point x="552" y="-3" type="line"/>
+      <point x="478" y="192" type="line"/>
+      <point x="663" y="324" type="line"/>
+      <point x="439" y="324" type="line"/>
+      <point x="368" y="513" type="line"/>
+      <point x="300" y="324" type="line"/>
+      <point x="67" y="324" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+  <dict>
+  <key>com.adobe.type.autohint</key>
+  <data>
+  <hintSetList>
+    <hintset pointTag="hr00">
+      <hstem pos="-6" width="519" />
+      <vstem pos="67" width="596" />
+    </hintset>
+  </hintSetList>
+  </data>
+  </dict>
+  </lib>
+</glyph>

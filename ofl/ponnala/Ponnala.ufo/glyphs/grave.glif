@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="grave" format="1">
+  <advance width="310"/>
+  <unicode hex="0060"/>
+  <outline>
+    <contour>
+      <point x="208" y="352" type="qcurve" name="hr00"/>
+      <point x="208" y="352"/>
+      <point x="39" y="449" type="qcurve"/>
+      <point x="39" y="449"/>
+      <point x="80" y="510" type="qcurve"/>
+      <point x="80" y="510"/>
+      <point x="223" y="374" type="qcurve"/>
+      <point x="223" y="374"/>
+    </contour>
+  </outline>
+  <lib>
+  <dict>
+  <key>com.adobe.type.autohint</key>
+  <data>
+  <hintSetList>
+    <hintset pointTag="hr00">
+      <hstem pos="373" width="-21" />
+      <hstem pos="510" width="-20" />
+    </hintset>
+  </hintSetList>
+  </data>
+  </dict>
+  </lib>
+</glyph>

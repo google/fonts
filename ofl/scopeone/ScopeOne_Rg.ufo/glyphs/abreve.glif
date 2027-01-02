@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="abreve" format="2">
+	<unicode hex="0103"/>
+	<advance width="523"/>
+	<outline>
+		<component base="a"/>
+		<component base="brevecomb" xOffset="235"/>
+	</outline>
+	<lib>
+		<dict>
+			<key>public.markColor</key>
+			<string>1,0.0234375,0,0.35</string>
+			<key>public.postscriptName</key>
+			<string>abreve</string>
+		</dict>
+	</lib>
+</glyph>

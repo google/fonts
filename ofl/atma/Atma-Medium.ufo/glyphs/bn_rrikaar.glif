@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="bn_rrikaar" format="1">
+  <advance width="0"/>
+  <unicode hex="09C4"/>
+  <outline>
+    <contour>
+      <point x="67" y="-247" type="curve"/>
+      <point x="-96" y="-131" type="line"/>
+      <point x="-96" y="-171" type="line"/>
+      <point x="47" y="-24" type="line"/>
+      <point x="28" y="10" type="line"/>
+      <point x="-34" y="15" type="line"/>
+      <point x="-34" y="-8" type="line"/>
+      <point x="-161" y="-138" type="line"/>
+      <point x="-161" y="-158" type="line"/>
+      <point x="27" y="-303" type="line"/>
+      <point x="45" y="-287"/>
+      <point x="59" y="-267"/>
+    </contour>
+    <contour>
+      <point x="-36" y="-388" type="line"/>
+      <point x="-20" y="-374"/>
+      <point x="-8" y="-356"/>
+      <point x="0" y="-339" type="curve"/>
+      <point x="-128" y="-249" type="line"/>
+      <point x="-124" y="-286" type="line"/>
+      <point x="-37" y="-206" type="line"/>
+      <point x="-111" y="-187" type="line"/>
+      <point x="-183" y="-257" type="line"/>
+      <point x="-183" y="-275" type="line"/>
+    </contour>
+    <contour>
+      <point x="0" y="-20" type="move" name="_blwm"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ColorIndex</key>
+      <integer>0</integer>
+      <key>com.typemytype.robofont.mark</key>
+      <array>
+        <real>1.0</real>
+        <real>0.3205</real>
+        <real>0.3073</real>
+        <real>1.0</real>
+      </array>
+      <key>public.markColor</key>
+      <string>0.85,0.26,0.06,1</string>
+    </dict>
+  </lib>
+</glyph>

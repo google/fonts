@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="P" format="1">
+  <advance width="504"/>
+  <unicode hex="0050"/>
+  <outline>
+    <contour>
+      <point x="297" y="183" type="qcurve"/>
+      <point x="285" y="183"/>
+      <point x="237" y="186"/>
+      <point x="208" y="191" type="qcurve"/>
+      <point x="208" y="80" type="line"/>
+      <point x="277" y="80" type="line"/>
+      <point x="277" y="0" type="line"/>
+      <point x="30" y="0" type="line"/>
+      <point x="30" y="80" type="line"/>
+      <point x="82" y="80" type="line"/>
+      <point x="82" y="416" type="line"/>
+      <point x="32" y="416" type="line"/>
+      <point x="32" y="495" type="line"/>
+      <point x="251" y="495" type="line"/>
+      <point x="303" y="495"/>
+      <point x="391" y="489"/>
+      <point x="457" y="461"/>
+      <point x="494" y="399"/>
+      <point x="495" y="344" type="qcurve" name="hr01"/>
+      <point x="496" y="298"/>
+      <point x="468" y="236"/>
+      <point x="415" y="199"/>
+      <point x="342" y="183"/>
+    </contour>
+    <contour>
+      <point x="281" y="416" type="qcurve"/>
+      <point x="208" y="416" type="line"/>
+      <point x="208" y="256" type="line"/>
+      <point x="233" y="256"/>
+      <point x="285" y="261"/>
+      <point x="327" y="278"/>
+      <point x="354" y="312"/>
+      <point x="354" y="341" type="qcurve" name="hr02"/>
+      <point x="354" y="379"/>
+      <point x="316" y="413"/>
+    </contour>
+  </outline>
+  <lib>
+  <dict>
+  <key>com.adobe.type.autohint</key>
+  <data>
+  <hintSetList>
+    <hintset pointTag="hr01">
+      <hstem pos="0" width="80" />
+      <hstem pos="183" width="73" />
+      <hstem pos="416" width="79" />
+      <vstem pos="30" width="247" />
+      <vstem pos="354" width="141" />
+    </hintset>
+    <hintset pointTag="hr02">
+      <hstem pos="0" width="80" />
+      <hstem pos="183" width="73" />
+      <hstem pos="416" width="79" />
+      <vstem pos="82" width="126" />
+      <vstem pos="354" width="141" />
+    </hintset>
+  </hintSetList>
+  </data>
+  </dict>
+  </lib>
+</glyph>

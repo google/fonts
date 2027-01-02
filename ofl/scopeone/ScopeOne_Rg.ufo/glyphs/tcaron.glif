@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="tcaron" format="2">
+	<unicode hex="0165"/>
+	<advance width="350"/>
+	<outline>
+		<component base="t"/>
+		<component base="commaaboverightcomb.short" xOffset="151"/>
+	</outline>
+	<lib>
+		<dict>
+			<key>public.markColor</key>
+			<string>1,0.0234375,0,0.35</string>
+			<key>public.postscriptName</key>
+			<string>tcaron</string>
+		</dict>
+	</lib>
+</glyph>

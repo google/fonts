@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="Ccedilla" format="2">
+	<unicode hex="00C7"/>
+	<advance width="593"/>
+	<outline>
+		<component base="C"/>
+		<component base="cedillacomb.cap" xOffset="345"/>
+	</outline>
+	<lib>
+		<dict>
+			<key>public.markColor</key>
+			<string>1,0.0234375,0,0.35</string>
+			<key>public.postscriptName</key>
+			<string>Ccedilla</string>
+		</dict>
+	</lib>
+</glyph>

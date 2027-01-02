@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="u" format="2">
+	<unicode hex="0075"/>
+	<advance width="606"/>
+	<outline>
+		<contour>
+			<point x="564" y="14" type="line"/>
+			<point x="568" y="21"/>
+			<point x="570" y="27"/>
+			<point x="570" y="33" type="curve" smooth="yes"/>
+			<point x="570" y="37"/>
+			<point x="569" y="42"/>
+			<point x="567" y="47" type="curve"/>
+			<point x="491" y="47" type="line"/>
+			<point x="491" y="483" type="line"/>
+			<point x="484" y="491"/>
+			<point x="474" y="499"/>
+			<point x="463" y="505" type="curve"/>
+			<point x="364" y="486" type="line"/>
+			<point x="360" y="479"/>
+			<point x="358" y="473"/>
+			<point x="358" y="467" type="curve" smooth="yes"/>
+			<point x="358" y="463"/>
+			<point x="359" y="458"/>
+			<point x="361" y="453" type="curve"/>
+			<point x="437" y="453" type="line"/>
+			<point x="437" y="234" type="line" smooth="yes"/>
+			<point x="437" y="127"/>
+			<point x="357" y="34"/>
+			<point x="264" y="34" type="curve" smooth="yes"/>
+			<point x="194" y="34"/>
+			<point x="154" y="86"/>
+			<point x="154" y="175" type="curve" smooth="yes"/>
+			<point x="154" y="483" type="line"/>
+			<point x="147" y="491"/>
+			<point x="137" y="499"/>
+			<point x="126" y="505" type="curve"/>
+			<point x="27" y="486" type="line"/>
+			<point x="23" y="479"/>
+			<point x="21" y="473"/>
+			<point x="21" y="467" type="curve" smooth="yes"/>
+			<point x="21" y="463"/>
+			<point x="22" y="458"/>
+			<point x="24" y="453" type="curve"/>
+			<point x="100" y="453" type="line"/>
+			<point x="100" y="175" type="line" smooth="yes"/>
+			<point x="100" y="57"/>
+			<point x="157" y="-10"/>
+			<point x="257" y="-10" type="curve" smooth="yes"/>
+			<point x="340" y="-10"/>
+			<point x="407" y="36"/>
+			<point x="444" y="117" type="curve"/>
+			<point x="437" y="17" type="line"/>
+			<point x="444" y="9"/>
+			<point x="454" y="1"/>
+			<point x="465" y="-5" type="curve"/>
+		</contour>
+	</outline>
+	<anchor name="top.LC" x="270" y="530"/>
+	<anchor name="bottom.LC" x="312" y="-20"/>
+	<anchor name="ogonek.LC" x="546" y="-20"/>
+	<lib>
+		<dict>
+			<key>public.markColor</key>
+			<string>1,0.0234375,0,0.35</string>
+			<key>public.postscriptName</key>
+			<string>u</string>
+		</dict>
+	</lib>
+</glyph>
